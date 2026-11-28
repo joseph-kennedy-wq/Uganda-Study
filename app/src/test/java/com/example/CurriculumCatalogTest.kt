@@ -54,10 +54,10 @@ class CurriculumCatalogTest {
                 )
             }
             assertTrue("Expected >= 3 key terms for ${topic.id}", topic.keyTerms.size >= 3)
-            assertEquals("Expected 5 quiz questions for ${topic.id}", 5, topic.quizQuestions.size)
+            assertEquals("Expected 7 quiz questions for ${topic.id}", 7, topic.quizQuestions.size)
 
             val questionIds = topic.quizQuestions.map { it.id }.toSet()
-            assertEquals("Question IDs must be unique in ${topic.id}", 5, questionIds.size)
+            assertEquals("Question IDs must be unique in ${topic.id}", 7, questionIds.size)
             allQuestionIds.addAll(questionIds)
 
             for (question in topic.quizQuestions) {
@@ -72,6 +72,6 @@ class CurriculumCatalogTest {
             }
         }
 
-        assertEquals("Expected 660 total unique quiz questions", 660, allQuestionIds.size)
+        assertEquals("Expected 924 total unique quiz questions", 924, allQuestionIds.size)
     }
 }

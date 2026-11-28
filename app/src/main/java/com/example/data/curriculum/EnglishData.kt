@@ -47,68 +47,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s1_t1_q1",
-                    scenario = "During a Senior 1 peer-editing exercise in Gulu, Acheng wrote in her notebook: 'My father bought new equipments and gave me useful advices before I travelled to Kampala.'",
-                    question = "Which revision corrects Acheng's noun usage according to standard grammar rules?",
+                    scenario = "During a Senior 1 peer-editing workshop in Gulu, Acheng reads out her opening paragraph for a school newsletter profile: 'Before I boarded the bus from Gulu to Kampala, my father bought three new metal furnitures for my hostel room, packed my heavy luggages, and gave me several useful advices about budgeting.' Three classmates suggest corrections, but two of them mistakenly alter countable nouns or confuse verb and noun forms.",
+                    question = "Which revision corrects ALL uncountable noun and verb-noun errors in Acheng's sentence without introducing new grammatical mistakes?",
                     options = listOf(
-                        "My father bought new equipment and gave me useful advice before I travelled to Kampala.",
-                        "My father bought a new equipments and gave me useful advise before I travelled to Kampala.",
-                        "My father bought new equipment and gave me useful advices before I travelled to Kampala.",
-                        "My father bought many equipments and gave me an advice before I travelled to Kampala."
+                        "My father bought three new pieces of furniture for my hostel room, packed my heavy luggage, and gave me some useful advice about budgeting.",
+                        "My father bought three new furniture for my hostel room, packed my heavy luggages, and gave me several useful advise about budgeting.",
+                        "My father bought three new pieces of furnitures for my hostel room, packed my heavy luggage, and gave me a useful advice about budgeting.",
+                        "My father bought three new items of furniture for my hostel room, packed my heavy baggages, and gave me useful advices about budgeting."
                     ),
                     correctIndex = 0,
-                    explanation = "'Equipment' and 'advice' are uncountable nouns in English; they never take '-s' or 'an'. ('Advise' is a verb, whereas 'advice' is the noun.)"
+                    explanation = "'Furniture', 'luggage', 'baggage', and 'advice' are uncountable nouns in standard English: they never take plural '-s' or 'a/an'. Use partitives ('three pieces of furniture') and quantifiers ('some useful advice'); note that 'advise' is a verb, whereas 'advice' is the noun."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t1_q2",
-                    scenario = "Kato, an S1 prefect at a boarding school in Masaka, is drafting an informal letter to his grandmother thanking her for paying his termly fees.",
-                    question = "Which combination of salutation and subscription follows the correct UCE informal letter convention?",
+                    scenario = "Kato, an S1 dormitory prefect at a boarding school in Masaka, wants to thank his grandmother for paying his termly fees while politely requesting UGX 45,000 for a geometric set and rubber boots before next week's agriculture practical. He has already placed his school box address and date at the top right, but he is unsure how to balance warmth, respect, and formal layout conventions.",
+                    question = "Which combination of salutation, polite request phrasing, and subscription meets all NCDC informal letter standards?",
                     options = listOf(
-                        "'Dear Madam,' and 'Yours faithfully, Kato'",
-                        "'Dear Grandmother,' and 'Your's sincerely, Kato'",
-                        "'Dear Grandmother,' and 'Your loving grandson, Kato'",
-                        "'To Grandmother,' and 'Yours truly, Kato Brian'"
+                        "'Dear Madam,' / 'Send me 45,000 shillings quickly.' / 'Yours faithfully, Kato Brian'",
+                        "'Dear Grandmother,' / 'Could you kindly assist me with UGX 45,000 for my practical requirements?' / 'Your loving grandson, Kato'",
+                        "'Dear Grandmother,' / 'I command you to send UGX 45,000.' / 'Your's sincerely, Kato'",
+                        "'To My Grandmother,' / 'Could you please send UGX 45,000?' / 'Yours affectionate, Kato B.'"
                     ),
-                    correctIndex = 2,
-                    explanation = "Informal letters to relatives use a warm personal salutation ('Dear Grandmother,') and an affectionate close without an apostrophe in 'Your/Yours' ('Your loving grandson,') followed by first name."
+                    correctIndex = 1,
+                    explanation = "Family letters require a warm personal salutation ('Dear Grandmother,'), respectful modal request ('Could you kindly...'), an affectionate closing without an apostrophe in 'Your/Yours' ('Your loving grandson,'), and a first name."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t1_q3",
-                    scenario = "On the school noticeboard in Jinja, the Senior 1 class secretary posted: 'The debating club meet every Tuesday at 4:00 p.m., and our patron always attend all sessions.'",
-                    question = "How should the secretary edit this notice for accurate present-tense subject-verb agreement?",
+                    scenario = "On the Senior 1 noticeboard in Jinja, the class secretary drafted a schedule announcement: 'Every Tuesday at 4:00 p.m., the debating club meet in the main hall while our patron observe the speakers. Afterwards, the executive committee disagree among themselves on which motion goes to the district finals.' Your English teacher notes that one collective noun acts as a single unit while the other acts as divided individuals.",
+                    question = "Which edit makes subject-verb agreement accurate across all three clauses?",
                     options = listOf(
-                        "Change 'meet' to 'meets' and 'attend' to 'attends'",
-                        "Change 'meet' to 'meeting' and 'attend' to 'attended'",
-                        "Change 'clubs' to 'club' and keep 'attend'",
-                        "Change 'always' to 'yesterday' and keep 'meet'"
+                        "Change 'meet' to 'meets', 'observe' to 'observes', and keep 'disagree' as plural because committee members act individually.",
+                        "Change 'meet' to 'meets', 'observe' to 'observes', and change 'disagree' to 'disagrees'.",
+                        "Keep 'meet' plural, change 'observe' to 'observes', and change 'disagree' to 'disagrees'.",
+                        "Change 'meet' to 'meeting', 'observe' to 'observed', and 'disagree' to 'disagreeing'."
                     ),
                     correctIndex = 0,
-                    explanation = "Both 'The debating club' (singular collective noun acting as a unit) and 'our patron' (singular third-person noun) require singular simple present verbs: 'meets' and 'attends'."
+                    explanation = "'The debating club' acts as a single unified body ('meets'), and 'our patron' is third-person singular ('observes'). However, 'disagree among themselves' explicitly shows individual members acting separately, so plural 'disagree' is correct."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t1_q4",
-                    scenario = "While introducing her home area in an oral skills lesson, Namono writes: 'my uncle works near lake kyoga in serere district every april.'",
-                    question = "Which version capitalizes all proper nouns accurately?",
+                    scenario = "During an introductory oral-to-written task on Ugandan heritage, Namono writes: 'my uncle works near lake kyoga in serere district, and every april our entire clan travels east to celebrate at the river mpologoma bridge.' Her deskmate reminds her that common kinship words without a person's name stay lowercase unless they start a sentence, whereas specific geographical and calendar nouns must be capitalized.",
+                    question = "Which edited version follows capitalization rules for common versus proper nouns with 100% accuracy?",
                     options = listOf(
-                        "My uncle works near Lake Kyoga in serere district every April.",
-                        "My uncle works near Lake Kyoga in Serere District every April.",
-                        "My Uncle works near lake Kyoga in Serere District every april.",
-                        "My uncle works near Lake kyoga in Serere district every April."
+                        "My Uncle works near Lake Kyoga in Serere district, and every April our entire Clan travels east to celebrate at the River Mpologoma bridge.",
+                        "My uncle works near lake Kyoga in Serere District, and every april our entire clan travels east to celebrate at River Mpologoma Bridge.",
+                        "My uncle works near Lake Kyoga in Serere District, and every April our entire clan travels east to celebrate at the River Mpologoma bridge.",
+                        "My uncle works near Lake Kyoga in serere District, and every April our entire clan travels East to celebrate at river Mpologoma bridge."
                     ),
-                    correctIndex = 1,
-                    explanation = "Specific geographical features (Lake Kyoga), administrative districts (Serere District), and months (April) are proper nouns and must be capitalized, whereas 'uncle' without a name is common."
+                    correctIndex = 2,
+                    explanation = "'My' starts the sentence; 'uncle' and 'clan' are common nouns here; specific named places (Lake Kyoga, Serere District, River Mpologoma) and months (April) are proper nouns, while compass direction 'east' and generic 'bridge' remain lowercase."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t1_q5",
-                    scenario = "Okello's first paragraph in his letter to his guardian mixes his dormitory mattress problem, his Mathematics test score, and greetings to his baby sister in one long block of text.",
-                    question = "Which paragraphing advice best improves Okello's composition?",
+                    scenario = "Okello submitted a 140-word mid-term letter to his guardian in Arua. His entire body consists of one unbroken 12-line paragraph jumping from dormitory hygiene to his Mathematics test score, back to a request for soap, and ending with greetings to his cousin. Even though his spelling is accurate, his composition score dropped sharply under organization and paragraphing.",
+                    question = "Which restructuring plan best fixes Okello's letter while preserving every piece of information?",
                     options = listOf(
-                        "Remove all dates and addresses so the letter fits on half a page",
-                        "Separate each distinct subject into its own paragraph introduced by a clear topic sentence",
-                        "Join every sentence using 'and' so the reader does not pause",
-                        "Replace nouns with pronouns throughout so nothing is named"
+                        "Delete the date and address so the body fits inside three short sentences on one half-page.",
+                        "Group related ideas into three distinct body paragraphs—(1) greetings & school adjustment, (2) academic progress, (3) welfare needs & polite request—each opening with a clear topic sentence.",
+                        "Join all four subjects with semicolons inside a single long paragraph so no transition words are needed.",
+                        "Move greetings to the postscript (P.S.) and replace all nouns with pronouns to shorten the text."
                     ),
                     correctIndex = 1,
-                    explanation = "Effective letter writing dedicates one focused idea per paragraph, led by a clear topic sentence and supported by relevant details."
+                    explanation = "UCE paragraphing marks reward thematic unity: one main topic per paragraph introduced by a clear topic sentence, progressing logically from personal greetings to academics and specific requests."
+                ),
+                QuizQuestion(
+                    id = "eng_s1_t1_q6",
+                    scenario = "A Senior 1 learner from Kabale writes in a school diary entry: 'Between you and I, the new Science teacher gave Sarah and myself extra specimens to label, though neither Peter nor his brothers was ready for the practical.' Your teacher asks the class to examine pronoun case ('I' vs 'me', reflexive 'myself') and 'neither... nor...' agreement.",
+                    question = "Which corrected version eliminates all three grammatical errors in the diary entry?",
+                    options = listOf(
+                        "Between you and me, the new Science teacher gave Sarah and me extra specimens to label, though neither Peter nor his brothers were ready for the practical.",
+                        "Between you and I, the new Science teacher gave Sarah and me extra specimens to label, though neither Peter nor his brothers were ready for the practical.",
+                        "Between you and me, the new Science teacher gave Sarah and myself extra specimens to label, though neither Peter nor his brothers was ready for the practical.",
+                        "Between you and myself, the new Science teacher gave Sarah and I extra specimens to label, though neither Peter nor his brothers was ready for the practical."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Prepositions ('between') and transitive verbs ('gave') take object pronouns ('me', not 'I' or misused reflexive 'myself'). With 'neither... nor...', the verb agrees with the nearer subject ('his brothers' -> plural 'were')."
+                ),
+                QuizQuestion(
+                    id = "eng_s1_t1_q7",
+                    scenario = "Compare two S1 personal routine sentences written for a pen-pal exchange with a school in Nairobi: Sentence 1 says, 'Our school assembly always begins at 7:20 a.m., and our headteacher addresses us before lessons start.' Sentence 2 says, 'Right now our headteacher addresses the visiting inspectors in the courtyard while we are waiting quietly.'",
+                    question = "How should Sentence 2 be edited to distinguish an immediate ongoing action from a habitual routine?",
+                    options = listOf(
+                        "Change 'addresses' to 'addressed' and 'are waiting' to 'wait' in Sentence 2.",
+                        "Keep Sentence 1 in Simple Present (habitual timetable), and change 'addresses' in Sentence 2 to Present Continuous ('is addressing') to match 'Right now'.",
+                        "Change 'begins' in Sentence 1 to 'is beginning' so both sentences use Present Continuous.",
+                        "Change 'addresses' in Sentence 2 to 'will address' and remove 'Right now'."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Simple Present ('begins', 'addresses') expresses habitual timetables (Sentence 1), whereas Present Continuous ('is addressing') is required for an action happening at the exact moment of speaking ('Right now')."
                 )
             )
         ),
@@ -155,68 +181,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s1_t2_q1",
-                    scenario = "During a Cultural Day rehearsal in Soroti, your literature group presents the story of Gipir and Labongo, explaining how two brothers quarrelled over a spear and a bead, leading to the division of their people near the Nile.",
-                    question = "Which oral literature category best describes this narrative, and what central theme does it emphasize?",
+                    scenario = "During a Cultural Day seminar in Soroti, two Senior 1 teams debate how to classify the oral narrative of Gipir and Labongo—two brothers whose bitter refusal to compromise over a lost spear and a swallowed royal bead permanently divided their descendants across the Nile. Team A calls it a fable because it teaches a moral lesson, while Team B points to its named ancestors and historical migration routes.",
+                    question = "Which classification and analytical justification resolves the disagreement accurately?",
                     options = listOf(
-                        "A riddle emphasizing speed of thought",
-                        "A migration legend highlighting the painful cost of unforgiving conflict",
-                        "A scientific report about iron smelting",
-                        "A lyric poem praising cattle keeping"
+                        "It is a fable because every traditional story containing a moral lesson automatically counts as a fable.",
+                        "It is a historical migration legend because it centres on named human ancestors and real settlement history mixed with symbolic detail, while teaching the danger of unforgiving conflict.",
+                        "It is a sacred creation myth because it explains how the River Nile was originally formed from tears.",
+                        "It is an extended riddle because the spear and the bead have double meanings."
                     ),
                     correctIndex = 1,
-                    explanation = "The Gipir and Labongo narrative is a famous Ugandan legend tied to historical migration and teaches how minor disputes escalate when forgiveness fails."
+                    explanation = "Legends centre on named historical or ancestral human figures and community origins (here, the Luo migration split across the Nile), whereas fables typically feature talking animals and myths explain sacred cosmic origins."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t2_q2",
-                    scenario = "In a UCE reading passage about Lake Victoria fisheries, you have 30 seconds to find the exact tonnage of Nile perch exported in 2023.",
-                    question = "Which reading strategy should you apply first to locate that figure quickly?",
+                    scenario = "In a timed UCE comprehension mock test, you are handed a 600-word Ministry of Agriculture report on Lake Victoria fisheries covering four subheadings: 'Historical Stocks', '2023 Export Tonnage', 'Illegal Gear Enforcement', and 'Cold-Chain Storage'. You have 45 seconds left to verify whether Nile perch exports reached 18,400 tonnes in 2023 and to grasp the main recommendation of the final paragraph.",
+                    question = "Which two-step reading sequence applies the right strategy to each sub-task?",
                     options = listOf(
-                        "Read every word aloud from the first sentence",
-                        "Scan the passage visually for the number '2023' and tonnage figures",
-                        "Memorize the concluding paragraph word for word",
-                        "Rewrite the title in your own words"
+                        "Skim the whole report first for the number 18,400, then scan every word of the introduction.",
+                        "Scan the '2023 Export Tonnage' section specifically for '18,400', then skim the final paragraph's topic and concluding sentences for the main recommendation.",
+                        "Read aloud from paragraph 1 to paragraph 4 at steady speed so you do not miss any adjectives.",
+                        "Memorize the dates in 'Historical Stocks' and guess the recommendation from the report title."
                     ),
                     correctIndex = 1,
-                    explanation = "Scanning rapidly sweeps the text for specific numbers, dates, or proper nouns without reading every surrounding word."
+                    explanation = "Scanning locates exact numerical figures ('18,400') rapidly by sweeping for digits/keywords, whereas skimming captures the main gist/recommendation by checking headings and boundary sentences."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t2_q3",
-                    scenario = "Read this excerpt from a school story: 'The drought dragged on for four months; the maize leaves curled like dry parchment, and the village borehole groaned whenever children pumped its dry handle.'",
-                    question = "Which pair of literary devices appears in the excerpt?",
+                    scenario = "Read this literary passage from a Ugandan anthology: 'By November, the drought had gripped Karamoja like a clenched fist. Maize stalks bent in silent defeat, the village borehole coughed dry dust each time women pumped its iron arm, and \"kwa-kwa-kwa\" echoed off the cracked riverbed as crows circled overhead.'",
+                    question = "Which complete set of stylistic devices operates in the underlined imagery of the passage?",
                     options = listOf(
-                        "Simile ('like dry parchment') and Personification ('borehole groaned')",
-                        "Metaphor and Alliteration only",
-                        "Hyperbole and Irony only",
-                        "Rhyme and Rhetorical question"
+                        "Simile ('like a clenched fist'), Personification ('bent in silent defeat' / 'borehole coughed'), and Ideophone/Onomatopoeia ('kwa-kwa-kwa').",
+                        "Metaphor ('like a clenched fist'), Hyperbole ('cracked riverbed'), and Irony ('crows circled').",
+                        "Simile only, since animals and boreholes cannot speak.",
+                        "Alliteration ('maize stalks') and Euphemism ('dry dust')."
                     ),
                     correctIndex = 0,
-                    explanation = "'Curled like dry parchment' compares using 'like' (simile), while 'borehole groaned' attributes a human sound/action to a pump (personification)."
+                    explanation = "'Like a clenched fist' is a simile using 'like'; attributing human defeat and coughing to stalks and a borehole is personification; and 'kwa-kwa-kwa' imitates sound directly as an ideophone/onomatopoeia."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t2_q4",
-                    scenario = "In a comprehension text on Karamoja water conservation, the author writes: 'Unlike the ephemeral streams that vanish within hours of a storm, the lined valley dams retain water throughout the dry season.'",
-                    question = "Using the contrast clue ('Unlike... retain water throughout the dry season'), what does 'ephemeral' mean?",
+                    scenario = "In a UCE passage on climate resilience in Katakwi, the writer notes: 'While the ephemeral streams vanish within three hours of a cloudburst, leaving goats nosing dry sand, the new rock-lined valley tanks remain brimming well into February. Yet some farmers remain sceptical of the communal bylaws.'",
+                    question = "Using context clues without a dictionary, what do 'ephemeral' and 'sceptical' mean respectively in this passage?",
                     options = listOf(
-                        "Underground and salty",
-                        "Lasting only for a very short time",
-                        "Deep enough for boats",
-                        "Frozen during cool nights"
+                        "'Ephemeral' means underground and mineral-rich; 'sceptical' means enthusiastically supportive.",
+                        "'Ephemeral' means short-lived or temporary; 'sceptical' means doubtful or unconvinced.",
+                        "'Ephemeral' means overflowing year-round; 'sceptical' means angry and violent.",
+                        "'Ephemeral' means muddy and polluted; 'sceptical' means completely unaware."
                     ),
                     correctIndex = 1,
-                    explanation = "The contrast between 'vanish within hours' and 'retain water throughout the dry season' establishes that 'ephemeral' means short-lived or temporary."
+                    explanation = "Contrast clues ('vanish within three hours' vs 'remain brimming') prove 'ephemeral' means short-lived, and 'Yet some farmers remain sceptical' contrasts with positive results, showing doubt/hesitation."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t2_q5",
-                    scenario = "After reading a story where Hare tricks Elephant into digging a well and then steals the water until Tortoise traps him with beeswax, your teacher asks you to identify the climax.",
-                    question = "Which moment represents the climax of the story?",
+                    scenario = "In a classic East African trickster folktale, Hare tricks Elephant into digging a waterhole during famine, then steals clean water every night. Lion sets guards who fail, Hyena falls for Hare's honey bait, and finally silent Tortoise coats his shell in beeswax inside the well—holding Hare fast until dawn when the animal council arrives to pronounce judgment.",
+                    question = "Which plot stage is marked by Tortoise gripping Hare firmly in the beeswax, and why?",
                     options = listOf(
-                        "The opening description of the dry savannah forest",
-                        "The decisive moment Tortoise captures Hare stuck fast to the beeswax trap",
-                        "The animals singing peacefully months before the drought",
-                        "The narrator stating the title of the story"
+                        "Exposition, because it introduces Hare's appetite for water.",
+                        "Rising Action, because Elephant has not yet dug the well.",
+                        "Climax, because it is the decisive turning point of maximum tension where the trickster's deception is exposed and reversed.",
+                        "Resolution, because it happens before any conflict starts."
+                    ),
+                    correctIndex = 2,
+                    explanation = "Every earlier failed guard builds Rising Action; Tortoise trapping Hare in the beeswax is the decisive turning point (Climax) before the council's final judgment (Falling Action/Resolution)."
+                ),
+                QuizQuestion(
+                    id = "eng_s1_t2_q6",
+                    scenario = "During a community conflict-resolution dialogue in Mbale, an elder tells two quarrelling neighbours: 'One finger cannot lift a stone, and chasing two antelopes at once leaves the hunter empty-handed.' One listener insists the elder is giving farming instructions about rocks and hunting.",
+                    question = "What is the accurate figurative interpretation of the elder's two proverbs applied to the dispute?",
+                    options = listOf(
+                        "Neighbours should abandon agriculture and organize communal antelope hunts.",
+                        "Community tasks require united cooperation ('one finger cannot lift a stone') and focused, realistic priorities rather than divided attention ('chasing two antelopes').",
+                        "Heavy stones should never be moved by hand without metal tools.",
+                        "A single leader works faster without consulting neighbours."
                     ),
                     correctIndex = 1,
-                    explanation = "The climax is the turning point where the central conflict peaks and the trickster's fate is decided."
+                    explanation = "Proverbs work figuratively: the first teaches solidarity and mutual aid, while the second warns against greed or divided focus that causes failure."
+                ),
+                QuizQuestion(
+                    id = "eng_s1_t2_q7",
+                    scenario = "Read this short comprehension extract: 'When the district inspector entered the laboratory unannounced, the S1 teacher smiled calmly and handed over the clean apparatus logbook, though three cracked beakers sat hidden behind a carton under the sink.'",
+                    question = "What valid inference can a careful reader draw from the text without inventing unstated facts?",
+                    options = listOf(
+                        "The inspector fired the teacher on the spot for breaking beakers.",
+                        "The teacher appeared outwardly confident with organized paperwork, while attempting to conceal damaged glassware from inspection.",
+                        "The students deliberately smashed the beakers during break time.",
+                        "The school had received brand-new cartons of beakers that very morning."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Evidence ('smiled calmly', 'clean logbook', contrasted with 'cracked beakers sat hidden behind a carton') supports the inference of outward composure paired with concealing damage—without fabricating firing or motives."
                 )
             )
         ),
@@ -262,68 +314,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s1_t3_q1",
-                    scenario = "During a school cleanliness campaign in Lira, the Health Prefect writes a notice explaining how to make Oral Rehydration Solution (ORS) safely at home.",
-                    question = "Which opening instruction uses the correct procedural imperative style?",
+                    scenario = "During a diarrhoea prevention outreach in Lira District, the Senior 1 Health Club is designing a laminated pocket card for mothers who may only read English quickly in an emergency. One draft uses long passive paragraphs ('Clean water should first have been boiled by the caregiver...'), while another mixes past tense reflections with vague tips.",
+                    question = "Which procedural draft best obeys NCDC imperative and sequencing conventions for safe ORS preparation?",
                     options = listOf(
-                        "Firstly, you should be washing your hands with clean water and soap.",
-                        "1. Wash your hands thoroughly with soap and safe running water.",
-                        "Hands are washed first before touching the boiled water.",
-                        "Washing hands is very important when making ORS at home."
+                        "First, the caregiver will have boiled water earlier; then she could maybe add some sugar and salt if available.",
+                        "1. Wash your hands thoroughly with soap and safe running water. 2. Boil 1 litre of drinking water and let it cool completely. 3. Stir in 6 level teaspoons of sugar and half a level teaspoon of salt until dissolved.",
+                        "Washing hands is advised whenever one thinks about preparing oral rehydration fluids at home.",
+                        "Hands were washed, water was boiled, and sugar was stirred carefully into the clean jug."
                     ),
                     correctIndex = 1,
-                    explanation = "Procedural instructions should be numbered, concise, and begin directly with a base imperative verb ('Wash')."
+                    explanation = "Effective procedural texts use numbered steps, exact quantities, time order, and direct base imperative verbs ('Wash', 'Boil', 'Stir') for immediate clarity."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t3_q2",
-                    scenario = "In a story set on Lake Albert, Musa wants to show that a sudden storm interrupted the fishermen while they were still pulling in their nets.",
-                    question = "Which sentence combines Past Continuous and Simple Past accurately?",
+                    scenario = "In a narrative describing a sudden squall on Lake Albert, Musa wants to express three linked past events in strict chronological and aspectual order: (a) the fishermen had already left the landing site before dawn, (b) they were hauling their Nile perch nets mid-morning, and (c) dark storm waves suddenly struck their wooden canoe.",
+                    question = "Which sentence sequences all three past tenses accurately?",
                     options = listOf(
-                        "The fishermen were pulling in their nets when a sudden storm struck the boat.",
-                        "The fishermen pulled in their nets while a sudden storm was striking.",
-                        "The fishermen were pull their nets when a sudden storm was struck.",
-                        "The fishermen had pulling their nets when a sudden storm strike."
+                        "The fishermen had left the landing site before dawn, and while they were hauling their nets mid-morning, sudden storm waves struck their canoe.",
+                        "The fishermen were leaving the landing site before dawn, and while they hauled their nets, sudden storm waves were striking their canoe.",
+                        "The fishermen left before dawn, and while they had hauled their nets, storm waves had struck their canoe.",
+                        "The fishermen are leaving before dawn when storm waves were striking their canoe."
                     ),
                     correctIndex = 0,
-                    explanation = "The longer background action takes Past Continuous ('were pulling'), and the sudden interrupting event takes Simple Past ('struck')."
+                    explanation = "Past Perfect ('had left') marks the earliest completed event before dawn; Past Continuous ('were hauling') shows the ongoing background action; Simple Past ('struck') marks the sudden interrupting event."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t3_q3",
-                    scenario = "The Senior 1 Drama Club is printing a script. One line shows the matron questioning the girls about their dormitory key.",
-                    question = "Which sentence punctuates direct speech and possessive apostrophes correctly?",
+                    scenario = "The Senior 1 Drama Club in Mukono is printing its festival script. In Scene 2, the dormitory matron discovers a broken padlock on the dormitory shared by 36 female students and confronts the prefects immediately. The scriptwriter struggled with where to place question marks, capital letters inside dialogue tags, and plural possession.",
+                    question = "Which line punctuates direct speech, reporting clauses, and plural possession with zero errors?",
                     options = listOf(
-                        "\"Who left the girl's dormitory door unlocked\" asked the matron?",
-                        "\"Who left the girls' dormitory door unlocked?\" asked the matron.",
-                        "\"Who left the girls dormitory door unlocked?\" Asked the matron.",
-                        "Who left the girls' dormitory door unlocked? \"asked the matron.\""
+                        "\"Who broke the girl's dormitory padlock last night\"? demanded the matron sharply.",
+                        "\"Who broke the girls' dormitory padlock last night?\" Demanded the matron sharply.",
+                        "\"Who broke the girls' dormitory padlock last night?\" demanded the matron sharply.",
+                        "\"Who broke the girls dormitory padlock last night?\" asked the matron, \"Check the register!\""
                     ),
-                    correctIndex = 1,
-                    explanation = "The question mark belongs inside the closing quotation mark, 'asked' remains lowercase after the quote, and 'girls'' shows plural possession for all girls."
+                    correctIndex = 2,
+                    explanation = "'girls'' indicates collective possession by all girls; the question mark belongs inside the closing quote; and the reporting verb 'demanded' starts lowercase after the quotation."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t3_q4",
-                    scenario = "A school noticeboard advertisement for a lost sweater says: 'The sweater lost it's button near the boys' football pitch, and several student's saw it.'",
-                    question = "How should those two apostrophe errors be corrected?",
+                    scenario = "Read this lost-and-found school notice carefully: 'A navy-blue sweater lost it's brass button near the childrens' dining hall yesterday. Several student's spotted James's bag beside the bench, and everyone thinks its probably inside.' There are four apostrophe errors hidden across the two sentences.",
+                    question = "Which set of corrections fixes ALL four apostrophe mistakes?",
                     options = listOf(
-                        "Change 'it's' to 'its' and 'student's' to 'students'",
-                        "Change 'boys'' to 'boy's' and keep 'it's'",
-                        "Change 'it's' to 'its'' and 'student's' to 'students''",
-                        "Remove the apostrophe from 'boys'' only"
+                        "Change 'it's' -> 'its', 'childrens'' -> 'children's', 'student's' -> 'students', and 'its' -> 'it's'.",
+                        "Change 'it's' -> 'its'', 'childrens'' -> 'children's', 'James's' -> 'James', and keep 'student's'.",
+                        "Remove every apostrophe from the entire notice except 'student's'.",
+                        "Change 'childrens'' -> 'childrens' and keep both 'it's' and 'its' unchanged."
                     ),
                     correctIndex = 0,
-                    explanation = "'Its' (no apostrophe) is the possessive pronoun; 'it's' means 'it is'. 'Students' is a simple plural noun and takes no apostrophe."
+                    explanation = "'Its' (possessive) takes no apostrophe; irregular plural 'children' takes ''s' ('children's'); plural 'students' takes no apostrophe; and 'it's' (contraction for 'it is') needs an apostrophe."
                 ),
                 QuizQuestion(
                     id = "eng_s1_t3_q5",
-                    scenario = "As Publicity Secretary of the Wildlife Club, you must draft a notice inviting S1–S4 learners to a Saturday clean-up at the school wetland.",
-                    question = "Which set of details is essential so the notice achieves its functional purpose?",
+                    scenario = "As Publicity Secretary of your school Wildlife Club, you must pin an official notice inviting Senior 1–4 learners to a Saturday wetland restoration drive. Yesterday's draft failed because learners arrived without gumboots, went to the wrong gate, and thought it was only for S1.",
+                    question = "Which notice checklist prevents every confusion experienced in yesterday's draft?",
                     options = listOf(
-                        "A two-page poem about wetlands without any date or time",
-                        "Clear heading ('NOTICE'), date, target audience, event purpose, day/time, venue, items to bring, and sender's title",
-                        "Only the sender's nickname and a greeting to guardians",
-                        "Past-tense reflections on last year's sports day"
+                        "Use only a catchy poem title, omit the target classes, and tell learners to ask around at the main gate.",
+                        "Include Institution Header, bold 'NOTICE', Date, Target Audience ('TO ALL S1–S4 LEARNERS'), exact Day/Date/Time, meeting venue, required items (gumboots/gloves), and authorized Signatory.",
+                        "Write it as an informal letter starting 'Dear Friends,' and sign 'Your loving classmate'.",
+                        "List past achievements of the club in three long paragraphs with no date or venue."
                     ),
                     correctIndex = 1,
-                    explanation = "Effective functional notices answer Who, What, When, Where, What to bring, and identify the authorized sender clearly."
+                    explanation = "A functional school notice must explicitly supply Who (S1–S4), What (wetland drive), When (day/time), Where (exact venue), Requirements (gumboots/gloves), and Authority (Secretary/Patron)."
+                ),
+                QuizQuestion(
+                    id = "eng_s1_t3_q6",
+                    scenario = "Three Senior 1 learners plan their weekend revision schedule in Fort Portal. Sarah says: 'Look at those dark clouds—it ______ rain any minute!' Tom replies: 'Yes, I already bought plastic covers yesterday, so I ______ wrap our notebooks tonight.' Finally, Amina checks the official noticeboard and adds: 'Remember, the Science Quiz ______ at 9:00 a.m. tomorrow in Hall B.'",
+                    question = "Which sequence of future/scheduled forms matches evidence-based prediction, prior intention, and fixed timetable respectively?",
+                    options = listOf(
+                        "will ... will ... is starting",
+                        "is going to ... am going to ... starts (or is taking place)",
+                        "shall ... would ... started",
+                        "is going to ... will ... was starting"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Present visible evidence ('dark clouds') uses 'is going to'; a pre-decided prior plan ('already bought covers') uses 'am going to'; and fixed public timetables use Simple Present ('starts')."
+                ),
+                QuizQuestion(
+                    id = "eng_s1_t3_q7",
+                    scenario = "During a short play dialogue between two prefects, the writer formats both speakers inside a single unbroken paragraph without quotation marks: 'Namono said have you rung the bell Kato replied no the rope snapped ten minutes ago.'",
+                    question = "Which dialogue layout and punctuation revision follows standard English composition rules?",
+                    options = listOf(
+                        "Keep both speakers in one paragraph and add only two commas.",
+                        "Start each speaker on a new line, use quotation marks around exact spoken words, capitalize speech openings, and place commas/question marks inside closing quotes.",
+                        "Convert the entire dialogue into bulleted imperatives without speaker names.",
+                        "Remove all reporting verbs and use parentheses instead of quotation marks."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Standard dialogue requires a new paragraph for every change of speaker, opening capital letters inside quotation marks, and punctuation placed before the closing quote."
                 )
             )
         ),
@@ -371,68 +449,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s2_t1_q1",
-                    scenario = "A viral WhatsApp post claims that a regional hospital in Mbarara has closed permanently, causing panic among expectant mothers, even though no official Ministry of Health notice exists.",
-                    question = "Which step demonstrates sound information literacy before forwarding the post?",
+                    scenario = "At 7:00 a.m. in Mbarara, a WhatsApp screenshot displaying an unverified hospital logo claims the regional referral hospital has permanently closed its maternity ward due to flooding. Five classmates urge you to forward it immediately 'to save lives', while the Ministry of Health website and regional radio bulletin show normal morning operations.",
+                    question = "Which sequence of actions best demonstrates responsible digital media literacy under UCC and NCDC standards?",
                     options = listOf(
-                        "Forward it immediately with 'Sent as received' so friends are warned",
-                        "Cross-check the hospital's official communication channels or credible national media outlets first",
-                        "Rewrite the post in all capital letters to make it look urgent",
-                        "Assume it is true because three classmates shared the same screenshot"
+                        "Forward the screenshot immediately with 'Sent as received' because five people already believe it.",
+                        "Pause sharing, verify directly via the hospital's official hotline/website or credible national outlets, and politely share the verified update with your group to stop panic.",
+                        "Rewrite the rumour in all capital letters without the logo so it reads more professionally.",
+                        "Delete WhatsApp permanently instead of checking whether an actual emergency exists."
                     ),
                     correctIndex = 1,
-                    explanation = "Responsible media literacy requires verifying claims against primary official sources or established newsrooms rather than relying on viral shares."
+                    explanation = "Source verification (checking primary official institutions and independent outlets before sharing) stops harmful misinformation while providing accurate public safety guidance."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t1_q2",
-                    scenario = "During an S2 Journalism Club review of an article on road accidents along the Kampala–Jinja highway, four sentences are highlighted for classification.",
-                    question = "Which sentence is a verifiable FACT rather than an opinion?",
+                    scenario = "An S2 Journalism Club reviews four draft sentences for a feature on road safety along the Kampala–Jinja highway:\n(1) Uganda Police Force's 2023 Annual Traffic Report recorded 4,179 road crash fatalities nationwide.\n(2) Commercial bus drivers are unquestionably the most reckless citizens in East Africa.\n(3) Raising speed-camera fines by 50% would immediately solve all highway crashes.\n(4) A survey of 200 commuters in Lugazi found that 68% wore safety belts on express coaches.",
+                    question = "Which pair contains ONLY objectively verifiable facts rather than value judgments or unproven predictions?",
                     options = listOf(
-                        "Commercial drivers are the most careless road users in East Africa.",
-                        "Traffic police should ban all night buses immediately.",
-                        "The Uganda Police 2023 report recorded speed-limit violations on major highways.",
-                        "Travelling by train is always far more enjoyable than travelling by taxi."
+                        "Sentences (1) and (2)",
+                        "Sentences (2) and (3)",
+                        "Sentences (1) and (4)",
+                        "Sentences (3) and (4)"
                     ),
                     correctIndex = 2,
-                    explanation = "Official recorded figures in a dated police report can be checked objectively; judgments like 'most careless', 'should', and 'more enjoyable' are opinions."
+                    explanation = "Both (1) and (4) cite verifiable statistical records from named dated sources, whereas (2) uses an unprovable superlative judgment ('most reckless') and (3) makes a predictive policy opinion ('would solve')."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t1_q3",
-                    scenario = "Namubiru is writing a formal letter to the Editor of Daily Monitor about plastic bottle littering in her municipality. She starts her letter with 'Dear Sir/Madam,'.",
-                    question = "Which element MUST appear between her salutation and opening paragraph, and which closing matches her salutation?",
+                    scenario = "Namubiru is writing a formal Letter to the Editor of Daily Monitor urging Kampala Capital City Authority (KCCA) to install covered waste skips near her school gate. She places her school P.O. Box and date at the top right, the Editor's address on the left, opens with 'Dear Sir/Madam,', and includes a strong body outlining causes and practical solutions.",
+                    question = "Which pair of structural elements is still mandatory to complete her letter according to UNEB layout rules?",
                     options = listOf(
-                        "A nickname; 'Your loving reader,'",
-                        "A clear Reference/Subject heading (RE:...); 'Yours faithfully,'",
-                        "Her favorite proverb; 'Yours sincerely,'",
-                        "The writer's age; 'Bye for now,'"
+                        "An underlined/capitalized Reference heading ('RE: ...') right after the salutation, and closing with 'Yours faithfully,' + signature + full printed name.",
+                        "A personal greeting asking about the editor's family, and closing with 'Your loving citizen,' + first name only.",
+                        "A Reference heading placed above her own address, and closing with 'Yours sincerely,' because she knows the newspaper's name.",
+                        "An 'A.O.B.' section followed by 'Yours truly,' without any printed full name."
                     ),
-                    correctIndex = 1,
-                    explanation = "Formal letters include a concise subject heading ('RE: ...') after the salutation, and 'Dear Sir/Madam' must close with 'Yours faithfully,'."
+                    correctIndex = 0,
+                    explanation = "Two-address formal letters require a concise 'RE:' subject heading immediately after 'Dear Sir/Madam,', and must close with 'Yours faithfully,' (since the editor's personal name was not used) plus signature and full name."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t1_q4",
-                    scenario = "Compare two radio news reports on a market fire: Station X reports exact fire brigade arrival times and trader losses; Station Y calls the town clerk 'lazy and heartless' without interviewing council officials.",
-                    question = "What media flaw weakens Station Y's broadcast?",
+                    scenario = "Two local radio stations cover a fire that destroyed 14 stalls in Mbale Central Market. Station A interviews the Fire Brigade commander, three affected traders, and the Town Clerk, quoting exact arrival times (11:15 p.m.) and damage estimates. Station B broadcasts for ten minutes calling the Town Clerk 'lazy, heartless, and corrupt' based on one angry caller without contacting municipal offices.",
+                    question = "Which two journalistic flaws seriously compromise Station B's credibility?",
                     options = listOf(
-                        "Excessive statistical data",
-                        "Emotional bias and lack of balanced right-of-reply sourcing",
-                        "Accurate chronological sequencing",
-                        "Formal vocabulary and neutral tone"
+                        "Lack of background music and overly technical firefighting vocabulary.",
+                        "Loaded emotional bias ('lazy, heartless, corrupt') and violation of the right-of-reply/balanced sourcing principle.",
+                        "Reporting exact times and interviewing too many market vendors.",
+                        "Using formal standard English instead of local idioms."
                     ),
                     correctIndex = 1,
-                    explanation = "Name-calling ('lazy and heartless') without interviewing the accused party demonstrates bias and violates balanced journalism."
+                    explanation = "Ethical reporting avoids inflammatory name-calling and seeks comment from all sides—especially those criticized—before broadcasting serious allegations."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t1_q5",
-                    scenario = "Your teacher asks you to replace casual language in a formal report on school ICT access: 'Kids can't use the lab coz lots of computers broke down.'",
-                    question = "Which revision achieves an appropriate formal register?",
+                    scenario = "Your headteacher rejects an S2 ICT Club report for informal register because it states: 'Kids can't use the lab coz half the PCs got spoilt last term, and the tech guy hasn't fixed stuff yet.' You are tasked with rewriting it for the Board of Governors.",
+                    question = "Which revision achieves an objective formal register while keeping every factual detail?",
                     options = listOf(
-                        "Learners cannot access the computer laboratory because several machines are non-functional.",
-                        "Students are blocked from the lab coz the PCs crashed badly.",
-                        "Kids don't go inside the ICT room since computers got spoilt.",
-                        "The lab isn't working properly for kids right now."
+                        "Students can't enter the ICT room coz computers broke down badly last term and haven't been repaired.",
+                        "Learners cannot utilize the computer laboratory because half of the computers became non-functional last term, and the technician has not yet completed repairs.",
+                        "The kids are super upset since their PCs got spoilt and nobody fixed stuff quickly.",
+                        "ICT machines stopped working so learners shouldn't complain to the Board."
                     ),
-                    correctIndex = 0,
-                    explanation = "Formal register eliminates contractions ('can't' -> 'cannot'), slang ('kids', 'coz', 'got spoilt'), and uses precise vocabulary ('learners', 'non-functional')."
+                    correctIndex = 1,
+                    explanation = "Formal institutional reports avoid contractions ('can't' -> 'cannot', 'hasn't' -> 'has not'), SMS slang ('coz'), and vague colloquialisms ('kids', 'got spoilt', 'stuff'), substituting precise terms."
+                ),
+                QuizQuestion(
+                    id = "eng_s2_t1_q6",
+                    scenario = "Compare two online headlines linked to the same Ministry of Education circular:\nHeadline X: 'EXAMS CHAOS! Ministry Forces Innocent Learners Into Impossible New Grading Trap!'\nHeadline Y: 'Ministry of Education Publishes Competency Assessment Guidelines for Senior 2 Term 2.'\nYour class is analyzing clickbait and loaded diction.",
+                    question = "Which analysis accurately explains how Headline X manipulates readers compared to Headline Y?",
+                    options = listOf(
+                        "Headline X uses neutral administrative terminology to calm parents down.",
+                        "Headline X uses loaded emotional words ('CHAOS', 'Forces', 'Innocent', 'Trap') and sensational punctuation to provoke outrage and clicks before presenting evidence.",
+                        "Headline Y is biased because it names the Ministry of Education.",
+                        "Headline X is more factual because it uses shorter words and exclamation marks."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Clickbait relies on sensationalized capitalization, exclamation marks, and emotionally charged words ('chaos', 'trap', 'innocent') to trigger fear or anger rather than inform objectively."
+                ),
+                QuizQuestion(
+                    id = "eng_s2_t1_q7",
+                    scenario = "While writing a formal letter of complaint to the District Water Officer in Soroti about a burst main pipe wasting treated water for five days, Akello finishes her factual evidence paragraph but realizes she has not written a concluding paragraph.",
+                    question = "Which closing paragraph best fulfills the purpose of an actionable formal letter?",
+                    options = listOf(
+                        "Please hurry up or the whole district will blame your office forever!",
+                        "I kindly request your engineering team to inspect and repair the pipeline along Soroti–Moroto Road urgently to prevent further water loss and road damage. Thank you for your prompt attention.",
+                        "Anyway, let me stop here because the bell for lunch is ringing soon.",
+                        "As you know, water is life, and every drop is precious to all living organisms."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Effective formal conclusions state a clear, polite, realistic action request tied to the specific location and close courteously without threats or filler platitudes."
                 )
             )
         ),
@@ -479,63 +583,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s2_t2_q1",
-                    scenario = "During a school assembly, the Headmistress tells the candidates: \"We are launching the solar reading room here tomorrow.\"",
-                    question = "How should the school magazine reporter write this statement in accurate reported speech?",
+                    scenario = "At Monday's morning assembly in Mukono, the Headmistress announced to all S2 candidates: \"We are launching our solar-powered reading room here tomorrow, and every learner must bring a valid library card.\" The school newsletter editor wants to report both clauses accurately inside a past-tense article published three days later.",
+                    question = "Which reported-speech sentence handles ALL pronouns, tenses, modals, and place/time shifts correctly?",
                     options = listOf(
-                        "The Headmistress said that they are launching the solar reading room here tomorrow.",
-                        "The Headmistress said that they were launching the solar reading room there the following day.",
-                        "The Headmistress told that we were launching the solar reading room there tomorrow.",
-                        "The Headmistress said that they had launched the solar reading room here the next day."
+                        "The Headmistress said that they are launching their solar-powered reading room here tomorrow, and every learner must bring a valid library card.",
+                        "The Headmistress announced that they were launching their solar-powered reading room there the following day, and every learner had to bring a valid library card.",
+                        "The Headmistress told that they launched the solar-powered reading room there the next day, and every learner must brought a library card.",
+                        "The Headmistress announced that we were launching our solar-powered reading room here the following day, and every learner has to bring a library card."
                     ),
                     correctIndex = 1,
-                    explanation = "Past reporting verb 'said' shifts 'we' -> 'they', 'are launching' -> 'were launching', 'here' -> 'there', and 'tomorrow' -> 'the following day'."
+                    explanation = "After past reporting verbs ('announced'), 'we' -> 'they', 'are launching' -> 'were launching', 'here' -> 'there', 'tomorrow' -> 'the following day', and obligation 'must' backshifts naturally to 'had to'."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t2_q2",
-                    scenario = "While investigating a broken laboratory microscope, the Physics teacher asked Okot: \"Did you lock the cabinet yesterday?\"",
-                    question = "Which reported question follows standard indirect question syntax?",
+                    scenario = "Following a broken microscope objective lens in the Jinja science block, the Senior Lab Technician interviewed Okot and asked two questions: \"Did you lock the cabinet yesterday, and where did you place the spare key?\" Okot's form teacher must submit a formal written incident summary.",
+                    question = "Which indirect report preserves standard embedded question word order and tense backshift for BOTH questions?",
                     options = listOf(
-                        "The teacher asked Okot if did he lock the cabinet yesterday.",
-                        "The teacher asked Okot whether he had locked the cabinet the previous day.",
-                        "The teacher asked Okot that had he locked the cabinet the day before.",
-                        "The teacher asked Okot whether did he locked the cabinet the previous day."
+                        "The technician asked Okot if did he lock the cabinet yesterday and where did he place the spare key.",
+                        "The technician asked Okot whether he had locked the cabinet the previous day and where he had placed the spare key.",
+                        "The technician asked Okot that had he locked the cabinet the day before and where was he placing the spare key.",
+                        "The technician asked Okot whether he locked the cabinet yesterday and where had he placed the spare key."
                     ),
                     correctIndex = 1,
-                    explanation = "Yes/No reported questions use 'if/whether', drop auxiliary 'did', restore Subject + Verb order, backshift Simple Past to Past Perfect ('had locked'), and change 'yesterday' to 'the previous day'."
+                    explanation = "Yes/No indirect questions use 'if/whether', Wh- questions keep the Wh-word ('where'), both drop 'did' and restore Subject + Verb order, and Simple Past backshifts to Past Perfect ('had locked', 'had placed'), with 'yesterday' -> 'the previous day'."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t2_q3",
-                    scenario = "You are second speaker on the Opposition side in a debate on: 'Single-use plastics should be banned in Ugandan markets.' Your opponent argued plastics are cheap for vendors.",
-                    question = "Which response demonstrates an effective structured rebuttal?",
+                    scenario = "In the semi-final inter-school debate on the motion 'This House believes single-use plastics should be banned in all Ugandan markets', the first Proposer claimed that cheap polythene bags support low-income roadside vendors. As second Opposer—Wait, actually you are second Proposer defending the ban after the Opposer used that vendor cost argument! Your rebuttal needs evidence, concession, and comparative impact.",
+                    question = "Which rebuttal demonstrates the highest debate standard (concession + counter-evidence + link)?",
                     options = listOf(
-                        "My opponent clearly knows nothing about environmental science.",
-                        "While polythene bags appear cheap initially, the Kampala drainage blockages and livestock deaths they cause impose far higher long-term costs than reusable woven baskets.",
-                        "I totally agree that plastics are cheap, so let us end the debate now.",
-                        "Plastics are made from oil and oil comes from underground rocks."
+                        "The opposition speaker clearly failed Science and does not care about Uganda's future!",
+                        "While polythene bags cost vendors very little at the stall, Kampala drainage blockages, urban flooding, and livestock losses cost municipalities far more each year—whereas reusable sisal and papyrus baskets employ local artisans sustainably.",
+                        "I agree with the opposition that vendors need cheap plastic bags, so maybe we should only ban half of them.",
+                        "Plastics are made from petroleum hydrocarbons and take hundreds of years to decompose in soil."
                     ),
                     correctIndex = 1,
-                    explanation = "A strong rebuttal acknowledges the opponent's point ('While... appear cheap') and counters it with concrete comparative impact (drainage blockages, livestock losses, reusable alternatives)."
+                    explanation = "An effective rebuttal avoids personal attacks, concedes the kernel of the opponent's point ('While polythene bags cost vendors very little'), outweighs it with broader economic/environmental costs, and connects to a Ugandan alternative."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t2_q4",
-                    scenario = "A school nurse advises athletes before a 5,000 m race in Kapchorwa: \"Drink plenty of safe water and warm up thoroughly before starting.\"",
-                    question = "How is this advice best reported in indirect speech?",
+                    scenario = "Before the 5,000-metre Eastern Regional finals in Kapchorwa, the team physician gave two instructions to the runners: \"Drink plenty of clean water tonight, and do not eat heavy greasy meals two hours before the race.\"",
+                    question = "How should a sports journalist convert both the positive advice and negative warning into indirect speech?",
                     options = listOf(
-                        "The nurse advised the athletes to drink plenty of safe water and warm up thoroughly before starting.",
-                        "The nurse advised the athletes that they drink water and warmed up.",
-                        "The nurse ordered the athletes drinking water before starting.",
-                        "The nurse said the athletes must to drink water."
+                        "The physician advised the runners to drink plenty of clean water that night and warned them not to eat heavy greasy meals two hours before the race.",
+                        "The physician advised the runners that they drink clean water tonight and to not eat heavy meals.",
+                        "The physician ordered the runners drinking clean water that night and forbade them eating greasy meals.",
+                        "The physician told the runners to drank water and not eating greasy meals before the race."
                     ),
                     correctIndex = 0,
-                    explanation = "Commands and advice convert to 'reporting verb + object + to-infinitive' ('advised the athletes to drink... and warm up...')."
+                    explanation = "Reported commands/advice use 'verb + object + to-infinitive' for positive instructions ('advised... to drink') and 'not + to-infinitive' for negative commands ('warned them not to eat'), plus 'tonight' -> 'that night'."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t2_q5",
-                    scenario = "In an argumentative essay supporting school tree-planting, a learner writes: 'Trees stop soil erosion. ______, they provide shade and firewood for school kitchens.'",
-                    question = "Which transition best connects the two supporting points?",
-                    options = listOf("However", "Nevertheless", "Furthermore", "Conversely"),
-                    correctIndex = 2,
-                    explanation = "'Furthermore' adds another reinforcing argument; 'however', 'nevertheless', and 'conversely' introduce contrast."
+                    scenario = "Read this incomplete PEEL paragraph from an S2 debate speech: 'Expanding rural vocational workshops equips youth with carpentry, tailoring, and solar-repair skills. ______, small-town economies retain skilled artisans instead of losing every graduate to congested Kampala suburbs. ______, critics warn that workshop machinery requires steady electricity—yet off-grid solar inverters now bridge that gap affordably.'",
+                    question = "Which pair of discourse markers logically connects the three sentences (cause/result, then concession/contrast)?",
+                    options = listOf(
+                        "However ... Furthermore",
+                        "Consequently ... Admittedly",
+                        "Nevertheless ... Therefore",
+                        "On the contrary ... Moreover"
+                    ),
+                    correctIndex = 1,
+                    explanation = "The second sentence states a direct result of vocational expansion ('Consequently'), while the third concedes a valid opposing concern before refuting it ('Admittedly')."
+                ),
+                QuizQuestion(
+                    id = "eng_s2_t2_q6",
+                    scenario = "During a Science Club meeting, four learners debate modal verbs for safety signage next to sulfuric acid bottles:\n- Notice 1: 'Learners might wear safety goggles when pouring concentrated acid.'\n- Notice 2: 'Learners must wear safety goggles at all times when handling concentrated acid.'\n- Notice 3: 'Learners could wear safety goggles if they wish.'",
+                    question = "Why is Notice 2 the only acceptable safety wording, and what distinct meaning do Notices 1 and 3 mistakenly convey?",
+                    options = listOf(
+                        "'Must' expresses non-negotiable mandatory obligation, whereas 'might' and 'could' express weak possibility or optional permission.",
+                        "'Must' expresses polite past ability, whereas 'might' is a legal command.",
+                        "'Could' is stronger than 'must' in British and Ugandan English.",
+                        "All three modals express identical urgency so any notice works."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Modal choice changes legal/safety force: 'must' denotes strict obligation; 'might' and 'could' imply uncertainty or optional choice, which is dangerous in lab safety rules."
+                ),
+                QuizQuestion(
+                    id = "eng_s2_t2_q7",
+                    scenario = "Our Geography teacher reminded S2 yesterday: \"The Nile flows northwards from Lake Victoria toward the Mediterranean Sea.\" Because the statement expresses a permanent geographical truth rather than a temporary event, your classmate asks whether tense backshift applies.",
+                    question = "Which reported form is standard when reporting a permanent universal truth?",
+                    options = listOf(
+                        "Our teacher reminded us that the Nile flows northwards from Lake Victoria toward the Mediterranean Sea (keeping Present Simple because it remains permanently true).",
+                        "Our teacher reminded us that the Nile had been flowing northwards only yesterday.",
+                        "Our teacher reminded us if the Nile flowed northwards toward the Mediterranean Sea.",
+                        "Our teacher told us that the Nile would flow northwards next year."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Although past reporting verbs normally trigger backshift, timeless scientific or geographical truths retain Simple Present ('flows') to avoid implying the fact is no longer true."
                 )
             )
         ),
@@ -582,68 +717,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s2_t3_q1",
-                    scenario = "While writing a science lab report on water filtration in Jinja, Peter wrote: 'The technicians are testing the water samples from the borehole.' His teacher asks him to use the passive voice.",
-                    question = "Which passive sentence preserves the exact tense of Peter's sentence?",
+                    scenario = "While compiling a Chemistry field report on water quality in Jinja, Peter wrote two active sentences: (1) 'The technicians are testing the borehole samples right now.' (2) 'A local laboratory has already filtered all thirty bottles.' His teacher instructs him to convert both to objective passive voice while preserving each exact aspect.",
+                    question = "Which pair of passive transformations keeps both tense-aspect combinations exact?",
                     options = listOf(
-                        "The water samples from the borehole were tested by the technicians.",
-                        "The water samples from the borehole are being tested by the technicians.",
-                        "The water samples from the borehole have been tested by the technicians.",
-                        "The water samples from the borehole are tested by the technicians."
+                        "(1) The borehole samples were tested by the technicians; (2) All thirty bottles were being filtered by a local laboratory.",
+                        "(1) The borehole samples are being tested by the technicians right now; (2) All thirty bottles have already been filtered by a local laboratory.",
+                        "(1) The borehole samples are tested by the technicians; (2) All thirty bottles had already been filtered.",
+                        "(1) The borehole samples have been tested right now; (2) All thirty bottles are already filtered."
                     ),
                     correctIndex = 1,
-                    explanation = "Present Continuous active ('are testing') converts to Present Continuous passive ('are being tested')."
+                    explanation = "Present Continuous active ('are testing') converts to 'are being tested'; Present Perfect active ('has filtered') converts to Present Perfect passive ('have already been filtered')."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t3_q2",
-                    scenario = "In a profile essay about a local entrepreneur, Joan wants to combine two sentences cleanly: 'Ms. Kiconco runs a thriving honey enterprise. Her apiaries are located in Bushenyi.'",
-                    question = "Which combined sentence uses the correct relative pronoun?",
+                    scenario = "In an enterprise profile on Bushenyi beekeepers, Joan wants to combine three choppy sentences into one polished complex sentence: 'Ms. Kiconco exports organic honey. Her apiaries sit beside forest reserves. Those reserves are protected by the community.'",
+                    question = "Which synthesis uses relative pronouns and punctuation accurately without ambiguity?",
                     options = listOf(
-                        "Ms. Kiconco, which apiaries are located in Bushenyi, runs a thriving honey enterprise.",
-                        "Ms. Kiconco, whose apiaries are located in Bushenyi, runs a thriving honey enterprise.",
-                        "Ms. Kiconco, whom apiaries are located in Bushenyi, runs a thriving honey enterprise.",
-                        "Ms. Kiconco, who's apiaries are located in Bushenyi, runs a thriving honey enterprise."
+                        "Ms. Kiconco, which apiaries sit beside forest reserves whom are protected by the community, exports organic honey.",
+                        "Ms. Kiconco, whose apiaries sit beside forest reserves that are protected by the community, exports organic honey.",
+                        "Ms. Kiconco, who's apiaries sit beside forest reserves which protected by the community, exports organic honey.",
+                        "Ms. Kiconco, whom apiaries sit beside forest reserves where are protected, exports organic honey."
                     ),
                     correctIndex = 1,
-                    explanation = "'Whose' is the possessive relative pronoun ('her apiaries'); 'who's' is a contraction for 'who is'."
+                    explanation = "'Whose' expresses possession ('her apiaries'); 'that' introduces the defining clause identifying which reserves; 'who's' means 'who is' and is incorrect for possession."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t3_q3",
-                    scenario = "A UCE summary question asks you to summarize 'the measures communities in Kasese used to reduce flood damage' in not more than 60 words. The passage also describes causes of heavy rains and tourist hotels.",
-                    question = "Which material MUST be excluded from your Fair Copy?",
+                    scenario = "A UCE Paper 1 summary prompt instructs: 'In not more than 55 words, summarize the practical measures communities in Kasese used to reduce River Nyamwamba flood damage.' The 300-word passage includes: (A) heavy El Niño rainfall statistics, (B) planting riverbank bamboo, (C) clearing blocked drainage trenches, (D) building gabion stone walls, and (E) vivid descriptions of tourist lodges in Fort Portal.",
+                    question = "Which content selection and drafting rule ensures full summary marks without violating the word limit?",
                     options = listOf(
-                        "Flood-mitigation measures such as planting riverbank bamboo and clearing trenches",
-                        "Background causes of rainfall and descriptions of tourist hotels",
-                        "Connectors joining two related community measures",
-                        "Subject nouns showing who carried out the flood protection"
+                        "Include A, B, C, D, and E inside three paragraphs totalling 72 words so nothing from the passage is left out.",
+                        "Select ONLY B, C, and D, strip examples/adjectives into a concise Rough Copy, then write one smooth Fair Copy under 55 words using your own phrasing where natural and cross out the Rough Copy.",
+                        "Copy sentences B, C, and D word-for-word with bullet points and add your personal opinion about Fort Portal lodges.",
+                        "Summarize only A (rainfall statistics) because numbers sound academic."
                     ),
                     correctIndex = 1,
-                    explanation = "Summary scoring awards marks strictly for points answering the prompt; irrelevant causes or hotel details waste words and lose points."
+                    explanation = "UNEB summary grading awards points strictly for relevant prompt items (flood-reduction measures B, C, D), penalizes exceeding 55 words, and excludes off-topic causes (A) or tourist lodges (E)."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t3_q4",
-                    scenario = "An editorial states: 'The district engineers repaired the timber bridge last week.' You need to emphasize the bridge rather than the engineers.",
-                    question = "Which passive transformation is grammatically accurate?",
+                    scenario = "Consider an active notice with two objects: 'The District Education Officer awarded Namono a science scholarship last Friday.' You want to emphasize 'Namono' as the passive subject while avoiding tense mismatch with 'last Friday'.",
+                    question = "Which passive conversion is both natural and grammatically exact?",
                     options = listOf(
-                        "The timber bridge is repaired last week by the district engineers.",
-                        "The timber bridge was repaired last week by the district engineers.",
-                        "The timber bridge has been repaired last week.",
-                        "The timber bridge was repairing last week."
+                        "Namono is awarded a science scholarship by the District Education Officer last Friday.",
+                        "Namono was awarded a science scholarship by the District Education Officer last Friday.",
+                        "Namono has been awarded a science scholarship last Friday.",
+                        "Namono was awarding a science scholarship by the District Education Officer last Friday."
                     ),
                     correctIndex = 1,
-                    explanation = "Simple past active ('repaired') with a finished time marker ('last week') requires Simple Past passive ('was repaired')."
+                    explanation = "With a finished past time marker ('last Friday'), Simple Past active ('awarded') must become Simple Past passive ('was awarded'), not Present Simple or Present Perfect."
                 ),
                 QuizQuestion(
                     id = "eng_s2_t3_q5",
-                    scenario = "Compare two sentences about Uganda's national parks: (1) 'Murchison Falls National Park, which is Uganda's largest reserve, attracts thousands of visitors.' (2) 'The park that lies near Lake Edward is Queen Elizabeth.'",
-                    question = "Why does sentence (1) use commas around the 'which' clause while sentence (2) does not?",
+                    scenario = "Compare two sentences written for a Uganda Wildlife Authority brochure:\n(1) 'Tourists who feed wild baboons along roadside stops risk severe scratches and encourage aggressive behaviour.'\n(2) 'Queen Elizabeth National Park, which spans the Kazinga Channel, hosts tree-climbing lions in Ishasha.'\nA classmate removes the commas in (2) and adds commas around 'who feed wild baboons' in (1).",
+                    question = "How does your classmate's punctuation swap alter or break the meaning of BOTH sentences?",
                     options = listOf(
-                        "Sentence (1) has a non-defining clause adding extra info about an already unique named park; sentence (2) defines which park is meant",
-                        "Commas are always required before 'which' and forbidden before 'that' regardless of meaning",
-                        "Sentence (1) is passive while sentence (2) is active",
-                        "Sentence (2) contains a punctuation error"
+                        "Adding commas to (1) falsely implies ALL tourists everywhere feed baboons (turning a defining restriction into extra comment), while removing commas from (2) incorrectly treats a single uniquely named park as one of several.",
+                        "Adding commas to (1) makes it passive voice, while removing commas from (2) changes the tense to past.",
+                        "Commas never affect meaning in relative clauses; only 'that' vs 'which' matters.",
+                        "Sentence (2) needs no commas because 'which' is never used with commas."
                     ),
                     correctIndex = 0,
-                    explanation = "Non-defining clauses give non-essential extra detail about an already identified noun ('Murchison Falls National Park') and take commas; defining clauses restrict identity and take no commas."
+                    explanation = "Defining clauses (no commas) restrict which subset is meant (ONLY tourists who feed baboons); non-defining clauses (with commas) add supplementary detail about an already unique named noun ('Queen Elizabeth National Park')."
+                ),
+                QuizQuestion(
+                    id = "eng_s2_t3_q6",
+                    scenario = "A student's 28-word sentence in a UCE Rough Copy reads: 'In order to ensure that safe drinking water is always available in the school compound, the pupils boiled water, covered jerrycans tightly, and washed cups daily.' The Fair Copy limit leaves only 15 words for this point.",
+                    question = "Which paraphrase trims wordiness by nearly half while keeping 100% of the factual content?",
+                    options = listOf(
+                        "To ensure safe water, pupils boiled water, covered jerrycans tightly, and washed cups daily.",
+                        "Pupils ensured safe water in the compound by boiling it and doing clean things.",
+                        "Safe drinking water is very important for every Ugandan pupil in school.",
+                        "Boiling water and washing cups happened in order to ensure water."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Option A (14 words) removes filler ('In order to... is always available in the school compound') while retaining all three distinct actions (boiling, tightly covering jerrycans, daily cup washing)."
+                ),
+                QuizQuestion(
+                    id = "eng_s2_t3_q7",
+                    scenario = "In a tourism essay on western Uganda, a learner joins two ideas: 'We visited Kibale Forest. Chimpanzees are tracked by researchers there every morning.' She tries to combine them using 'where'.",
+                    question = "Which sentence uses 'where' accurately without leaving a redundant 'there' or preposition error?",
+                    options = listOf(
+                        "We visited Kibale Forest, where chimpanzees are tracked by researchers there every morning.",
+                        "We visited Kibale Forest, where chimpanzees are tracked by researchers every morning.",
+                        "We visited Kibale Forest, which chimpanzees are tracked by researchers every morning.",
+                        "We visited Kibale Forest, in where chimpanzees are tracked every morning."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Relative adverb 'where' already replaces 'in that place / there', so keeping 'there' or adding 'in' before 'where' is redundant and ungrammatical."
                 )
             )
         ),
@@ -690,63 +851,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s3_t1_q1",
-                    scenario = "After heavy rains ruined harvested maize left uncovered in a compound in Iganga, the extension officer explained what could have prevented the loss.",
-                    question = "Which Type 3 conditional sentence expresses this past unreal situation accurately?",
+                    scenario = "After erratic November rains ruined 80 bags of freshly harvested maize left uncovered in an open compound in Iganga, the sub-county agricultural extension officer met the cooperative members. She wanted to express a past unreal regret—neither blaming today's weather nor implying they can change last month's harvest—while encouraging tarpaulin investment for next season.",
+                    question = "Which conditional construction expresses this unfulfilled past condition and consequence with strict grammatical accuracy?",
                     options = listOf(
-                        "If the farmers covered the maize, it will not spoil.",
-                        "If the farmers had covered the maize with tarpaulins, it would not have spoilt.",
-                        "If the farmers cover the maize, it would not have spoilt.",
-                        "If the farmers would have covered the maize, it had not spoilt."
+                        "If the cooperative members covered the maize last month, it would not spoil.",
+                        "If the cooperative members had covered the maize with tarpaulins, they would not have lost the harvest.",
+                        "If the cooperative members would have covered the maize, they had saved the harvest.",
+                        "If the cooperative members cover the maize in November, it would not have spoilt."
                     ),
                     correctIndex = 1,
-                    explanation = "Type 3 conditionals describe past events that did not happen: 'If + had + past participle', followed by 'would not have + past participle'."
+                    explanation = "Third conditional (Type 3: If + Past Perfect 'had covered', would + have + past participle 'would not have lost') expresses an unreal past condition and its missed past result."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t1_q2",
-                    scenario = "The Head Teacher of a secondary school in Hoima needs to inform all teaching staff within the school about Friday's curriculum moderation meeting.",
-                    question = "Which document format is most appropriate for this internal school communication?",
+                    scenario = "The Head Teacher of a public secondary school in Hoima needs to summon all 42 full-time teachers—already working in departments inside the same campus—to an urgent Friday afternoon moderation meeting on S3 project rubrics. The school secretary prepares a draft with two postal addresses, 'Dear Sir/Madam,', and 'Yours faithfully,' at the bottom.",
+                    question = "Why should the Head Teacher reject the secretary's format, and what official document format should replace it?",
                     options = listOf(
-                        "An informal letter starting with 'Dear Friends,'",
-                        "An internal Memorandum with TO, FROM, DATE, and SUBJECT headings",
-                        "A two-address postal application letter ending with 'Yours faithfully,'",
-                        "A Curriculum Vitae listing referees"
+                        "Reject it because teachers live in Hoima; replace it with an informal family letter starting 'Dear Colleagues,'.",
+                        "Reject it because internal institutional notices do not use two postal addresses or external letter closings; replace it with an Internal Memorandum using TO, FROM, DATE, and SUBJECT headers.",
+                        "Reject it because it lacks a Curriculum Vitae and two external referees.",
+                        "Keep the two postal addresses but change 'Yours faithfully,' to 'Your loving Head Teacher,'."
                     ),
                     correctIndex = 1,
-                    explanation = "Internal communication within one institution uses a Memorandum (TO/FROM/DATE/SUBJECT) rather than postal addresses or formal salutations."
+                    explanation = "Communication circulating internally within one school or organization uses a Memorandum (TO / FROM / DATE / SUBJECT), omitting postal addresses, salutations, and 'Yours faithfully'."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t1_q3",
-                    scenario = "In a UCE career guidance lesson, Kato is drafting his CV to apply for a holiday sales assistant position at a stationery shop in Entebbe.",
-                    question = "How should Kato list his Education Background and Referees on a professional CV?",
+                    scenario = "Kato, an S3 student in Entebbe, is assembling a one-page CV for a holiday internship at a solar distribution enterprise. His draft currently lists: (1) his nursery school from 2012 before his secondary school, (2) his religion and father's clan, (3) his elder brother as his sole referee, and (4) no email address or phone number.",
+                    question = "Which comprehensive revision aligns Kato's CV with standard Ugandan employer expectations?",
                     options = listOf(
-                        "List nursery school first, and name his younger brother as sole referee",
-                        "List the most recent education first (reverse chronological order) and include credible non-relative referees with permission",
-                        "Omit education dates and attach his full diary",
-                        "Include his home village gossip and omit any contact phone number"
+                        "Put nursery school first to prove longevity, keep clan details for trust, and list three cousins as referees.",
+                        "Add clear phone/email contacts, remove irrelevant personal data (religion/clan), list education in reverse chronological order (S1–S3 before PLE), and name 2–3 credible non-relative referees (e.g., headteacher, club patron) with prior permission.",
+                        "Delete Education Background entirely and attach a narrative autobiography instead.",
+                        "Keep only primary school details and replace referees with a signature."
                     ),
                     correctIndex = 1,
-                    explanation = "Standard CVs list education in reverse chronological order (most recent first) and list independent credible referees (such as teachers or supervisors) with contact details."
+                    explanation = "Modern Ugandan CVs list current phone/email contacts, avoid discriminatory/irrelevant details (clan/religion), order education reverse-chronologically (most recent first), and provide independent credible referees."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t1_q4",
-                    scenario = "During a Youth Parliament session in Fort Portal, a delegate begins a hypothetical proposal: 'If I ______ the Minister of Water and Environment, I would restore every encroached wetland.'",
-                    question = "Which verb completes this formal Type 2 conditional correctly?",
-                    options = listOf("am", "was being", "were", "had been"),
+                    scenario = "During a Youth Parliament debate on wetland encroachment in Fort Portal, an S3 delegate wishes to state a purely hypothetical proposal about holding national cabinet office: 'If I ______ the Minister of Water and Environment today, I ______ cancel every illegal sand-mining permit in wetlands immediately.'",
+                    question = "Which formal Type 2 conditional verb pair correctly conveys this imaginary present role?",
+                    options = listOf(
+                        "am ... will",
+                        "was being ... would have",
+                        "were ... would",
+                        "had been ... will"
+                    ),
                     correctIndex = 2,
-                    explanation = "Formal English uses the subjunctive 'were' for all subjects in hypothetical Type 2 conditionals ('If I were... I would...')."
+                    explanation = "Formal Standard English uses the subjunctive 'were' for all subjects ('If I were...') paired with 'would + base verb' ('would cancel') in hypothetical Type 2 conditionals."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t1_q5",
-                    scenario = "Rewrite this sentence beginning with 'Had...': 'If the clinic had stored the vaccines at the right temperature, they would have remained effective.'",
-                    question = "Which inverted Type 3 conditional keeps the exact same meaning and grammar?",
+                    scenario = "A UCE sentence transformation item reads: 'If the rural health centre had maintained its solar cold-chain fridge properly, the measles vaccines would not have spoiled.' Candidates are instructed to rewrite the sentence beginning with 'Had...' without altering the Type 3 meaning.",
+                    question = "Which inverted conditional fulfills the instruction cleanly?",
                     options = listOf(
-                        "Had the clinic stored the vaccines at the right temperature, they would have remained effective.",
-                        "Had the clinic store the vaccines at the right temperature, they will remain effective.",
-                        "Had the clinic had stored the vaccines, they would remain effective.",
-                        "Had stored the clinic the vaccines, they would have remained effective."
+                        "Had the rural health centre maintained its solar cold-chain fridge properly, the measles vaccines would not have spoiled.",
+                        "Had the rural health centre maintain its solar cold-chain fridge properly, the vaccines would not spoil.",
+                        "Had maintained the rural health centre its fridge, the vaccines had not spoiled.",
+                        "Had the rural health centre had maintained its fridge, the vaccines would not have spoiled."
                     ),
                     correctIndex = 0,
-                    explanation = "Omitting 'if' and inverting 'Had + subject + past participle' forms an elevated literary/formal Type 3 conditional."
+                    explanation = "Third-conditional inversion drops 'if' and fronts 'Had + subject + past participle' ('Had the rural health centre maintained...'), keeping 'would not have spoiled' in the main clause."
+                ),
+                QuizQuestion(
+                    id = "eng_s3_t1_q6",
+                    scenario = "Compare two conditional statements in an agricultural report from Kapchorwa:\nStatement 1: 'If farmers plant arabica seedlings under shade trees, soil moisture stays higher during dry months.'\nStatement 2: 'If our cooperative secures a hulling machine next quarter, we will sell processed coffee directly in Kampala.'\nStatement 3: 'If we had bought a huller three years ago, we would be earning higher margins right now.'",
+                    question = "How do Statements 1, 2, and 3 differ in conditional type and time reference?",
+                    options = listOf(
+                        "1 is Type 0 (general agricultural fact), 2 is Type 1 (real future plan), and 3 is a Mixed Conditional (unreal past action affecting a present result).",
+                        "All three are Type 3 conditionals because they discuss farming.",
+                        "1 is Type 2 (imaginary), 2 is Type 0 (past fact), and 3 is Type 1 (future plan).",
+                        "Statement 3 is grammatically wrong because 'would be earning' cannot follow 'had bought'."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Type 0 states general scientific/agricultural truth (Present + Present); Type 1 states realistic future cause-effect (Present + will); Mixed Conditional links an unreal past ('had bought') to an ongoing present result ('would be earning right now')."
+                ),
+                QuizQuestion(
+                    id = "eng_s3_t1_q7",
+                    scenario = "A Senior 3 leaver spots an advert in New Vision for an Accounts Clerk Trainee addressed to 'The Human Resource Manager, Nile Microfinance Ltd, Jinja'. She has never met the manager personally, is enclosing her CV and UCE testimonial, and begins her letter 'Dear Sir/Madam,'.",
+                    question = "Which opening sentence, body focus, and complimentary close fit this formal application best?",
+                    options = listOf(
+                        "Start with 'How are you doing?', talk mainly about family struggles, and sign 'Yours sincerely, Mary'.",
+                        "Follow 'Dear Sir/Madam,' with 'RE: APPLICATION FOR THE POST OF ACCOUNTS CLERK TRAINEE', state where she saw the advert, summarize relevant bookkeeping/ICT competencies, mention the enclosed CV, and close 'Yours faithfully,'.",
+                        "Omit the RE: line, boast that she needs no training, and sign 'Your loyal servant,' without a signature.",
+                        "Address the letter to 'The Editor' and end with 'Warm regards,'."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Formal job applications require a specific RE: subject line, reference to the advertisement source, evidence of relevant skills/enclosures, and 'Yours faithfully,' to match 'Dear Sir/Madam,'."
                 )
             )
         ),
@@ -791,68 +983,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s3_t2_q1",
-                    scenario = "As Secretary of the Kabale Debate Society, you are writing minutes of yesterday's meeting. The Chairperson suggested buying two dictionaries.",
-                    question = "Which entry uses the correct register and tense for official meeting minutes?",
+                    scenario = "As Secretary of the Kabale Debate Society, you are compiling the formal minutes of yesterday's executive meeting. During Item 4, Treasurer Akankwasa reported collecting UGX 320,000 in subscriptions, and Chairperson Mugisha proposed using UGX 120,000 to buy two Oxford dictionaries, which members unanimously approved. Your initial draft reads: 'Mugisha says we must buy two dictionaries now and Akankwasa has 320k.'",
+                    question = "Which minute entry converts your rough notes into accurate official minute style?",
                     options = listOf(
-                        "The Chairperson says we should buy two dictionaries now.",
-                        "MIN 04/26: Members resolved to purchase two dictionaries from the club subscription fund.",
-                        "I told everyone that buying dictionaries is super helpful.",
-                        "Chairperson: Please buy two dictionaries immediately!"
+                        "4. Dictionaries: Everyone shouted yes when Mugisha told us to spend part of the 320k.",
+                        "MIN 04/05/26: Purchase of Reference Books — The Treasurer reported a balance of UGX 320,000 from member subscriptions. Following the Chairperson's proposal, members unanimously resolved to spend UGX 120,000 on two Oxford dictionaries.",
+                        "I asked Mugisha whether he could buy dictionaries tomorrow from the club money.",
+                        "Chairperson: Please buy two Oxford dictionaries immediately using UGX 120,000!"
                     ),
                     correctIndex = 1,
-                    explanation = "Minutes use numbered minute codes, third-person objective phrasing, and past tense ('resolved', 'proposed', 'noted')."
+                    explanation = "Official minutes use numbered minute codes, third-person objective nouns ('The Treasurer', 'members'), formal past-tense reporting verbs ('reported', 'resolved'), and exact figures."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t2_q2",
-                    scenario = "Following complaints about noise near the school library in Mbale, the Head Teacher appointed a 3-student committee to investigate and report back.",
-                    question = "Which sequence presents the logical structure of a formal investigation report?",
+                    scenario = "In Mbale, repeated loud music from a neighbouring welding shed disrupted S3 evening prep near the school library. The Head Teacher appointed a three-student fact-finding committee to interview librarians, measure sound levels at 5:00 p.m. and 8:00 p.m., and propose both immediate and long-term remedies within one week.",
+                    question = "Which structural sequence organizes their formal investigation report in strict UNEB order?",
                     options = listOf(
-                        "Salutation -> Jokes -> Signature -> Title",
-                        "Title -> Introduction/Terms of Reference -> Methodology -> Findings -> Conclusion -> Recommendations -> Sign-off",
-                        "Recommendations -> Findings -> Address -> Poem",
-                        "Agenda -> A.O.B. -> Matters Arising -> Prayer"
+                        "Title -> Salutation -> Opening Prayer -> A.O.B. -> Signatures",
+                        "Title -> Introduction / Terms of Reference -> Methodology (interviews & timed sound checks) -> Findings (with subheadings) -> Conclusion -> Actionable Recommendations -> Writer's Signature & Title",
+                        "Recommendations -> Findings -> Informal Greeting -> Bibliography",
+                        "Attendance List -> Matters Arising -> New Business -> Adjournment"
                     ),
                     correctIndex = 1,
-                    explanation = "Formal reports move systematically from purpose (Terms of Reference) and how data was collected (Methodology) to Findings, Conclusions, and Recommendations."
+                    explanation = "Investigation reports establish their mandate (Terms of Reference) and evidence-gathering steps (Methodology) before presenting Findings, Conclusions, and practical Recommendations."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t2_q3",
-                    scenario = "In an essay about solar installation at a rural health centre, a candidate wants to join two ideas emphatically starting with 'No sooner...': 'The technician switched on the inverter. Immediately, the maternity ward lights shone brightly.'",
-                    question = "Which sentence applies 'No sooner... than...' accurately?",
+                    scenario = "In a feature article about rural health-centre electrification in Yumbe, a candidate wants to emphasize how instantaneously solar power restored lighting to the maternity ward: 'The technician switched on the lithium inverter. Immediately, the delivery room lights shone brightly.' The rubric requires transforming this with 'No sooner...' at the start.",
+                    question = "Which inverted synthesis avoids ALL tense, auxiliary, and conjunction traps?",
                     options = listOf(
-                        "No sooner did the technician switched on the inverter when the lights shone.",
-                        "No sooner had the technician switched on the inverter than the maternity ward lights shone brightly.",
-                        "No sooner the technician had switched on the inverter than the lights shone.",
-                        "No sooner had the technician switched on the inverter when the lights shone."
+                        "No sooner did the technician switched on the lithium inverter when the delivery room lights shone brightly.",
+                        "No sooner had the technician switched on the lithium inverter than the delivery room lights shone brightly.",
+                        "No sooner the technician had switched on the lithium inverter than the delivery room lights shone brightly.",
+                        "No sooner had the technician switched on the lithium inverter when the delivery room lights shone brightly."
                     ),
                     correctIndex = 1,
-                    explanation = "'No sooner' triggers inversion ('had the technician switched') and pairs strictly with 'than' (never 'when')."
+                    explanation = "Fronted 'No sooner' triggers Past Perfect inversion ('had the technician switched') and strictly requires 'than' (not 'when'—'when' pairs with 'Hardly/Scarcely')."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t2_q4",
-                    scenario = "Review this sentence from a student's composition on Queen Elizabeth National Park: 'Driving across the Kazinga Channel bridge, a herd of hippos was spotted below.'",
-                    question = "Why is this sentence grammatically flawed, and how should it be fixed?",
+                    scenario = "Read this opening sentence from an S3 travel essay on Queen Elizabeth National Park: 'Cruising quietly past the papyrus reed-beds at sunrise, a pod of twelve hippos and several pied kingfishers were photographed by our geography group.' Your teacher flags a structural syntax flaw that creates an unintended humorous image.",
+                    question = "What syntactic error weakens the sentence, and which revision resolves it cleanly?",
                     options = listOf(
-                        "It has a dangling participle implying the hippos were driving; fix to: 'Driving across the bridge, we spotted a herd of hippos below.'",
-                        "It lacks an exclamation mark at the end",
-                        "'Herd' cannot be used for hippos",
-                        "Past tense 'was spotted' should be changed to future tense"
+                        "It is a comma splice; replace the comma after 'sunrise' with a semicolon.",
+                        "It contains a dangling participle implying the hippos and kingfishers were cruising; revise the main clause subject to the real doer: '...our geography group photographed a pod of twelve hippos and several pied kingfishers.'",
+                        "It misuses passive voice because 'were photographed' cannot refer to wildlife.",
+                        "It lacks 'Not only' at the beginning of the participle clause."
                     ),
-                    correctIndex = 0,
-                    explanation = "A participle phrase ('Driving across...') modifies the grammatical subject immediately following the comma; making 'we' the subject fixes the dangling modifier."
+                    correctIndex = 1,
+                    explanation = "An introductory participle phrase ('Cruising quietly...') must modify the grammatical subject immediately after the comma; putting 'our geography group' as the subject eliminates the dangling modifier."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t2_q5",
-                    scenario = "You need to emphasize that the new community library serves both primary pupils and adult literacy learners using 'Not only... but also...'.",
-                    question = "Which sentence maintains strict inversion and parallel structure?",
+                    scenario = "While drafting a report praising a new community reading hub in Lira, you want to combine two points into one emphatic sentence starting with 'Not only...': (1) The hub lends UCE textbooks free to day scholars; (2) It hosts evening adult-literacy workshops for market mothers.",
+                    question = "Which sentence achieves both correct negative-adverbial inversion and parallel clause structure?",
                     options = listOf(
-                        "Not only the library serves primary pupils, but also adult learners.",
-                        "Not only does the new library serve primary pupils, but it also supports adult literacy learners.",
-                        "Not only serves the library primary pupils, but also adult learners.",
-                        "Not only did the library serving pupils, but also adults."
+                        "Not only the hub lends UCE textbooks free to day scholars, but also hosts evening adult-literacy workshops.",
+                        "Not only does the reading hub lend UCE textbooks free to day scholars, but it also hosts evening adult-literacy workshops for market mothers.",
+                        "Not only lends the reading hub UCE textbooks free, but also it hosts evening workshops.",
+                        "Not only did the hub lending UCE textbooks free, it hosted evening workshops too."
                     ),
                     correctIndex = 1,
-                    explanation = "Fronted 'Not only' requires auxiliary inversion ('does the new library serve') followed by a balanced parallel clause ('but it also supports...')."
+                    explanation = "Fronted 'Not only' requires do-support inversion ('does the reading hub lend'—base verb after 'does') paired with 'but it also hosts...' for grammatical symmetry."
+                ),
+                QuizQuestion(
+                    id = "eng_s3_t2_q6",
+                    scenario = "A school secretary records attendance at a Science Committee meeting where 9 members exist: 6 attended, 2 sent written apologies (Ms. Achieng and Mr. Twinomujuni), and 1 stayed away without informing anyone (Mr. Bbaale). Later, under 'Matters Arising', Mr. Twinomujuni was wrongly recorded as present, and a brand-new proposal for next term's science fair was filed under 'Matters Arising'.",
+                    question = "Which two procedural corrections fix the minutes accurately?",
+                    options = listOf(
+                        "Move Ms. Achieng and Mr. Twinomujuni to 'Absent with Apology', list Mr. Bbaale under 'Absent without Apology', and move the brand-new science fair proposal to 'New Business' (since 'Matters Arising' only covers follow-up on previous minutes).",
+                        "Combine all three absent teachers under 'Present' and put everything under 'A.O.B.'.",
+                        "Delete 'Matters Arising' from all school minutes permanently and place apologies at the very bottom.",
+                        "Put Mr. Bbaale under 'Absent with Apology' so the committee avoids conflict."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Minutes distinguish Present, Absent with Apology, and Absent without Apology accurately, and restrict 'Matters Arising' strictly to updates from the prior meeting's minutes."
+                ),
+                QuizQuestion(
+                    id = "eng_s3_t2_q7",
+                    scenario = "In a UCE synthesis task, candidates must join two sentences using 'Neither... nor...' while paying close attention to verb agreement: 'The head girl did not inspect the water tanks. The two dormitory captains did not inspect the water tanks either.' Notice the second subject is plural ('the two dormitory captains').",
+                    question = "Which combined sentence obeys 'Neither... nor...' parallelism and proximity verb agreement?",
+                    options = listOf(
+                        "Neither the head girl nor the two dormitory captains inspected the water tanks (or: has/have — if present, 'have'; if past, 'inspected' without 'did not').",
+                        "Neither the head girl nor the two dormitory captains did not inspect the water tanks.",
+                        "Neither did the head girl inspect the tanks nor the two dormitory captains didn't.",
+                        "Neither the head girl or the two dormitory captains inspected the water tanks."
+                    ),
+                    correctIndex = 0,
+                    explanation = "'Neither... nor...' is already negative (never add 'not'), pairs 'neither' strictly with 'nor' (never 'or'), and in present/auxiliary tenses agrees with the nearer subject ('captains')."
                 )
             )
         ),
@@ -899,68 +1117,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s3_t3_q1",
-                    scenario = "You are invited to speak at your school's Tree Planting Day in Masindi. Present in the audience are the District Environment Officer (Guest of Honour), the Head Teacher, teachers, local LC1 elders, and students.",
-                    question = "Which opening greeting observes proper formal speech protocol?",
+                    scenario = "You are delivering the keynote youth address at Masindi Secondary School's Tree Planting Day. Seated in the front row are the District Environment Officer (Guest of Honour), the Board Chairperson, the Head Teacher, teaching staff, LC1 community elders, parents, and fellow learners. Your draft currently opens: 'Hi everyone, dear Sir/Madam, I am here to tell you why trees matter!'",
+                    question = "Which revised opening satisfies formal speech protocol, audience connection, and purpose framing?",
                     options = listOf(
-                        "Hey guys and teachers, let's talk about trees today!",
-                        "The Guest of Honour, the District Environment Officer, our Head Teacher, teachers, elders, and fellow learners, good morning.",
-                        "Fellow students, teachers, and oh yes the Guest of Honour, hello.",
-                        "Dear Sir/Madam, I am writing to deliver a speech about trees."
+                        "'Dear Sir/Madam and friends, RE: PLANTING TREES IN MASINDI.'",
+                        "'The Guest of Honour, the District Environment Officer, our Board Chairperson, the Head Teacher, staff, respected elders, parents, and fellow learners, good morning. Look around our compound—how many of us remember the shade we lost in last year's windstorm?'",
+                        "'Fellow students, parents, teachers, and oh yes the Environment Officer in front, hello guys.'",
+                        "'To whom it may concern, minutes of our Tree Planting Day begin now.'"
                     ),
                     correctIndex = 1,
-                    explanation = "Formal speeches begin with protocol recognition in descending order from the Guest of Honour down to peers."
+                    explanation = "Formal speeches observe descending protocol order (Guest of Honour down to fellow learners) followed by an engaging rhetorical hook connecting the audience immediately to the local issue."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t3_q2",
-                    scenario = "Read this editorial line: 'The municipality spent millions printing colorful posters urging citizens to keep the town clean, yet placed zero waste bins along the main street.'",
-                    question = "Which literary concept and tone are illustrated by this sentence?",
+                    scenario = "Read this excerpt from a newspaper commentary on municipal sanitation: 'Last quarter, the town council spent UGX 18 million erecting glossy billboards urging citizens to \"Keep Our Streets Spotless,\" yet installed zero public rubbish bins along a three-kilometre market avenue and left burst sewage drains unpatched for six weeks.'",
+                    question = "Which combination of literary device and authorial tone best explains how the writer critiques the council?",
                     options = listOf(
-                        "Situational irony and a critical tone",
-                        "Personification and a joyful tone",
-                        "Simile and an indifferent tone",
-                        "Alliteration and a mournful tone"
+                        "Situational irony (contrasting costly slogans with zero practical bins) creating a sharp, critical tone.",
+                        "Verbal praise creating an optimistic and celebratory tone toward municipal spending.",
+                        "Personification of rubbish bins creating a mournful, nostalgic mood.",
+                        "Hyperbole creating an indifferent and detached tone."
                     ),
                     correctIndex = 0,
-                    explanation = "Spending funds on clean-town posters while providing no bins creates sharp situational irony and expresses a critical attitude toward poor planning."
+                    explanation = "Spending UGX 18 million on anti-litter slogans while providing zero bins is textbook situational irony, exposing incompetence with a pointedly critical tone."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t3_q3",
-                    scenario = "In a speech advocating girls' STEM education, Amina says: 'When we equip a laboratory, we spark curiosity; when we mentor a girl, we transform a family; when we educate a generation, we build a nation.'",
-                    question = "Which rhetorical strategy makes Amina's sentence memorable?",
+                    scenario = "In a national Youth STEM Forum speech in Kampala, Amina seeks to persuade district leaders to fund practical science kits rather than rote theory. She writes: 'When we equip a school laboratory, we ignite curiosity; when we mentor a young woman, we uplift an entire household; when we invest in practical science, we secure Uganda's industrial future.'",
+                    question = "Which two rhetorical devices combine in Amina's sentence to build persuasive climax?",
                     options = listOf(
-                        "Parallelism and Rule of Three building upward impact",
-                        "Passive voice hiding the subject",
-                        "Slang expressions and informal contractions",
-                        "Unrelated statistical footnotes"
+                        "Passive voice and informal slang reducing distance with officials.",
+                        "Anaphora ('When we...') and Tricolon/Rule of Three scaling impact outward from laboratory to household to nation.",
+                        "Sarcasm and understatement mocking traditional classrooms.",
+                        "Dangling participles and comma splices accelerating pace."
                     ),
-                    correctIndex = 0,
-                    explanation = "Three parallel 'When we..., we...' clauses build rhythmic momentum (tricolon/Rule of Three) from laboratory to family to nation."
+                    correctIndex = 1,
+                    explanation = "Repeating 'when we...' at the start of three successive parallel clauses (anaphora + tricolon) creates rhythmic climax from micro-level (lab) to macro-level (nation)."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t3_q4",
-                    scenario = "A passage about elderly basket weavers in Mukono describes 'patient fingers weaving golden palm strips into sturdy patterns that carry decades of quiet dignity.'",
-                    question = "What tone does the writer convey toward the weavers?",
+                    scenario = "Compare two descriptions of the same rural nurse in Dokolo:\nText A: 'For thirty years, Nurse Apio's steady hands have stitched wounds by lantern light, calming anxious mothers with unhurried patience that outlasted every power outage.'\nText B: 'Nurse Apio simply did her routine shifts at the small clinic until retirement.'",
+                    question = "How does the writer's diction in Text A establish a completely different tone and mood from Text B?",
                     options = listOf(
-                        "Mocking and dismissive",
-                        "Respectful and admiring",
-                        "Angry and fearful",
-                        "Bored and detached"
+                        "Text A uses admiring, appreciative diction ('steady hands', 'unhurried patience', 'outlasted') to create a deeply respectful tone and warm mood, whereas Text B is flat and detached.",
+                        "Text A uses sarcastic exaggeration to mock lantern light, while Text B shows deep admiration.",
+                        "Both texts convey identical grief and anger toward rural clinics.",
+                        "Text A uses technical medical jargon to confuse readers."
                     ),
-                    correctIndex = 1,
-                    explanation = "Words like 'patient', 'golden', 'sturdy', and 'quiet dignity' express warmth, admiration, and respect."
+                    correctIndex = 0,
+                    explanation = "Specific evaluative words ('steady', 'calming', 'unhurried patience') reveal authorial reverence and evoke emotional warmth in the reader, unlike Text B's neutral summary."
                 ),
                 QuizQuestion(
                     id = "eng_s3_t3_q5",
-                    scenario = "Nsubuga is ending his speech as outgoing Head Prefect. He wants his final two sentences to leave a lasting impression rather than trailing off abruptly.",
-                    question = "Which closing works best for a formal speech?",
+                    scenario = "As outgoing Head Prefect addressing the entire school, parents, and teachers at Leavers' Assembly, Nsubuga has already reviewed two academic successes and one discipline challenge. He wants his final 40 words to inspire action without sounding abrupt or slipping into letter-writing habits.",
+                    question = "Which closing lines achieve strong speech resonance?",
                     options = listOf(
-                        "'That is all I had on my paper, bye.'",
-                        "'Let each of us protect the discipline, kindness, and academic pride of this school—starting today. Thank you for listening.'",
-                        "'I forgot my last point so I will stop here.'",
-                        "'Yours faithfully, Outgoing Head Prefect.'"
+                        "'So yeah, that's everything I wrote down on my card—bye everyone!'",
+                        "'Let every incoming prefect lead with integrity, every candidate study with discipline, and every learner guard the clean name of this school—starting today. Thank you for listening.'",
+                        "'Yours faithfully, Nsubuga Ivan, Outgoing Head Prefect.'",
+                        "'Wait, let me also add ten new points I forgot to put in my introduction.'"
                     ),
                     correctIndex = 1,
-                    explanation = "A strong speech conclusion synthesizes key values into a concise call to action and closes courteously."
+                    explanation = "An effective speech ending uses inclusive parallel appeal ('Let every...'), a concrete call to action ('starting today'), and a courteous closing phrase ('Thank you for listening')—never 'Yours faithfully'."
+                ),
+                QuizQuestion(
+                    id = "eng_s3_t3_q6",
+                    scenario = "During a debate on youth sports, a speaker notices her opponent frowning while checking a phone, and hears murmuring at the back of the hall. Instead of shouting louder, she pauses briefly and says: 'Ask yourself honestly: would our district lose fewer youth to street idleness if every parish maintained one floodlit pitch?'",
+                    question = "Why is this rhetorical question strategically effective at this point in the speech?",
+                    options = listOf(
+                        "It demands that every audience member shout 'Yes' or 'No' at once to waste time.",
+                        "It re-captures wandering attention, shifts listeners into active reflection, and implies its own self-evident answer supporting her argument.",
+                        "It admits she does not know the answer and asks the opponent for data.",
+                        "It replaces the need for any supporting evidence throughout the rest of the speech."
+                    ),
+                    correctIndex = 1,
+                    explanation = "A well-placed rhetorical question breaks monotony, invites silent mental agreement from listeners, and reinforces the speaker's claim without expecting an oral floor reply."
+                ),
+                QuizQuestion(
+                    id = "eng_s3_t3_q7",
+                    scenario = "Read this line spoken by a frustrated farmer after a faulty borehole broke down for the fifth time in a month right after the contractor's grand ribbon-cutting ceremony: 'Oh, wonderful! Nothing says engineering excellence quite like carrying jerrycans three kilometres the very next morning!'",
+                    question = "Which specific form of irony is the farmer using, and what emotion underlies it?",
+                    options = listOf(
+                        "Verbal irony (sarcasm), saying 'wonderful' and 'engineering excellence' to mean the exact opposite out of bitter frustration.",
+                        "Situational irony only, because the speaker is genuinely celebrating the contractor's skill.",
+                        "Simile, comparing jerrycans to engineering excellence.",
+                        "Euphemism, hiding the distance to the water source."
+                    ),
+                    correctIndex = 0,
+                    explanation = "When a speaker deliberately praises failure ('wonderful', 'engineering excellence') to express biting criticism and frustration, it is verbal irony (specifically sarcasm)."
                 )
             )
         ),
@@ -1008,68 +1252,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s4_t1_q1",
-                    scenario = "While reviewing an S4 draft essay on youth agribusiness in Wakiso, you notice the sentence: 'The committee discussed about ways to cope up with high transport costs, the farmers appreciated the advice.'",
-                    question = "Which revision eliminates the preposition errors and the comma splice?",
+                    scenario = "While peer-reviewing an S4 discursive essay on youth agribusiness in Wakiso, you spot four high-frequency UNEB errors packed into a single sentence: 'Last week the cooperative committee discussed about how youths can cope up with high fuel costs, the farmers returned back home encouraged.' Your teacher asks for one clean edit fixing all East Africanisms and the comma splice.",
+                    question = "Which corrected sentence eliminates every preposition/redundancy error and fixes the comma splice?",
                     options = listOf(
-                        "The committee discussed ways to cope with high transport costs, and the farmers appreciated the advice.",
-                        "The committee discussed about ways to cope with high transport costs; the farmers appreciated.",
-                        "The committee discussed ways to cope up with high transport costs, the farmers appreciated.",
-                        "The committee talked about ways to cope up with transport costs, so farmers appreciated."
+                        "Last week the cooperative committee discussed how youths can cope with high fuel costs, and the farmers returned home encouraged.",
+                        "Last week the cooperative committee discussed about how youths can cope with high fuel costs; the farmers returned back home encouraged.",
+                        "Last week the cooperative committee discussed how youths can cope up with high fuel costs, so the farmers returned home encouraged.",
+                        "Last week the cooperative committee discussed how youths can cope with high fuel costs, the farmers returned home encouraged."
                     ),
                     correctIndex = 0,
-                    explanation = "'Discuss' and 'cope with' do not take 'about' or 'up'; adding ', and' resolves the comma splice between the two independent clauses."
+                    explanation = "'Discuss' takes no 'about', 'cope with' takes no 'up', 'return' takes no 'back', and joining two independent clauses with ', and' (or a semicolon) eliminates the comma splice."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t1_q2",
-                    scenario = "A UCE candidate must answer an argumentative prompt: 'Should smartphones be permitted in secondary school classrooms?' She wants a strong Body Paragraph 3 addressing opposition.",
-                    question = "Which approach strengthens her argumentative essay most effectively?",
+                    scenario = "A UCE Paper 1 prompt asks: 'Should secondary schools permit controlled use of tablets and smartphones during supervised research lessons?' Candidate A writes an argumentative essay supporting controlled use; in Body Paragraph 3 she wants to handle opposition views without contradicting her own thesis.",
+                    question = "Which paragraph design handles a counter-argument most effectively in an argumentative essay?",
                     options = listOf(
-                        "Ignore any disadvantages of phones so her side looks effortless",
-                        "Acknowledge distraction risks fairly ('Admittedly, unmanaged phones can distract learners...'), then show how strict teacher-monitored usage solves this",
-                        "Switch sides completely and argue phones must be banned in the final paragraph",
-                        "Repeat her introduction word for word as Body Paragraph 3"
+                        "Avoid mentioning any risks of smartphones so examiners think there are none.",
+                        "Concede the strongest objection fairly ('Admittedly, unmonitored devices risk social-media distraction...'), then refute it using realistic school controls (locked Wi-Fi, teacher-supervised hours, charging lockers) and link back to the thesis.",
+                        "Switch sides completely in Paragraph 3 and conclude that devices should be banned altogether.",
+                        "Insert a three-sentence personal story about losing a phone in a taxi."
                     ),
                     correctIndex = 1,
-                    explanation = "Acknowledging and refuting a realistic counter-argument demonstrates maturity and makes the overall argument more persuasive."
+                    explanation = "Mature argumentative writing anticipates the strongest opposing objection, grants what is reasonable, and shows why structured safeguards overcome that objection while reinforcing the thesis."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t1_q3",
-                    scenario = "An essay about Kampala's traffic congestion reads: 'Poor drainage has a negative ______ on roads, and stationary vendors lose business when buses ______ time in gridlock.'",
-                    question = "Which word pair completes the sentence accurately in Ugandan standard English?",
+                    scenario = "An S4 essay analyzing urban transport bottlenecks in Kampala contains four blank slots testing commonly confused homophones/spelling pairs: 'Unplanned roadside vending has a severe ______ on traffic flow; when ______ commuter vans block junctions, passengers ______ productive hours and drivers abandon the ______ of lane discipline.'",
+                    question = "Which ordered sequence completes all four blanks in standard Ugandan/British English?",
                     options = listOf(
-                        "affect ... loose",
-                        "effect ... lose",
-                        "effect ... loose",
-                        "affect ... lose"
+                        "affect ... stationery ... loose ... principal",
+                        "effect ... stationary ... lose ... principle",
+                        "effect ... stationery ... loose ... principle",
+                        "affect ... stationary ... lose ... principal"
                     ),
                     correctIndex = 1,
-                    explanation = "'Effect' is the noun after 'a negative'; 'lose' is the verb meaning to suffer loss of time ('loose' means not tight)."
+                    explanation = "'Effect' is the noun after 'severe'; 'stationary' means motionless/parked ('stationery' is paper); 'lose' is the verb meaning suffer loss ('loose' = untight); and 'principle' means guiding rule ('principal' = main/head)."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t1_q4",
-                    scenario = "Look at this sentence in a science report: 'Our school farm comprises of five acres and we practise rotational grazing daily.'",
-                    question = "Which correction is required under standard Ugandan/British grammar?",
+                    scenario = "During final proofreading of an agriculture project report, an S4 learner checks this line: 'Our demonstration farm comprises of four paddocks, and our club members practice rotational grazing to protect the soil.' Under British/Ugandan examination spelling and preposition standards, two subtle errors remain.",
+                    question = "Which two edits make the sentence 100% compliant with UNEB British-standard conventions?",
                     options = listOf(
-                        "Change 'practise' to 'practice'",
-                        "Remove 'of' after 'comprises' (or change to 'consists of')",
-                        "Change 'five acres' to 'five acre'",
-                        "No change is needed; both verbs are flawed"
+                        "Change 'comprises of' to 'comprises' (or 'consists of'), and change the verb 'practice' to 'practise'.",
+                        "Keep 'comprises of', and change 'rotational' to 'rotation'.",
+                        "Change 'four paddocks' to 'four paddock', and keep 'practice'.",
+                        "Change 'comprises of' to 'comprises', and leave verb 'practice' with a 'c'."
                     ),
-                    correctIndex = 1,
-                    explanation = "'Comprise' already means 'consist of' and takes no 'of'; 'practise' with 's' is the correct verb spelling in British/Ugandan English."
+                    correctIndex = 0,
+                    explanation = "'Comprise' never takes 'of', and British/Ugandan English distinguishes noun 'practice' (with 'c') from verb 'practise' (with 's')."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t1_q5",
-                    scenario = "Before submitting a 400-word composition, an S4 learner notices five sentences in a row all start with 'Also...'.",
-                    question = "How can the learner improve sentence variety and flow?",
+                    scenario = "Read this repetitive paragraph from a student essay: 'Solar mini-grids lower kerosene costs. Also, they cut indoor smoke. Also, learners study longer at night. Also, clinics preserve vaccines safely. Also, small shops charge phones locally.' Although every fact is true, the examiner penalizes mechanical style.",
+                    question = "Which revision best transforms these five choppy sentences into cohesive, high-scoring prose?",
                     options = listOf(
-                        "Replace 'Also' with varied transitions, subordinate clauses, and inverted or participle openings suited to each relationship",
-                        "Delete all punctuation between those five sentences",
-                        "Repeat 'Furthermore' five times instead",
-                        "Shorten the essay to two paragraphs"
+                        "Replace all four instances of 'Also' with 'Furthermore' so each sentence stays separate.",
+                        "Combine related benefits using varied syntax and logical connectors: 'Beyond lowering kerosene costs and reducing indoor smoke, solar mini-grids extend evening study hours; consequently, clinics preserve vaccines reliably while local enterprises expand phone-charging services.'",
+                        "Remove all periods and join all five sentences with commas.",
+                        "Delete three benefits so only two short sentences remain."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Synthesizing ideas with prepositional openers ('Beyond...'), cause-effect connectors ('consequently'), semicolons, and subordination eliminates monotonous 'Also' repetition."
+                ),
+                QuizQuestion(
+                    id = "eng_s4_t1_q6",
+                    scenario = "Compare two essay introductions responding to the prompt: 'Discuss the impact of rural-urban migration on Uganda's agricultural sector.'\nIntro 1: 'Rural-urban migration is when people move from villages to towns. In this essay I am going to talk about many points.'\nIntro 2: 'Every year, thousands of energetic youths leave rural districts like Pallisa and Bundibugyo for Kampala, seeking formal wages; yet while urban remittances support families, this departure strains farm labour and ages the rural workforce unless rural agro-processing creates viable local incomes.'",
+                    question = "Why does Intro 2 score significantly higher in UNEB UCE composition assessment?",
+                    options = listOf(
+                        "Intro 2 avoids robotic meta-talk ('In this essay I am going to talk'), anchors the issue in concrete Ugandan reality, balances two perspectives, and closes with a clear analytical thesis.",
+                        "Intro 2 is better solely because it contains two district names even though it lacks a thesis.",
+                        "Intro 1 is actually stronger because dictionary definitions open every top essay.",
+                        "Intro 2 is an argumentative rant that ignores positive effects like remittances."
                     ),
                     correctIndex = 0,
-                    explanation = "Varied sentence openings and precise logical transitions ('Consequently', 'In addition', 'While...') create natural, high-scoring prose."
+                    explanation = "Strong introductions hook readers with realistic context, eschew mechanical announcement phrases ('I am going to talk about'), and culminate in a nuanced thesis statement."
+                ),
+                QuizQuestion(
+                    id = "eng_s4_t1_q7",
+                    scenario = "A candidate writing a discursive essay on 'Should Uganda prioritize hydro-electric dams over solar mini-grids?' writes three body paragraphs praising hydro-electricity, zero paragraphs examining solar mini-grids, and ends with 'Therefore dams are best.'",
+                    question = "What critical prompt-fulfillment error did the candidate commit?",
+                    options = listOf(
+                        "Ignoring the comparative/discursive demand to weigh BOTH hydro-electric dams and solar mini-grids fairly before drawing a reasoned conclusion.",
+                        "Using formal vocabulary instead of conversational idioms.",
+                        "Failing to include two postal addresses at the top of the essay.",
+                        "Writing three body paragraphs instead of one long block."
+                    ),
+                    correctIndex = 0,
+                    explanation = "A comparative or discursive prompt ('prioritize X over Y' / 'Discuss') demands balanced evaluation of BOTH options' strengths and limits before justifying a weighed conclusion."
                 )
             )
         ),
@@ -1115,53 +1385,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s4_t2_q1",
-                    scenario = "A school sports captain announces: 'Because the pitch in Fort Portal is flooded, the organizing committee has decided to postpone the inter-house match until next Friday.'",
-                    question = "Which phrasal verb accurately replaces 'postpone' in the notice?",
-                    options = listOf("call off", "put off", "put out", "turn down"),
+                    scenario = "Heavy overnight downpours left the Fort Portal stadium pitch waterlogged hours before the regional football semi-final. The tournament secretary announces: 'We are NOT cancelling the match; instead, we must ______ the fixture until next Friday, and all scouts must ______ the floodlights around the changing rooms before leaving.'",
+                    question = "Which pair of phrasal verbs conveys 'postpone' and 'extinguish/turn off' accurately?",
+                    options = listOf(
+                        "call off ... put up",
+                        "put off ... put out",
+                        "turn down ... call on",
+                        "put out ... put off"
+                    ),
                     correctIndex = 1,
-                    explanation = "'Put off' means postpone to a later time; 'call off' means cancel completely; 'put out' means extinguish."
+                    explanation = "'Put off' means postpone to a later date ('call off' means cancel permanently), while 'put out' means extinguish/switch off lights or fires."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t2_q2",
-                    scenario = "In a UCE passage on rural electrification: 'Solar mini-grids lower kerosene costs and cut indoor smoke; however, battery replacement and seasonal cloud cover challenge operators, with the former demanding disciplined maintenance savings.'",
-                    question = "What does 'the former' refer to in this sentence?",
+                    scenario = "Read this dense UCE passage sentence carefully: 'Although off-grid solar installations cut household paraffin expenses and reduce respiratory smoke, grid transmission losses and steep initial connection tariffs still slow rural uptake, with the latter forcing low-income families in Napak to rely on shared charging kiosks.'",
+                    question = "What specific barrier does 'the latter' refer to, and what practical consequence does the sentence attribute to it?",
                     options = listOf(
-                        "Kerosene costs",
-                        "Battery replacement",
-                        "Seasonal cloud cover",
-                        "Indoor smoke"
+                        "Household paraffin expenses, forcing families to buy solar panels.",
+                        "Steep initial connection tariffs (the second of the two barriers named), forcing low-income families to use shared charging kiosks.",
+                        "Grid transmission losses (the first barrier), eliminating respiratory smoke.",
+                        "Off-grid solar installations, cutting kerosene use in towns."
                     ),
                     correctIndex = 1,
-                    explanation = "Between the two challenges named ('battery replacement' and 'seasonal cloud cover'), 'the former' refers to the first item: battery replacement."
+                    explanation = "Within the contrasting pair of barriers ('grid transmission losses' and 'steep initial connection tariffs'), 'the latter' points strictly to the second item—steep initial connection tariffs."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t2_q3",
-                    scenario = "While drafting a formal congratulatory letter to a classmate who won a national science fair in Kampala, Kato writes: 'I congratulate you ______ your award and assure you that you are capable ______ great innovation.'",
-                    question = "Which prepositions complete Kato's sentence accurately?",
+                    scenario = "An S4 prefect writes a formal speech praising her school's robotics team after winning nationals in Kampala: 'I warmly congratulate the team ______ their victory; unlike clubs that complain, they abstained ______ excuses, complied ______ every safety rule, and proved capable ______ solving real community problems.'",
+                    question = "Which sequence of fixed prepositions fills all four blanks accurately?",
                     options = listOf(
-                        "for ... to",
-                        "on ... of",
-                        "with ... for",
-                        "at ... in"
+                        "for ... to ... on ... to",
+                        "on ... from ... with ... of",
+                        "with ... of ... to ... for",
+                        "upon ... against ... by ... in"
                     ),
                     correctIndex = 1,
-                    explanation = "Standard English collocates 'congratulate [someone] ON [achievement]' and 'capable OF [something]'."
+                    explanation = "Standard English prepositional collocations are strictly: 'congratulate ON', 'abstain FROM', 'comply WITH', and 'capable OF'."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t2_q4",
-                    scenario = "During an oral interview, the panel chairperson checks a statement: 'Hardly any learners in our district missed the mock examination, ______?'",
-                    question = "Which question tag completes the chairperson's sentence correctly?",
-                    options = listOf("didn't they", "did they", "did he", "wasn't it"),
+                    scenario = "Examine three tricky UCE question-tag items from a panel interview:\n(1) 'Hardly any candidates failed the practical, ______?'\n(2) 'Let's verify the attendance sheet before sealing the envelopes, ______?'\n(3) 'I am responsible for storing the specimen jars, ______?'",
+                    question = "Which trio of question tags handles negative polarity, 'Let's', and 'I am' exceptions correctly?",
+                    options = listOf(
+                        "(1) didn't they  (2) will we  (3) amn't I",
+                        "(1) did they  (2) shall we  (3) aren't I",
+                        "(1) did he  (2) shan't we  (3) isn't it",
+                        "(1) didn't they  (2) shall we  (3) aren't I"
+                    ),
                     correctIndex = 1,
-                    explanation = "'Hardly' carries negative polarity, so the tag must be positive ('did'), and 'any learners' takes plural pronoun 'they'."
+                    explanation = "'Hardly' makes clause (1) negative so the tag is positive ('did they'); 'Let's' always takes 'shall we'; and positive 'I am' takes the standard irregular tag 'aren't I'."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t2_q5",
-                    scenario = "Read: 'I prefer studying Biology in the morning ______ revising late at night.'",
-                    question = "Which preposition correctly pairs with 'prefer' when comparing two activities?",
-                    options = listOf("than", "over than", "to", "more than"),
-                    correctIndex = 2,
-                    explanation = "In standard English, 'prefer [noun/gerund] to [noun/gerund]' takes 'to' (not 'than')."
+                    scenario = "Compare two sentences on study habits: (A) 'I prefer revising Biology at dawn ______ cramming past midnight.' (B) 'I would rather revise Biology at dawn ______ cram past midnight.' Many learners mix up the linking words required after 'prefer' and 'would rather'.",
+                    question = "Which pair of linking words fits (A) and (B) respectively?",
+                    options = listOf(
+                        "(A) than ... (B) to",
+                        "(A) to ... (B) than",
+                        "(A) over than ... (B) than",
+                        "(A) to ... (B) to"
+                    ),
+                    correctIndex = 1,
+                    explanation = "'Prefer [gerund/noun] TO [gerund/noun]' takes 'to', whereas 'would rather [bare infinitive] THAN [bare infinitive]' takes 'than'."
+                ),
+                QuizQuestion(
+                    id = "eng_s4_t2_q6",
+                    scenario = "A UCE passage cites two sources on youth savings in Soroti: Paragraph 1 quotes a UBOS household survey of 2,400 youth showing SACCO members saved 32% more than non-members; Paragraph 2 quotes a single shopkeeper saying 'Young people today never save anything at all.' A comprehension item asks you to synthesize how reliable both claims are.",
+                    question = "Which synthesis evaluates the two pieces of evidence fairly?",
+                    options = listOf(
+                        "Both claims are equally scientific because both appear inside the same passage.",
+                        "The UBOS survey of 2,400 youth provides systematic empirical evidence across the sample, whereas the shopkeeper's remark is an unverified personal generalization contradicted by the survey data.",
+                        "The shopkeeper's opinion disproves the UBOS survey because he sees customers every day.",
+                        "Neither source contains any factual information about youth savings."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Critical reading weighs large systematic survey data (UBOS, n=2,400) far above sweeping anecdotal generalizations ('never save anything') from a single observer."
+                ),
+                QuizQuestion(
+                    id = "eng_s4_t2_q7",
+                    scenario = "A UCE candidate is asked to paraphrase this 22-word sentence in her own words without losing meaning: 'Because seasonal feeder roads in Bundibugyo turn impassable during heavy rains, cocoa farmers frequently lose perishable harvests before reaching town markets.'",
+                    question = "Which paraphrase changes structure and vocabulary accurately while preserving ALL cause-and-effect details?",
+                    options = listOf(
+                        "Cocoa farmers in Bundibugyo dislike rainy seasons because town markets charge high fees.",
+                        "Flooded rural access roads during downpours often prevent Bundibugyo cocoa growers from transporting their produce before it spoils.",
+                        "Because seasonal feeder roads in Bundibugyo turn impassable during heavy rains, cocoa farmers lose harvests.",
+                        "All Bundibugyo farmers stopped growing cocoa after heavy rains damaged town roads."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Option B genuinely paraphrases ('turn impassable' -> 'flooded', 'perishable harvests' -> 'before it spoils', 'cocoa farmers' -> 'cocoa growers') while retaining the exact cause, location, and consequence."
                 )
             )
         ),
@@ -1208,68 +1519,94 @@ object EnglishData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "eng_s4_t3_q1",
-                    scenario = "UCE Scenario: 'Teenage school dropouts in your sub-county in Kaberamaido are rising due to peer pressure and lack of vocational awareness. As the Youth Chairperson, you have been invited to address parents and learners at a Community Baraza.'",
-                    question = "Which format and opening approach directly satisfy this UCE prompt?",
+                    scenario = "UCE Section A Prompt: 'In Kaberamaido District, S2–S4 dropout rates rose by 18% last year due to peer pressure, early marriages, and low awareness of technical trades. As District Youth Chairperson, you have been invited to address parents, LC3 leaders, and teenagers at Saturday's Community Baraza to propose practical solutions.' One candidate writes a two-address letter to the LC5 Chairman instead.",
+                    question = "Using the RAFT check, why did that candidate lose format marks, and what response fully matches the scenario?",
                     options = listOf(
-                        "A personal diary entry describing your own breakfast",
-                        "A formal Speech with protocol greeting to local leaders, parents, and youth, citing causes and practical vocational solutions",
-                        "An internal Memorandum addressed 'TO: My Parents'",
-                        "A Curriculum Vitae listing your primary school grades"
+                        "A Baraza is a live oral community assembly, so the required format is a Formal Speech with protocol greeting, citation of the 18% dropout problem, and tailored appeals to parents, leaders, and youth.",
+                        "A Baraza requires an Internal Memorandum because everyone lives in the same sub-county.",
+                        "A Baraza requires a personal diary entry reflecting on the candidate's own weekend.",
+                        "A two-address letter works identically to a speech, so no format marks are lost."
                     ),
-                    correctIndex = 1,
-                    explanation = "Addressing parents and learners orally at a Baraza requires a Formal Speech format with protocol salutation, persuasive rhetoric, and community-centered solutions."
+                    correctIndex = 0,
+                    explanation = "Applying RAFT (Role: Youth Chairperson; Audience: parents, LC3 leaders, youth; Format: Spoken Speech at a Baraza) ensures you deliver a structured protocol speech anchored in the prompt's specific facts."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t3_q2",
-                    scenario = "UCE Scenario: 'As Editor of the School Magazine, write a feature article advising S1 newcomers on balancing academics and co-curricular clubs.'",
-                    question = "Which layout features belong specifically to a magazine/newspaper article rather than a letter?",
+                    scenario = "UCE Scenario: 'As Chief Editor of the Rwenzori Youth Mirror magazine, write a feature article advising newly admitted Senior 1 learners across your district on balancing laboratory academics with sports, debating, and Environmental Club activities—especially warning against burnout before end-of-year projects.'",
+                    question = "Which structural blueprint and tone satisfy ALL elements of this editorial brief?",
                     options = listOf(
-                        "Catchy Headline, Byline ('By...'), engaging Hook paragraph, subheadings/columns style, and concluding takeaway",
-                        "Two postal addresses, 'RE:', and 'Yours faithfully,'",
-                        "TO, FROM, DATE, SUBJECT without a headline",
-                        "List of attendees Present and Apologies"
+                        "Write two postal addresses, 'Dear S1 Student,', and close with 'Yours faithfully,' to sound official.",
+                        "Use a catchy Headline, Byline ('By...'), vivid opening hook, short engaging paragraphs/subheadings integrating timetable planning and club benefits, a clear warning on burnout, and a punchy closing takeaway.",
+                        "Draft formal meeting minutes listing 'Present', 'Apologies', and 'MIN 01/26'.",
+                        "Copy the school timetable grid with no explanatory prose or advice."
                     ),
-                    correctIndex = 0,
-                    explanation = "Newspaper/magazine articles require an engaging headline, a byline, and reader-friendly paragraphs—never postal addresses or 'Yours faithfully'."
+                    correctIndex = 1,
+                    explanation = "Magazine feature articles require a catchy headline, byline, accessible advisory tone, vivid examples, and structured body sections—never postal letter conventions or meeting minutes."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t3_q3",
-                    scenario = "In a UCE creative writing task ending with '...and that morning taught us never to judge a book by its cover', Sarah wants to replace flat narration: 'The new boy looked poor, and everyone was mean, so he felt sad.'",
-                    question = "Which revision best demonstrates 'show, don't tell' narrative craft?",
+                    scenario = "In a UCE creative composition ending with '...and that rainy morning taught us never to judge a stranger by appearances', Grace drafted: 'When the new boy entered the classroom, he looked very poor and shy. Everybody mocked him badly, so he felt extremely sad and lonely all morning.' Her teacher notes that Grace tells emotions instead of showing them.",
+                    question = "Which revision applies 'show, don't tell' craft with concrete sensory detail and implicit emotion?",
                     options = listOf(
-                        "He was very poor and felt extremely sad all day because nobody was kind to him.",
-                        "When the new boy gripped his frayed canvas bag in the corridor, laughter rippled behind cupped hands; he stared silently at the scuffed floor tiles until the bell rescued him.",
-                        "Everyone saw his sadness and knew he had very little money at home.",
-                        "He felt sad, angry, disappointed, and lonely in his new school."
+                        "He was very poor, shy, sad, and lonely because his classmates treated him unfairly.",
+                        "When the new boy stepped across the threshold clutching a frayed canvas bag held together with sisal twine, sniggers rippled behind cupped hands; he kept his eyes fixed on his scuffed sandals until the morning bell cut through the silence.",
+                        "Everyone in the Senior 4 room immediately recognized his poverty and felt sorry later.",
+                        "The boy cried loudly for ten minutes and told everyone how sad and lonely he felt."
                     ),
                     correctIndex = 1,
-                    explanation = "Concrete visual and auditory details ('frayed canvas bag', 'laughter rippled behind cupped hands', 'stared silently at the scuffed floor tiles') make the reader feel the emotion vividly."
+                    explanation = "Specific visual and auditory details ('frayed canvas bag', 'sisal twine', 'sniggers rippled behind cupped hands', 'scuffed sandals') let readers infer poverty, embarrassment, and loneliness directly."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t3_q4",
-                    scenario = "During a UCE functional writing exam, a candidate is asked to respond as a District Fisheries Officer warning illegal net users around Lake Kyoga.",
-                    question = "Which combination of tone and modal verbs fits this official role best?",
+                    scenario = "UCE Functional Task: 'Illegal small-mesh monofilament nets around Lake Kyoga landing sites have depleted juvenile tilapia stocks by 40%. As Senior District Fisheries Officer, write an official public notice and directive to beach management committees setting a 14-day surrender deadline before enforcement patrols begin.'",
+                    question = "Which register, modal verbs, and factual anchors make the directive authoritative and exam-ready?",
                     options = listOf(
-                        "Playful jokes using slang and exclamation marks",
-                        "Firm, objective, authoritative tone using clear legal modals ('must', 'prohibited', 'will result in')",
-                        "Tearful personal begging ('Please my brothers I beg you')",
-                        "Passive silence with no specific warnings or dates"
+                        "Warm begging ('Dear brothers, kindly please think about stopping if you feel like it') with no dates.",
+                        "Objective regulatory register using binding modals ('must surrender', 'is strictly prohibited', 'will face prosecution'), citing the 40% tilapia decline and the exact 14-day deadline under official Fisheries Officer heading.",
+                        "Humorous slang and exclamation marks warning fishermen that tilapia will get angry.",
+                        "A vague story about a fisherman's childhood without mentioning monofilament nets or the 14-day deadline."
                     ),
                     correctIndex = 1,
-                    explanation = "A regulatory officer's communication requires an authoritative, objective tone backed by clear obligations and legal consequences."
+                    explanation = "Official enforcement directives combine firm institutional register, unambiguous modal obligation ('must', 'prohibited'), and exact factual anchors from the prompt (40% decline, 14-day deadline)."
                 ),
                 QuizQuestion(
                     id = "eng_s4_t3_q5",
-                    scenario = "With 5 minutes left in Paper 1, an S4 candidate reviews her 350-word report on school waste sorting.",
-                    question = "Which proofreading checklist catches the highest-value errors in the shortest time?",
+                    scenario = "With six minutes remaining in UCE Paper 1, an S4 candidate finishes a 380-word investigation report on school kitchen hygiene. Checking her work quickly, she discovers: (1) she forgot her signatory title at the bottom, (2) she wrote 'The committee comprised of five prefects', (3) she shifted from past tense in Findings to present tense randomly, and (4) one sentence has a comma splice.",
+                    question = "Which prioritized proofreading pass recovers the MOST marks within those six minutes?",
                     options = listOf(
-                        "Rewrite the entire essay from scratch in different handwriting",
-                        "Check format headers/sign-off, subject-verb agreement, tense consistency, apostrophes/commas, and East Africanism prepositions ('discuss', 'cope with')",
-                        "Count every letter of the alphabet in each sentence",
-                        "Replace every noun with a pronoun"
+                        "Leave those four issues alone and draw decorative borders around the title.",
+                        "Fix the missing signatory/format element first, delete 'of' after 'comprised', unify Findings verbs into consistent past tense, and replace the comma splice with a semicolon or ', and'.",
+                        "Erase the entire Findings section and rewrite it in poetry form.",
+                        "Count total letters per line to make the right margin straight."
                     ),
                     correctIndex = 1,
-                    explanation = "Targeted checking of format compliance, agreement, tense consistency, punctuation, and high-frequency preposition errors protects the most UCE marks."
+                    explanation = "Targeted final-minute editing prioritizes layout completeness (signatory/title), high-penalty East Africanisms ('comprise of'), tense consistency, and sentence-boundary punctuation."
+                ),
+                QuizQuestion(
+                    id = "eng_s4_t3_q6",
+                    scenario = "Compare two narrative openings for the UCE prompt 'Write a story illustrating the proverb: Patience pays':\nOpening A: 'One day I woke up at 6:00 a.m., brushed my teeth, took tea, and walked to school. Now let me tell you about patience.'\nOpening B: 'By the third month of guarding our seedling nursery against stray goats, even my own brothers had mocked my blistered palms—until the first April downpour broke over Bushenyi.'",
+                    question = "Why is Opening B far more effective under UNEB creative assessment criteria?",
+                    options = listOf(
+                        "Opening B drops straight into meaningful conflict (in media res), establishes setting and sensory stakes immediately, and plants tension resolved later.",
+                        "Opening A is actually better because examiners require every story to start with waking up and brushing teeth.",
+                        "Opening B fails because it does not state the proverb word for word in the first sentence.",
+                        "Opening A uses fewer words about agriculture."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Starting in media res with conflict, sensory imagery ('blistered palms'), and specific setting hooks the reader immediately instead of wasting lines on routine morning chores."
+                ),
+                QuizQuestion(
+                    id = "eng_s4_t3_q7",
+                    scenario = "Read this UCE Item carefully: 'Your school canteen recently experienced food poisoning after leftovers were stored unrefrigerated overnight. As Health Prefect, compile a concise report for the Head Teacher AND draft a short 4-point poster for kitchen staff.' A candidate submits ONLY a friendly letter to the cook.",
+                    question = "Why does submitting only a friendly letter fail this dual-deliverable competency scenario?",
+                    options = listOf(
+                        "It ignores BOTH target audiences and formats—omitting the Head Teacher's formal investigation report (Terms, Findings, Recommendations) and the imperative visual poster for kitchen staff.",
+                        "It is fine because cooks prefer friendly letters over posters.",
+                        "It fails only because food poisoning requires a Biology diagram instead of English prose.",
+                        "It fails solely because it was shorter than 1,000 words."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Competency tasks sometimes require distinct outputs for different audiences: an analytical formal report for decision-makers (Head Teacher) and clear imperative rules for operational staff (kitchen workers)."
                 )
             )
         )

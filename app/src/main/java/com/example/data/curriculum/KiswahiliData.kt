@@ -47,68 +47,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s1_t1_q1",
-                    scenario = "Asubuhi mapema shuleni Gulu, Mwanafunzi Amina anakutana na Mwalimu Mkuu langoni akiingia ofisini.",
-                    question = "Ni maamkizi gani ya heshima ambayo Amina anapaswa kuanza nayo, na Mwalimu Mkuu atamjibu vipi?",
+                    scenario = "Saa moja asubuhi katika Shule ya Upili ya Gulu, Mwanafunzi Amina wa Kidato cha Kwanza anaingia langoni na kumwona Mwalimu Mkuu akiwa na Mgeni kutoka Wizara ya Elimu. Amina anataka kuonyesha adabu ya hali ya juu kwa wakubwa hao wote wawili kabla ya kwenda darasani.",
+                    question = "Je, Amina anapaswa kuanza na maamkizi gani sahihi, na Mwalimu Mkuu pamoja na Mgeni watamjibu vipi kwa Kiswahili sanifu?",
                     options = listOf(
-                        "Amina: 'Mambo!' -> Mwalimu: 'Poa!'",
-                        "Amina: 'Shikamoo Mwalimu!' -> Mwalimu: 'Marahaba!'",
-                        "Amina: 'Hamjambo!' -> Mwalimu: 'Sijambo!'",
-                        "Amina: 'Kwaheri!' -> Mwalimu: 'Asante!'"
+                        "Amina: 'Mambo vipi wakubwa!' -> Mwalimu na Mgeni: 'Poa sana!'",
+                        "Amina: 'Shikamooni walimu!' -> Mwalimu na Mgeni: 'Marahaba!'",
+                        "Amina: 'Hamjambo nyote!' -> Mwalimu na Mgeni: 'Sijambo Amina!'",
+                        "Amina: 'Shikamoo!' -> Mwalimu na Mgeni: 'Marahabani binti!'"
                     ),
                     correctIndex = 1,
-                    explanation = "Mtoto au mwanafunzi akimsalimia mkubwa au mwalimu kwa heshima husema 'Shikamoo!' na mkubwa hujibu 'Marahaba!'."
+                    explanation = "Unapowasalimia wakubwa zaidi ya mmoja kwa heshima, huongeza '-ni' ('Shikamooni!'), na jibu sanifu daima ni 'Marahaba!' (si 'Marahabani')."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t1_q2",
-                    scenario = "Mwalimu wa Kiswahili ameingia darasani mwa S1 na kuwasalimia wanafunzi wote kwa pamoja: 'Hamjambo wanafunzi?'",
-                    question = "Wanafunzi wote wanapaswa kujibu kwa pamoja kwa maneno gani sanifu?",
+                    scenario = "Mwalimu wa Kiswahili ameingia darasani mwa S1 baada ya mapumziko mafupi na kuwauliza wanafunzi kuhusu hali zao zote kwa pamoja: 'Hamjambo wanafunzi?' Halafu anaongeza swali la pili akimgeukia kiongozi wa darasa pekee: 'Na dada yako nyumbani hajambo?'",
+                    question = "Ni majibu yapi mawili yanayolingana kisarufi kwa maswali hayo mawili mfululizo?",
                     options = listOf(
-                        "Sijambo Mwalimu!",
-                        "Hatujambo Mwalimu!",
-                        "Hawajambo Mwalimu!",
-                        "Marahaba Mwalimu!"
+                        "Wanafunzi: 'Sijambo Mwalimu!' na Kiongozi: 'Hatujambo!'",
+                        "Wanafunzi: 'Hatujambo Mwalimu!' na Kiongozi: 'Hajambo!'",
+                        "Wanafunzi: 'Hawajambo Mwalimu!' na Kiongozi: 'Sijambo!'",
+                        "Wanafunzi: 'Marahaba Mwalimu!' na Kiongozi: 'Nzuri!'"
                     ),
                     correctIndex = 1,
-                    explanation = "'Hamjambo?' huuliza wingi ('nyinyi'), hivyo jibu la nafsi ya kwanza wingi ('sisi') ni 'Hatujambo!'."
+                    explanation = "'Hamjambo?' (wingi, sisi) hujibiwa 'Hatujambo!'; swali la nafsi ya tatu umoja ('dada yako hajambo?') hujibiwa 'Hajambo!'."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t1_q3",
-                    scenario = "Katika kikao cha klabu ya Kiswahili mjini Jinja, Musa anawaeleza wenzake kuhusu mama yake anayefanya kazi sokoni.",
-                    question = "Ni sentensi ipi inayotumia kimilikishi na kiambishi nafsi kwa usahihi?",
+                    scenario = "Katika kikao cha klabu ya Kiswahili mjini Jinja, Musa anawaeleza wanachama wapya kuhusu familia yake kubwa. Anataka kutaja kwa sentensi moja mama yake anayefanya kazi sokoni na ndugu zake wawili wanaosoma Mbale, akitumia vimilikishi na vipatanishi sahihi.",
+                    question = "Ni sentensi ipi iliyo sahihi kabisa kwa upatanisho wa ngeli ya A-WA na nomino za familia?",
                     options = listOf(
-                        "Mama yangu anauza matunda sokoni.",
-                        "Mama wangu ninauza matunda sokoni.",
-                        "Mama changu anauza matunda sokoni.",
-                        "Mama zangu wanauza matunda sokoni."
+                        "Mama wangu ninauza sokoni, nao ndugu wangu wanasoma Mbale.",
+                        "Mama yangu anauza sokoni, nao ndugu zangu wanasoma Mbale.",
+                        "Mama changu anauza sokoni, nao ndugu yangu anasoma Mbale.",
+                        "Mama zangu wameuza sokoni, nao ndugu zangu anasoma Mbale."
                     ),
-                    correctIndex = 0,
-                    explanation = "Nomino za familia kama 'mama' na 'baba' huchukua kimilikishi 'yangu' (umoja) na kiambishi kipatanishi cha ngeli ya A-WA katika kitenzi ('anauza')."
+                    correctIndex = 1,
+                    explanation = "Nomino za ukoo kama 'mama' na 'ndugu' huchukua vimilikishi 'yangu' (umoja) na 'zangu' (wingi), ilhali vitenzi huchukua vipatanishi vya A-WA: 'anauza' na 'wanasoma'."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t1_q4",
-                    scenario = "Wakati wa kumaliza hotuba yake mbele ya wazazi na wanafunzi wa Kidato cha Kwanza, kiongozi wa wanafunzi anataka kuagana na hadhira nzima.",
-                    question = "Je, atumie tamko lipi la kuagana na umati huo?",
+                    scenario = "Wakati wa kumaliza mkutano wa wazazi na walimu katika Shule ya Upili ya Mbale, kiongozi wa wanafunzi anasimama jukwaani kuwaaga wageni wote na pia kumpa pole mzazi mmoja aliyekuwa mgonjwa wiki iliyopita.",
+                    question = "Ni mseto upi wa kauli za kuagana na adabu unaofaa kutumiwa na kiongozi huyo?",
                     options = listOf(
-                        "Kwaheri",
-                        "Kwaherini",
-                        "Sijambo",
-                        "Habari za asubuhi"
+                        "Kwaheri nyote na asante ya chakula.",
+                        "Kwaherini nyote, safari njema, na pole kwa ugonjwa uliokupata.",
+                        "Shikamooni tena, halafu tutakutana marahaba.",
+                        "Karibuni nyote, mimi ninakwenda nyumbani."
                     ),
                     correctIndex = 1,
-                    explanation = "Kwa kuwa anaagana na watu wengi, kiambishi cha wingi '-ni' huongezwa na kuwa 'Kwaherini!'."
+                    explanation = "Kuagana na hadhira kubwa hutumia 'Kwaherini', na kuonyesha huruma kwa mtu aliyepata tatizo au ugonjwa hutumia neno 'Pole'."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t1_q5",
-                    scenario = "Juma na Sarah wametumwa kuwapokea wageni kutoka Tanzania shuleni kwao Masaka. Sarah anajitambulisha yeye na Juma kwa pamoja.",
-                    question = "Ni sentensi ipi sahihi kwa umoja wa nafsi ya kwanza wingi ('Sisi')?",
+                    scenario = "Juma na Sarah wametumwa kuwapokea wanafunzi wageni kutoka Tanzania shuleni kwao Masaka. Sarah anatakiwa kujitambulisha yeye na Juma kama wenyeji, kisha kuwauliza wageni walikotoka kwa heshima.",
+                    question = "Ni utambulisho na swali gani vinavyotumia viwakilishi nafsi kwa usahihi?",
                     options = listOf(
-                        "Sisi tunasoma Kidato cha Kwanza hapa Masaka.",
-                        "Sisi ninasoma Kidato cha Kwanza hapa Masaka.",
-                        "Sisi wanasoma Kidato cha Kwanza hapa Masaka.",
-                        "Sisi unasoma Kidato cha Kwanza hapa Masaka."
+                        "Sisi ninasoma hapa Masaka; wewe unatoka Tanzania?",
+                        "Sisi tunasoma hapa Masaka; je, nyinyi mnatoka mkoa gani wa Tanzania?",
+                        "Mimi tunasoma hapa Masaka; wao mnatoka Tanzania?",
+                        "Nyinyi tunasoma hapa Masaka; sisi wanatoka Tanzania?"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Nafsi ya kwanza wingi ('Sisi') hupatanishwa na 'tu-' ('tunasoma'), nayo nafsi ya pili wingi ('Nyinyi') hupatanishwa na 'm-' ('mnatoka')."
+                ),
+                QuizQuestion(
+                    id = "kis_s1_t1_q6",
+                    scenario = "Katika tamasha la kuwakaribisha wanafunzi wa Kidato cha Kwanza wilayani Fort Portal, mwanafunzi mmoja aliulizwa 'Habari za nyumbani?' akajibu tu 'Nzuri sana' na kunyamaza. Mwalimu wake alimshauri aboreshe jibu lake kulingana na utamaduni wa Kiswahili.",
+                    question = "Kwa nini jibu la 'Nzuri sana' pekee linachukuliwa kuwa halijakamilika katika adabu ya Kiswahili?",
+                    options = listOf(
+                        "Kwa sababu neno 'nzuri' halitumiki kwa nyakati za asubuhi.",
+                        "Kwa sababu msemaji anapaswa kuongeza shukrani ('asante') na kumuuliza mwenzake hali yake pia au kutumia 'Salama / Njema, asante.'",
+                        "Kwa sababu alipaswa kujibu 'Marahaba' hata kwa mwanafunzi mwenzake.",
+                        "Kwa sababu 'Habari za nyumbani?' hujibiwa na wazazi pekee."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Utamaduni wa Kiswahili husisitiza kumshukuru aliyekujulia hali ('asante') na mara nyingi kumrudishia salamu ('na wewe je? / za kwako?')."
+                ),
+                QuizQuestion(
+                    id = "kis_s1_t1_q7",
+                    scenario = "Soma mazungumzo haya ya simu: 'Hujambo mjomba? Mimi ni Okello, mtoto wa dada yako. Sijui bibi yetu anaendeleaje huko kijijini Soroti?' Mjomba anashangaa kwa kuwa Okello hakumsalimia kwa heshima ya umri mwanzoni.",
+                    question = "Okello alipaswa kuanza mazungumzo yake vipi kwa mjomba wake, na neno 'mjomba' lina maana gani halisi katika ukoo?",
+                    options = listOf(
+                        "Alipaswa kuanza kwa 'Shikamoo mjomba!' — na mjomba ni kaka wa mama yako.",
+                        "Alipaswa kuanza kwa 'Mambo mjomba!' — na mjomba ni baba yako mdogo.",
+                        "Alipaswa kuanza kwa 'Hamjambo mjomba!' — na mjomba ni dada wa baba yako.",
+                        "Alipaswa kuanza kwa 'Kwaheri mjomba!' — na mjomba ni babu yako."
                     ),
                     correctIndex = 0,
-                    explanation = "Kiwakilishi nafsi 'Sisi' hupatanishwa na kiambishi 'tu-' katika kitenzi ('tunasoma')."
+                    explanation = "Mjomba ni kaka wa mama (maternal uncle), na kama mkubwa wa ukoo anapaswa kuamkiwa kwa heshima: 'Shikamoo mjomba!'."
                 )
             )
         ),
@@ -156,68 +182,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s1_t2_q1",
-                    scenario = "Katika maabara ya shule mjini Entebbe, mwalimu anawaagiza wanafunzi wa S1 kuandika taarifa kuhusu viti na meza zilizowekwa nje. Kiti kimoja kilikuwa kimevunjika.",
-                    question = "Sentensi 'Kiti kizuri kimevunjika' ikigeuzwa kuwa WINGI itakuwa ipi?",
+                    scenario = "Katika orodha ya ukarabati wa maabara ya sayansi shuleni Entebbe, mwalimu anawaagiza wanafunzi wa S1 waripoti hali ya viti vya mbao na meza za chuma zilizoharibika baada ya mvua.",
+                    question = "Sentensi 'Kiti kizuri na meza imara vimeletwa' inapogeuzwa yote kuwa WINGI itakuwa ipi?",
                     options = listOf(
-                        "Viti mazuri yamevunjika.",
-                        "Viti vizuri vimevunjika.",
-                        "Kiti vizuri vimevunjika.",
-                        "Viti mizuri imevunjika."
+                        "Viti mazuri na mameza imara yameletwa.",
+                        "Viti vizuri na meza imara zimeletwa (au vimeletwa).",
+                        "Viti vizuri na meza zimara zimeletwa.",
+                        "Kiti vizuri na meza imara imeletwa."
                     ),
                     correctIndex = 1,
-                    explanation = "'Kiti' kiko katika ngeli ya KI-VI; wingi wake ni 'Viti' na kipatanishi chake katika kivumishi na kitenzi ni 'vi-' ('vizuri vimevunjika')."
+                    explanation = "'Kiti' (KI-VI) huwa 'Viti vizuri', 'meza' (I-ZI) haibadiliki umbo, na kivumishi 'imara' hakichukui kiambishi cha ngeli."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t2_q2",
-                    scenario = "Wakati wa mradi wa kupanda miti Wilayani Bududa, mwandishi wa habari za shule aliandika kuhusu mti wa mkuyu uliokua haraka.",
-                    question = "Ni sentensi ipi inayoonyesha upatanisho sahihi wa ngeli ya M-MI katika wingi wa 'Mti mrefu umeota'?",
+                    scenario = "Wakati wa kampeni ya kupanda miti katika Wilaya ya Bududa, mwandishi wa gazeti la shule aliandika sentensi yenye makosa matatu ya ngeli: 'Wamkulima hodari walipanda miti mirefu zilizomea haraka karibu na mto marefu.'",
+                    question = "Ni marekebisho yapi yanayowiana kisarufi na ngeli za A-WA na M-MI?",
                     options = listOf(
-                        "Miti mirefu imeota.",
-                        "Miti marefu yameota.",
-                        "Miti mirefu zimeota.",
-                        "Wamiti warefu wameota."
+                        "Wakulima hodari walipanda miti mirefu iliyomea haraka karibu na mto mrefu.",
+                        "Mkulima hodari walipanda miti marefu yaliyomea haraka karibu na mto kirefu.",
+                        "Wakulima wahodari walipanda miti zirefu zilizomea haraka karibu na mto urefu.",
+                        "Wakulima hodari walipanda mamiti marefu zimeota haraka karibu na mto mrefu."
                     ),
                     correctIndex = 0,
-                    explanation = "Ngeli ya M-MI huchukua kiambishi 'mi-' kwa nomino na kivumishi ('miti mirefu') na kipatanishi 'i-' kwenye kitenzi ('imeota')."
+                    explanation = "A-WA wingi ni 'Wakulima hodari' ('hodari' haibadiliki); M-MI wingi ni 'miti mirefu iliyomea'; M-MI umoja ni 'mto mrefu'."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t2_q3",
-                    scenario = "Ratiba ya mtihani wa Kiswahili katika shule ya upili ya Mbarara inaonyesha mtihani utaanza saa 9:30 a.m. asubuhi.",
-                    question = "Saa 9:30 a.m. hutamkwaje kwa usahihi katika saa za Kiswahili?",
+                    scenario = "Ratiba ya basi la Kampala–Mbale inaonyesha kuwa basi la kwanza huondoka saa 7:15 a.m., la pili saa 12:30 p.m., na la mwisho hufika saa 8:45 p.m.",
+                    question = "Nyakati hizo tatu hutamkwaje kwa mpangilio sahihi katika mfumo wa saa za Kiswahili?",
                     options = listOf(
-                        "Saa tisa na nusu asubuhi",
-                        "Saa tatu na nusu asubuhi",
-                        "Saa nne na nusu asubuhi",
-                        "Saa mbili na nusu asubuhi"
+                        "Saa saba na robo asubuhi; Saa kumi na mbili na nusu mchana; Saa nane kasorobo usiku",
+                        "Saa moja na robo asubuhi; Saa sita na nusu mchana; Saa tatu kasorobo usiku",
+                        "Saa mbili na robo asubuhi; Saa saba na nusu mchana; Saa mbili kasorobo usiku",
+                        "Saa moja kasorobo asubuhi; Saa sita na robo mchana; Saa tatu na robo usiku"
                     ),
                     correctIndex = 1,
-                    explanation = "Kuanzia saa 6:00 a.m., saa 9:30 a.m. ni saa 3 na dakika 30 baada ya alfajiri, yaani 'Saa tatu na nusu asubuhi'."
+                    explanation = "7:15 a.m. = Saa 1 na robo asubuhi (7-6=1); 12:30 p.m. = Saa 6 na nusu mchana (12-6=6); 8:45 p.m. = dakika 15 kabla ya saa 3 usiku ('Saa tatu kasorobo usiku')."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t2_q4",
-                    scenario = "Mkulima kutoka Mbale amebeba maembe mengi sokoni. Embe moja limeanguka na kupasuka.",
-                    question = "Ikiwa maembe matano yote yameiva, ni sentensi ipi sahihi kwa ngeli ya LI-YA?",
+                    scenario = "Mkulima kutoka Masaka alipeleka shambani vikapu vya maembe mabichi na mananasi mabivu. Alipofungua kikapu kimoja nyumbani, aligundua embe moja limeoza lakini mananasi yote yalikuwa mazuri.",
+                    question = "Ni sentensi ipi inayoonyesha upatanisho sahihi wa ngeli ya LI-YA kwa matunda hayo mawili?",
                     options = listOf(
-                        "Maembe matano zimeiva.",
-                        "Maembe matano yameiva.",
-                        "Maembe matano wameiva.",
-                        "Maembe matano imeiva."
+                        "Embe moja imeoza, lakini mananasi yote zimebaki mazuri.",
+                        "Embe moja limeoza, lakini mananasi yote yamebaki mazuri.",
+                        "Maembe moja yameoza, lakini nanasi yote limebaki nzuri.",
+                        "Embe moja kimeoza, lakini mananasi yote vimebaki vizuri."
                     ),
                     correctIndex = 1,
-                    explanation = "'Embe/Maembe' iko katika ngeli ya LI-YA; wingi hutumia kipatanishi 'ya-' ('Maembe yameiva')."
+                    explanation = "'Embe' (LI-YA umoja) hutumia kipatanishi 'li-' ('limeoza'), ilhali 'mananasi' (LI-YA wingi) hutumia 'ya-' ('yote yamebaki mazuri')."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t2_q5",
-                    scenario = "Katika orodha ya vifaa vya darasa, wanafunzi wameandika: 'Kalamu zote ziko mezani.' Mgeni anauliza kuhusu kalamu moja nyekundu iliyopotea.",
-                    question = "Sentensi sahihi ya umoja wa ngeli ya I-ZI kwa kalamu hiyo ni ipi?",
+                    scenario = "Katika orodha ya vifaa vya darasa la S1, kalamu za bluu zilikuwa nyingi lakini nyumba ya mlinzi ilikuwa moja tu. Mwanafunzi aliambiwa atunge sentensi moja inayotumia nomino zote mbili kwa ngeli ya I-ZI (umoja na wingi).",
+                    question = "Sentensi ipi haina kosa lolote la upatanisho wa ngeli ya I-ZI?",
                     options = listOf(
-                        "Kalamu nyekundu kimepotea.",
-                        "Kalamu nyekundu imepotea.",
-                        "Kalamu nyekundu limepotea.",
-                        "Kalamu nyekundu umepotea."
+                        "Nyumba moja imepakwa rangi, na kalamu zote zimewekwa sandukuni.",
+                        "Nyumba moja zimepakwa rangi, na kalamu zote imewekwa sandukuni.",
+                        "Manyumba moja yamepakwa rangi, na vikalamu vyote vimewekwa sandukuni.",
+                        "Nyumba moja umepakwa rangi, na kalamu zote yamewekwa sandukuni."
                     ),
-                    correctIndex = 1,
-                    explanation = "'Kalamu' iko katika ngeli ya I-ZI (N-N); umoja hutumia kipatanishi 'i-' ('imepotea') na wingi hutumia 'zi-' ('zimepotea')."
+                    correctIndex = 0,
+                    explanation = "Katika ngeli ya I-ZI (N-N), umbo la nomino halibadiliki lakini kipatanishi cha umoja ni 'i-' ('nyumba imepakwa') na cha wingi ni 'zi-' ('kalamu zimewekwa')."
+                ),
+                QuizQuestion(
+                    id = "kis_s1_t2_q6",
+                    scenario = "Kalenda ya mikutano ya mwezi wa tano shuleni Lira inaanza siku ya Jumamosi na kumalizika siku ya Jumatano ya wiki inayofuata. Mwanafunzi mpya anachanganya 'Jumamosi' na 'Jumatatu' kama siku ya kwanza ya Kiswahili.",
+                    question = "Kwa nini siku ya 'Jumatatu' huitwa hivyo ilhali wengi huiita siku ya kwanza ya kazi?",
+                    options = listOf(
+                        "Kwa sababu katika kalenda ya Kiswahili, Jumamosi ni siku ya kwanza baada ya Ijumaa, Jumapili ya pili, na Jumatatu ni siku ya tatu.",
+                        "Kwa sababu Jumatatu huja kabla ya Jumapili katika wiki.",
+                        "Kwa sababu Alhamisi ndiyo siku ya kwanza ya wiki.",
+                        "Kwa sababu Ijumaa haina jina la tarakimu yoyote."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Katika mfumo wa Kiswahili unaoanza baada ya Ijumaa: Jumamosi (1), Jumapili (2), Jumatatu (3), Jumanne (4), Jumatano (5)."
+                ),
+                QuizQuestion(
+                    id = "kis_s1_t2_q7",
+                    scenario = "Soma sentensi hii ya mwanafunzi anayezungumzia wanyama wa Murchison Falls: 'Swala wadogo wanatoka mtoni, ilhali chura mdogo anakaa karibu na mawe makubwa.' Mwalimu anamwuliza kuhusu ngeli ya 'swala' na 'chura'.",
+                    question = "Kwa nini 'swala' na 'chura' hutumia vipatanishi 'a-/wa-' badala ya 'i-/zi-' au 'ki-/vi-'?",
+                    options = listOf(
+                        "Kwa sababu viumbe hai wote (watu, wanyama, ndege, wadudu, samaki) huwekwa katika ngeli ya A-WA hata kama muundo wa neno hauna m-/wa-.",
+                        "Kwa sababu majina yote mafupi huwekwa kwenye ngeli ya A-WA.",
+                        "Kwa sababu chura huanza na herufi 'ch' kama chakula.",
+                        "Kwa sababu swala wanaishi katika maji."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Kanuni ya kisarufi ya A-WA ni ya kimaana: wanyama wote kama 'chura', 'swala', 'simba', na 'samaki' hupatanishwa kwa a-/wa- ('chura mmoja / chura wengi')."
                 )
             )
         ),
@@ -265,68 +317,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s1_t3_q1",
-                    scenario = "Katika kikao cha kamati ya usafi shuleni Soroti, katibu anarekodi kuwa wanafunzi wa Kidato cha Kwanza walisafisha uwanja wote jana, lakini hawakugusa maabara.",
-                    question = "Kama unakanusha sentensi 'Wanafunzi walisafisha maabara jana', ipi ni sahihi?",
+                    scenario = "Katika kikao cha kamati ya usafi shuleni Soroti, katibu anarekodi kuwa wanafunzi wa Kidato cha Kwanza walisafisha uwanja wote jana jioni, lakini hawakugusa maabara kwa sababu funguo hazikupatikana. Mwalimu anamtaka akanushe sentensi ya awali: 'Wanafunzi walisafisha maabara na kulima bustani jana.'",
+                    question = "Ipi ni njia sahihi ya kukanusha vitenzi vyote viwili katika wakati uliopita?",
                     options = listOf(
-                        "Wanafunzi hawalisafisha maabara jana.",
-                        "Wanafunzi hawakusafisha maabara jana.",
-                        "Wanafunzi hawajasafisha maabara jana.",
-                        "Wanafunzi hawasafishi maabara jana."
+                        "Wanafunzi hawalisafisha maabara wala hawakulima bustani jana.",
+                        "Wanafunzi hawakusafisha maabara wala hawakulima bustani jana.",
+                        "Wanafunzi hawajasafisha maabara wala hawajalima bustani jana.",
+                        "Wanafunzi hawasafishi maabara wala hawalimi bustani jana."
                     ),
                     correctIndex = 1,
-                    explanation = "Katika wakati uliopita (-li-), ukanusho huondoa '-li-' na kutumia '-ku-' pamoja na kiambishi kanushi 'hawa-' -> 'hawakusafisha'."
+                    explanation = "Wakati uliopita (-li-) hukanushwa kwa kuondoa '-li-' na kutumia '-ku-' bila kubadilisha kiishio '-a' ('hawakusafisha', 'hawakulima')."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t3_q2",
-                    scenario = "Mwalimu wa zamu anauliza kama mgeni rasmi tayari amewasili ukumbini. Mwanafunzi anajibu kuwa mgeni bado yuko njiani.",
-                    question = "Jibu sahihi la kukanusha 'Mgeni amewasili' ('ame-' wakati timilifu) ni lipi?",
+                    scenario = "Mwalimu wa zamu anauliza kama mgeni rasmi tayari amewasili ukumbini na kama chakula kimepakuliwa. Mwanafunzi anajibu kuwa mgeni bado yuko njiani kutoka Kampala, hali kadhalika chakula bado kinapikwa jikoni.",
+                    question = "Ni jibu lipi linalotumia ukanusho sahihi wa wakati timilifu (-me-) kwa nomino zote mbili?",
                     options = listOf(
-                        "Mgeni hakuwasili.",
-                        "Mgeni hajawasili.",
-                        "Mgeni hawasili.",
-                        "Mgeni hatawasili."
+                        "Mgeni hakuwasili na chakula hakikupakuliwa.",
+                        "Mgeni hajawasili na chakula hakijapakuliwa.",
+                        "Mgeni hawasili na chakula hakipakuliwi.",
+                        "Mgeni hatawasili na chakula hakitapakuliwa."
                     ),
                     correctIndex = 1,
-                    explanation = "Wakati timilifu (-me-) hukanushwa kwa kiambishi '-ja-' chenye maana ya 'not yet' ('hajawasili')."
+                    explanation = "Ukanusho wa wakati timilifu ('amewasili', 'kimepakuliwa') hutumia kiambishi '-ja-' chenye maana ya 'not yet': 'hajawasili' (A-WA) na 'hakijapakuliwa' (KI-VI)."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t3_q3",
-                    scenario = "Katika insha fupi kuhusu utaratibu wa shule za Uganda, Kato anataka kueleza tabia ya kila siku kwamba wanafunzi wote huamka saa kumi na mbili alfajiri.",
-                    question = "Ni sentensi ipi inayotumia wakati wa mazoea (hu-) kwa usahihi wa kisarufi?",
+                    scenario = "Katika insha kuhusu ratiba ya shule za bweni nchini Uganda, Kato aliandika: 'Kila siku asubuhi wanafunzi wanahuamka mapema, kisha mwalimu mkuu anahutuhutubia.' Mwalimu wa Kiswahili aligundua kosa la kuchanganya viambishi viwili vya nyakati.",
+                    question = "Sentensi hiyo inapaswa kusahihishwa vipi ili itumie wakati wa mazoea kwa ufasaha?",
                     options = listOf(
-                        "Wanafunzi wanahuamka mapema kila siku.",
-                        "Wanafunzi huamka mapema kila siku.",
-                        "Wanafunzi wahuamka mapema kila siku.",
-                        "Wanafunzi lihuamka mapema kila siku."
+                        "Kila siku asubuhi wanafunzi wahuamka mapema, kisha mwalimu mkuu ahutuhutubia.",
+                        "Kila siku asubuhi wanafunzi huamka mapema, kisha mwalimu mkuu hutuhutubia.",
+                        "Kila siku asubuhi wanafunzi lihuamka mapema, kisha mwalimu mkuu lihutuhutubia.",
+                        "Kila siku asubuhi wanafunzi wanakuamka mapema, kisha mwalimu mkuu anakuhutubia."
                     ),
                     correctIndex = 1,
-                    explanation = "Kiambishi cha mazoea 'hu-' hakitumii kiambishi cha nafsi wala ngeli mbele yake ('huamka', si 'wahuamka')."
+                    explanation = "Kiambishi cha mazoea 'hu-' hakiruhusu kiambishi cha nafsi wala wakati mwingine ('wanahu-' ni kosa); huandikwa moja kwa moja na mzizi ('huamka', 'hutuhutubia')."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t3_q4",
-                    scenario = "Daktari wa shule anamwambia mwanafunzi aliyepimwa malaria: 'Unakunywa maji ya kuchemsha kila siku?' Mwanafunzi anakiri kuwa bado hafanyi hivyo.",
-                    question = "Mwanafunzi atakanushaje sentensi 'Ninakunywa dawa sasa' kwa wakati uliopo?",
+                    scenario = "Daktari wa kituo cha afya cha Iganga anamwambia mwanafunzi aliyepimwa malaria: 'Ninakunywa chai moto asubuhi, je wewe unakunywa dawa yako sasa hivi na unajibu maswali?' Mwanafunzi anajibu kuwa hanywi dawa sasa lakini anajibu maswali.",
+                    question = "Ni upi ukanusho sahihi wa 'Ninakunywa dawa' na 'Anajibu maswali' katika wakati uliopo?",
                     options = listOf(
-                        "Sikunywa dawa sasa.",
-                        "Sinywi dawa sasa.",
-                        "Sinakunywi dawa sasa.",
-                        "Sijanywa dawa sasa."
+                        "Sikunywa dawa; hajibi maswali.",
+                        "Sinywi dawa; hajibu maswali.",
+                        "Sinakunywi dawa; hajibiwi maswali.",
+                        "Sijanywa dawa; hakujibu maswali."
                     ),
                     correctIndex = 1,
-                    explanation = "Kitenzi chenye silabi moja 'nywa' (kunywa) katika wakati uliopo kanushi hupoteza 'ku-', huchukua 'si-' na hubadilisha '-a' kuwa '-i': 'Sinywi'."
+                    explanation = "Kitenzi cha silabi moja 'kunywa' hupoteza 'ku-' na kubadili '-a' kuwa '-i' ('Sinywi'), ilhali kitenzi chenye asili ya Kiarabu kama 'jibu' hakibadili '-u' kuwa '-i' ('hajibu')."
                 ),
                 QuizQuestion(
                     id = "kis_s1_t3_q5",
-                    scenario = "Bodi ya shule imeamua kuahirisha safari ya michezo hadi muhula ujao kutokana na mvua nyingi Wilayani Kabale.",
-                    question = "Ipi ni tafsiri sahihi ya ukanusho wa wakati ujao: 'Timu yetu itasafiri kesho'?",
+                    scenario = "Bodi ya shule ya Mukono imeamua kuahirisha safari ya michezo hadi muhula ujao kutokana na mafuriko, hivyo wachezaji hawatapanda basi kesho wala hawatacheza fainali wiki hii.",
+                    question = "Ikiwa tunageuza maamuzi hayo kuwa sentensi yakinifu (affirmative) katika wakati ujao (-ta-), ipi ni sahihi?",
                     options = listOf(
-                        "Timu yetu haikusafiri kesho.",
-                        "Timu yetu haitasafiri kesho.",
-                        "Timu yetu haijasafiri kesho.",
-                        "Timu yetu haisafiri kesho."
+                        "Wachezaji walipanda basi kesho na walicheza fainali wiki hii.",
+                        "Wachezaji watapanda basi kesho na watacheza fainali wiki hii.",
+                        "Wachezaji wamepanda basi kesho na wamecheza fainali wiki hii.",
+                        "Wachezaji hupanda basi kesho na hucheza fainali wiki hii."
                     ),
                     correctIndex = 1,
-                    explanation = "Wakati ujao (-ta-) huhifadhi '-ta-' yake na kuongeza kiambishi kanushi cha ngeli ya I-ZI ('hai-') -> 'haitasafiri'."
+                    explanation = "Wakati ujao hutumia kiambishi '-ta-' pamoja na vipatanishi yakinifu vya A-WA wingi ('wa-'): 'watapanda' na 'watacheza'."
+                ),
+                QuizQuestion(
+                    id = "kis_s1_t3_q6",
+                    scenario = "Katika zoezi la kuchambua vitenzi, mwalimu ameandika ubaoni neno: 'Walitusaidia'. Anawaambia wanafunzi waonyeshe mpangilio halisi wa viambishi vinne vilivyounda neno hilo moja.",
+                    question = "Mpangilio sahihi wa vipande vya kitenzi 'Walitusaidia' ni upi?",
+                    options = listOf(
+                        "Wa- (wakati) + -li- (nafsi) + -tu- (mzizi) + -saidia (kiishio)",
+                        "Wa- (nafsi ya 3 wingi) + -li- (wakati uliopita) + -tu- (yambwa/sisi) + -saidia (mzizi na kiishio)",
+                        "Wali- (mzizi) + -tu- (wakati) + -saidi- (nafsi) + -a (yambwa)",
+                        "Wa- (ngeli ya M-MI) + -li- (mazoea) + -tu- (ukanusho) + -saidia (mzizi)"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Kitenzi cha Kiswahili hufuata utaratibu wa: Kiima/Nafsi ('wa-') + Wakati ('-li-') + Yambwa/Mtendwa ('-tu-') + Mzizi na Kiishio ('-saidia')."
+                ),
+                QuizQuestion(
+                    id = "kis_s1_t3_q7",
+                    scenario = "Mzazi mmoja huko Kabale aliwaonya wanawe: 'Msiende mtoni peke yenu jioni!' Katika mtihani, mwanafunzi anaulizwa atambue aina ya ukanusho huo na namna ya kuusema kwa mtu mmoja (umoja).",
+                    question = "Amri kanushi kwa mtu mmoja badala ya 'Msiende mtoni' ni ipi?",
+                    options = listOf(
+                        "Hauendi mtoni!",
+                        "Usiende mtoni!",
+                        "Hukuenda mtoni!",
+                        "Bado hujaenda mtoni!"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Ukanusho wa amri (negative imperative/subjunctive) hutumia '-si-' na kubadili '-a' kuwa '-e': 'Nenda!' -> 'Usiende!' (umoja) / 'Msiende!' (wingi)."
                 )
             )
         ),
@@ -373,63 +451,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s2_t1_q1",
-                    scenario = "Katika soko la mpakani Busia, mfanyabiashara kutoka Jinja ananunua gunia la maharagwe lenye bei ya UGX 150,000 na kupewa punguzo la UGX 25,000.",
-                    question = "Bei mpya anayolipa (UGX 125,000) hutamkwaje kwa Kiswahili sanifu?",
+                    scenario = "Katika soko la mpakani Busia, mfanyabiashara kutoka Jinja ananunua magunia matatu ya maharagwe yenye bei ya awali UGX 120,000 kila moja. Kwa kuwa amenunua kwa jumla, muuzaji anampa punguzo la jumla la UGX 45,000 kwenye bili yote.",
+                    question = "Kiasi cha mwisho anacholipa mfanyabiashara huyo (UGX 315,000) hutamkwaje kwa Kiswahili sanifu?",
                     options = listOf(
-                        "Shilingi elfu kumi na mbili na mia tano",
-                        "Shilingi laki moja na elfu ishirini na tano",
-                        "Shilingi milioni moja na elfu ishirini na tano",
-                        "Shilingi elfu mia mbili na hamsini"
+                        "Shilingi elfu thelathini na moja na mia tano",
+                        "Shilingi laki tatu na elfu kumi na tano",
+                        "Shilingi milioni tatu na elfu kumi na tano",
+                        "Shilingi laki tatu na mia kumi na tano"
                     ),
                     correctIndex = 1,
-                    explanation = "100,000 ni 'laki moja' (au elfu mia moja) na 25,000 ni 'elfu ishirini na tano', hivyo 125,000 ni 'laki moja na elfu ishirini na tano'."
+                    explanation = "3 x 120,000 = 360,000; ukitoa 45,000 unapata 315,000. 300,000 ni 'laki tatu' na 15,000 ni 'elfu kumi na tano'."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t1_q2",
-                    scenario = "Mwanafunzi wa S2 ameandika tangazo la duka la shule akisifia bidhaa zao: 'Tunauza vitabu ________ na chaki ________ kwa bei ________.'",
-                    question = "Ni kundi lipi la vivumishi linalokamilisha tangazo hilo kwa usahihi wa kisarufi?",
+                    scenario = "Mwanafunzi wa S2 ameandika tangazo la duka la ushirika wa shule akiandika: 'Tunauza madaftari ________, mikoba ________, maji ________ ya kunywa, na vitabu kwa bei ________ sana.'",
+                    question = "Ni kundi lipi la vivumishi linalokamilisha nafasi hizo nne kwa usahihi kamili wa kisarufi?",
                     options = listOf(
-                        "vizuri ... masafi ... marahisi",
-                        "vizuri ... safi ... rahisi",
-                        "mazuri ... safi ... rahisi",
-                        "zuri ... msafi ... kirahisi"
+                        "mazuri ... mikubwa ... masafi ... marahisi",
+                        "mazuri ... mikubwa ... safi ... rahisi",
+                        "vizuri ... wakubwa ... safi ... rahisi",
+                        "nzuri ... mkubwa ... msafi ... kirahisi"
                     ),
                     correctIndex = 1,
-                    explanation = "'Vitabu' (ngeli ya KI-VI) huchukua 'vizuri', ilhali 'safi' na 'rahisi' ni vivumishi visivyobadilika kamwe kwa viambishi vya ngeli."
+                    explanation = "'Madaftari' (LI-YA wingi) -> 'mazuri'; 'mikoba' (M-MI wingi) -> 'mikubwa'; ilhali 'safi' na 'rahisi' ni vivumishi visivyochukua viambishi kamwe."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t1_q3",
-                    scenario = "Mteja amemaliza kulipia sare za shule katika duka la Kampala na anataka uthibitisho wa maandishi ili amwonyeshe mzazi wake nyumbani.",
-                    question = "Anapaswa kumwomba muuzaji kitu gani?",
+                    scenario = "Baada ya kununua sare za shule zenye thamani ya UGX 85,000 katika duka la Owino, mteja analipa noti ya UGX 100,000. Muuzaji anamrudishia UGX 15,000 bila kumpa hati yoyote ya malipo, lakini baba yake anadai ushahidi wa maandishi.",
+                    question = "Katika msamiati wa biashara, UGX 15,000 na hati ya uthibitisho wa malipo huitwaje mtawalia?",
                     options = listOf(
-                        "Tafadhali nipe hasara.",
-                        "Tafadhali nipe risiti.",
-                        "Tafadhali nipe mizani.",
-                        "Tafadhali nipe faida."
+                        "Hasara na mizani",
+                        "Chenji (baki) na risiti",
+                        "Faida na punguzo",
+                        "Kipimo na deni"
                     ),
                     correctIndex = 1,
-                    explanation = "'Risiti' ni hati ya uthibitisho wa malipo; 'mizani' ni kifaa cha kupimia uzito."
+                    explanation = "Fedha inayobaki baada ya kutoa noti kubwa ni 'chenji' (baki), na karatasi ya kuthibitisha malipo ni 'risiti'."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t1_q4",
-                    scenario = "Muuzaji wa matunda sokoni Kalerwe anaulizwa na mgeni kutoka Arusha: 'Una vikapu ________ vya nyanya?'",
-                    question = "Kiambishi sahihi cha neno '-ngapi' kwa nomino 'vikapu' ni kipi?",
-                    options = listOf("wangapi", "mingapi", "vingapi", "mangapi"),
-                    correctIndex = 2,
-                    explanation = "'Vikapu' iko katika ngeli ya KI-VI (wingi), hivyo kivumishi cha idadi '-ngapi' huchukua 'vi-' na kuwa 'vingapi'."
+                    scenario = "Muuzaji wa matunda sokoni Kalerwe anaulizwa na mnunuzi wa hoteli kuhusu idadi ya bidhaa: 'Una vikapu ________ vya nyanya, mapapai ________ yaliyoiva, na wateja ________ tangu asubuhi?'",
+                    question = "Ni mpangilio upi wa kiulizi '-ngapi' unaopatana na nomino hizo tatu?",
+                    options = listOf(
+                        "vingapi ... mangapi ... wangapi",
+                        "wangapi ... vingapi ... mangapi",
+                        "mingapi ... yangapi ... wangapi",
+                        "vingapi ... mingapi ... ngapi"
+                    ),
+                    correctIndex = 0,
+                    explanation = "'Vikapu' (KI-VI) -> 'vingapi'; 'mapapai' (LI-YA) -> 'mangapi'; 'wateja' (A-WA) -> 'wangapi'."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t1_q5",
-                    scenario = "Kato alitaka kununua viatu vipya, ________ bei yake ilikuwa juu sana ________ hakununua siku hiyo.",
-                    question = "Ni jozi ipi ya viunganishi inayoleta mantiki sahihi katika sentensi ya Kato?",
+                    scenario = "Kato alikuwa na akiba ndogo mfukoni, ________ alitaka kununua kamusi mpya ya Kiswahili. Muuzaji alimpunguzia bei ________ mwishoni mwa mwezi walikuwa wakifunga hesabu, ________ Kato alifanikiwa kuinunua kwa furaha.",
+                    question = "Ni seti ipi ya viunganishi inayounganisha mawazo hayo matatu kimantiki?",
                     options = listOf(
-                        "kwa sababu ... ingawa",
-                        "lakini ... kwa hivyo",
-                        "pia ... badala ya",
-                        "ingawa ... lakini"
+                        "kwa sababu ... ingawa ... badala ya",
+                        "ingawa ... kwa kuwa ... kwa hivyo",
+                        "lakini ... kama ... wala",
+                        "au ... badala ya ... ingawa"
                     ),
                     correctIndex = 1,
-                    explanation = "Sehemu ya pili inaonyesha ukinzani ('lakini bei ilikuwa juu'), na sehemu ya tatu inaonyesha matokeo ('kwa hivyo hakununua')."
+                    explanation = "'Ingawa' huonyesha hali ngumu mwanzoni (au ukinzani), 'kwa kuwa' huonyesha sababu ya kupunguziwa bei, na 'kwa hivyo' huleta matokeo ya kufanikiwa kuinunua."
+                ),
+                QuizQuestion(
+                    id = "kis_s2_t1_q6",
+                    scenario = "Katika maonyesho ya ujasiriamali shuleni Mbale, kikundi cha wanafunzi kilitumia UGX 40,000 kutengeneza sabuni za maji na kuuza chupa zote kwa UGX 65,000. Mwalimu aliwauliza wafafanue matokeo yao ya kibiashara kwa Kiswahili.",
+                    question = "Ni kauli ipi ya kibiashara iliyo sahihi kutokana na hesabu hiyo?",
+                    options = listOf(
+                        "Kikundi kilipata hasara ya shilingi elfu ishirini na tano.",
+                        "Kikundi kilipata faida ya shilingi elfu ishirini na tano.",
+                        "Kikundi kilitoa punguzo la shilingi laki moja na elfu tano.",
+                        "Kikundi hakikuuza chochote kwa sababu bidhaa zilikuwa ghali."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Mapato (65,000) yakizidi mtaji/gharama (40,000), tofauti ya 25,000 ni 'faida ya shilingi elfu ishirini na tano'."
+                ),
+                QuizQuestion(
+                    id = "kis_s2_t1_q7",
+                    scenario = "Mtalii kutoka Nairobi anaingia katika duka la sanaa mjini Kampala na kutaka kupata punguzo la bei kwa heshima badala ya kumfokea muuzaji. Mfanyabiashara mwenzako anakusikia ukimfundisha maneno bora ya kutumia.",
+                    question = "Ni ombi lipi la kirafiki na heshima linalofaa zaidi katika mazungumzo ya sokoni?",
+                    options = listOf(
+                        "Leta haraka! Bei yako ni ya wizi!",
+                        "Samahani ndugu, bidhaa hii ni nzuri; unaweza kunipunguzia bei kidogo tafadhali?",
+                        "Sitaki risiti, chukua pesa kidogo tu.",
+                        "Mimi nina pesa nyingi kuliko duka lako lote."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Lugha ya biashara ya Afrika Mashariki hutanguliza adabu ('Samahani', 'tafadhali') na kusifu ubora kabla ya kuomba punguzo."
                 )
             )
         ),
@@ -476,68 +585,89 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s2_t2_q1",
-                    scenario = "Katika ripoti ya Klabu ya Mazingira ya shule ya Mbale kuhusu maporomoko ya ardhi kwenye miteremko ya Mlima Elgon, katibu anaeleza kilicho ndani ya mfereji wa maji.",
-                    question = "Ni sentensi ipi inayotumia kipatanishi sahihi cha mahali 'NDANI ya mfereji' (ngeli ya MU-)?",
+                    scenario = "Katika ripoti ya Klabu ya Mazingira ya shule ya Mbale kuhusu maporomoko ya ardhi kwenye miteremko ya Mlima Elgon, katibu anaeleza mambo matatu: mahali maalumu palipowekwa pipa la taka langoni, eneo pana la kijiji lenye ukame, na vilivyomo ndani ya mfereji wa maji.",
+                    question = "Ni sentensi ipi inayotumia ngeli zote tatu za mahali (PA-KU-MU) katika maeneo hayo mtawalia?",
                     options = listOf(
-                        "Ndani ya mfereji pana takataka nyingi.",
-                        "Ndani ya mfereji mna takataka nyingi.",
-                        "Ndani ya mfereji kuna mti mmoja.",
-                        "Ndani ya mfereji zina takataka nyingi."
+                        "Hapa langoni pana pipa, kule kijijini kuna ukame, na humo mferejini mna taka.",
+                        "Humu langoni mna pipa, hapa kijijini pana ukame, na kule mferejini kuna taka.",
+                        "Kule langoni kuna pipa, humo kijijini mna ukame, na hapa mferejini pana taka.",
+                        "Hapa langoni pako pipa, kule kijijini mko ukame, na humo mferejini kuna taka."
                     ),
-                    correctIndex = 1,
-                    explanation = "Kuonyesha kilicho ndani ya eneo au chombo hutumia ngeli ya MU- yenye kipatanishi 'm-' ('mna')."
+                    correctIndex = 0,
+                    explanation = "Ngeli ya mahali: PA- (mahali dhahiri/husika -> 'pana'), KU- (eneo pana -> 'kuna'), na MU- (ndani ya kitu/mfereji -> 'mna')."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t2_q2",
-                    scenario = "Mwalimu wa Jiografia anamwagiza Baraka atunge sentensi inayoonyesha kuwa mto Nile una urefu mkubwa zaidi ya mito mingine yote barani Afrika.",
-                    question = "Ni sentensi ipi iliyo sahihi kisarufi?",
+                    scenario = "Mwalimu wa Jiografia anamwagiza Baraka atunge sentensi mbili za ulinganisho: ya kwanza ikilinganisha ukubwa wa Ziwa Viktoria na Ziwa Kyoga, na ya pili ikionyesha kuwa Mlima Rwenzori unazidi milima yote nchini Uganda kwa urefu.",
+                    question = "Ni jozi ipi ya sentensi za ulinganisho iliyo sahihi kisarufi?",
                     options = listOf(
-                        "Mto Nile ni mrefu kuliko mito yote barani Afrika.",
-                        "Mto Nile ni kirefu kuliko mito yote barani Afrika.",
-                        "Mto Nile ni mrefu kama mito yote barani Afrika.",
-                        "Mto Nile ni mrefu sana kwa mito."
+                        "Ziwa Viktoria ni kubwa kuliko Ziwa Kyoga; Mlima Rwenzori ni mrefu kuliko milima yote nchini Uganda.",
+                        "Ziwa Viktoria ni mkubwa kuliko Ziwa Kyoga; Mlima Rwenzori ni kirefu kuliko milima yote nchini Uganda.",
+                        "Ziwa Viktoria ni kubwa kama Ziwa Kyoga; Mlima Rwenzori ni mrefu zaidi kwa milima.",
+                        "Ziwa Viktoria ni kubwa zaidi ya Ziwa Kyoga; Mlima Rwenzori ni marefu kuliko milima yote."
                     ),
                     correctIndex = 0,
-                    explanation = "'Mto' iko ngeli ya M-MI (umoja: 'mrefu'), na ulinganisho wa kiwango cha juu hutumia 'kuliko mito yote'."
+                    explanation = "'Ziwa' liko ngeli ya LI-YA (kivumishi bila kiambishi: 'kubwa'), 'Mlima' liko ngeli ya M-MI ('mrefu'), na ulinganisho hutumia 'kuliko'."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t2_q3",
-                    scenario = "Kijiji cha Nakasongola kimekumbwa na kiangazi kikali baada ya wakazi wengi kukata miti kwa ajili ya kuchoma mkaa.",
-                    question = "Ni kundi lipi la hatua linaloelezwa kwa Kiswahili sanifu kama suluhu ya kudumu?",
+                    scenario = "Kijiji cha Nakasongola kimekumbwa na kiangazi kikali baada ya wakazi wengi kukata miti ya asili kwa ajili ya kuchoma mkaa. Baadaye, mvua ya ghafla iliponyesha, udongo wote wenye rutuba ulisombwa bondeni.",
+                    question = "Ni dhana zipi mbili za kimazingira zinazojitokeza katika kisa hiki, na suluhu ipi ya pamoja inafaa zaidi?",
                     options = listOf(
-                        "Kupanda miti kwa wingi na kutumia majiko sanifu yanayookoa nishati.",
-                        "Kuchoma nyasi zote kabla ya msimu wa mvua.",
-                        "Kutupa plastiki mtoni ili kuongeza maji.",
-                        "Kuvunja mabwawa ya jamii wakati wa kiangazi."
+                        "Uchafuzi wa hewa na mafuriko — suluhu ni kujenga barabara za lami pekee.",
+                        "Ukataji miti na mmomonyoko wa udongo — suluhu ni upandaji miti na matumizi ya majiko sanifu yanayookoa nishati.",
+                        "Kuhifadhi maeneo oevu — suluhu ni kuongeza uchomaji wa mkaa wa mawe.",
+                        "Kuchakata plastiki — suluhu ni kufyeka nyasi zote kabla ya msimu wa mvua."
                     ),
-                    correctIndex = 0,
-                    explanation = "Kupanda miti (upandaji miti) na kutumia majiko banifu hupunguza ukataji miti na kurejesha rutuba na mvua."
+                    correctIndex = 1,
+                    explanation = "Kukata miti ovyo husababisha uharibifu wa ardhi na mmomonyoko wa udongo; kupanda miti na kutumia nishati mbadala/majiko sanifu ni suluhu endelevu."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t2_q4",
-                    scenario = "Katika insha ya mazingira, mwanafunzi aliandika: 'Jana tulikwenda Kampalani kwa mkutano wa mazingira msituni.' Mwalimu aliweka alama nyekundu kwenye neno moja.",
-                    question = "Kwa nini neno 'Kampalani' si sahihi kisarufi, na lirekebishwe vipi?",
+                    scenario = "Katika insha ya mazingira, mwanafunzi aliandika: 'Jana tulikwenda Kampalani kwa mkutano wa kutetea msituni wa Mabira, halafu tukarudi Kabaleni jioni.' Mwalimu aliweka alama nyekundu kwenye maneno matatu.",
+                    question = "Ni marekebisho yapi yanayozingatia kanuni ya kiambishi '-ni' kwa majina maalumu na nomino za kawaida?",
                     options = listOf(
-                        "Majina ya miji na nchi hayapokei '-ni'; tumia 'mjini Kampala' au 'katika jiji la Kampala'.",
-                        "'Msituni' ndilo lisilo sahihi na liwe 'msituani'.",
-                        "Neno 'jana' halitumiki pamoja na wakati uliopita.",
-                        "Kampala linapaswa kuandikwa kwa herufi ndogo."
+                        "Jana tulikwenda katika jiji la Kampala kwa mkutano wa kutetea msitu wa Mabira, halafu tukarudi Kabale jioni.",
+                        "Jana tulikwenda Kampalani kwa mkutano wa kutetea msitu wa Mabira, halafu tukarudi mjini Kabale jioni.",
+                        "Jana tulikwenda Kampala kwa mkutano wa kutetea msituani wa Mabira, halafu tukarudi Kabale jioni.",
+                        "Jana tulikwenda mjini Kampala kwa mkutano wa kutetea msituni wa Mabira, halafu tukarudi Kabaleni jioni."
                     ),
                     correctIndex = 0,
-                    explanation = "Majina maalumu ya miji, wilaya, na nchi (Kampala, Jinja, Uganda) hayavikwi kiambishi '-ni'."
+                    explanation = "Majina maalumu ya miji/wilaya (Kampala, Kabale) hayapokei '-ni', na nomino yenye kivumishi maalumu ('msitu wa Mabira') hubaki bila '-ni'."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t2_q5",
-                    scenario = "Afisa wa NEMA anawashauri wakazi wa kando ya Ziwa Victoria namna ya kuondoa taka ngumu karibu na fukwe.",
-                    question = "Ni kielezi kipi cha namna kinachoonyesha uangalifu na umakini katika kazi hiyo?",
+                    scenario = "Afisa wa NEMA anawashauri wakazi wa kando ya Ziwa Victoria namna ya kuchambua taka za plastiki, kuzikusanya mara kwa mara, na kuziweka nje ya vyanzo vya maji.",
+                    question = "Ni sentensi ipi iliyo na vielezi viwili—kielezi cha NAMNA na kielezi cha MARUDIO/WAKATI—kwa usahihi?",
                     options = listOf(
-                        "Tuchambue taka kwa uangalifu kabla ya kuzichakata.",
-                        "Tuchambue taka kwa uvivu mwingi.",
-                        "Tuchambue taka kesho kutwa.",
-                        "Tuchambue taka kule mlimani."
+                        "Wakazi huchambua taka kwa uangalifu kila wiki ili kulinda ziwa.",
+                        "Wakazi huchambua taka kule mlimani karibu na soko.",
+                        "Wakazi huchambua taka chafu na chupa ndefu.",
+                        "Wakazi wote walinunua mifuko mikubwa sokoni."
                     ),
                     correctIndex = 0,
-                    explanation = "'Kwa uangalifu' ni kielezi cha namna kinachoonyesha umakini wa ufanyaji wa kitendo."
+                    explanation = "'Kwa uangalifu' ni kielezi cha namna (how), na 'kila wiki' ni kielezi cha marudio/wakati (how often)."
+                ),
+                QuizQuestion(
+                    id = "kis_s2_t2_q6",
+                    scenario = "Wakati wa ukame mrefu kaskazini mwa Uganda, wafugaji walihama na mifugo yao kutafuta malisho. Mwezi uliofuata, mvua nyingi zilinyesha na kuharibu mashamba yaliyo karibu na mabonde.",
+                    question = "Tofauti kati ya majanga hayo mawili kwa Kiswahili ni ipi?",
+                    options = listOf(
+                        "La kwanza ni mafuriko na la pili ni ukame.",
+                        "La kwanza ni ukame (uhaba mrefu wa mvua) na la pili ni mafuriko (kujaa kwa maji kupita kiasi).",
+                        "Yote mawili yanaitwa mmomonyoko wa hewa.",
+                        "La kwanza ni msimu wa mavuno na la pili ni upepo."
+                    ),
+                    correctIndex = 1,
+                    explanation = "'Ukame' (kiangazi kikali) ni ukosefu wa mvua kwa muda mrefu, ilhali 'mafuriko' ni kujaa na kusambaa kwa maji mengi kupita kiasi."
+                ),
+                QuizQuestion(
+                    id = "kis_s2_t2_q7",
+                    scenario = "Katika kikao cha klabu ya mazingira, wanafunzi wanataka kuokoa rasilimali kwa kukusanya chupa za plastiki zilizotupwa na kuzitumia kutengeneza vifaa vipya vya bustani shuleni.",
+                    question = "Kitendo cha kubadilisha taka zitumike tena kutengeneza bidhaa mpya huitwaje kwa Kiswahili sanifu?",
+                    options = listOf("Kuchoma", "Kuchakata", "Kuchafulia", "Kukatisha"),
+                    correctIndex = 1,
+                    explanation = "'Kuchakata' ni neno la Kiswahili sanifu lenye maana ya recycling (kutumia tena malighafi za taka kuunda bidhaa mpya)."
                 )
             )
         ),
@@ -584,63 +714,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s2_t3_q1",
-                    scenario = "Mgeni kutoka Mwanza ameshuka katika kituo cha mabasi cha Mbale na anatafuta hospitali kuu iliyoko upande wa pili wa barabara kuu, nyuma ya posta.",
-                    question = "Ni maelekezo yapi yanayomwelekeza mgeni huyo kwa Kiswahili sanifu?",
+                    scenario = "Mgeni kutoka Mwanza ameshuka katika kituo cha mabasi cha Mbale na anatafuta hospitali kuu. Mwenyeji anamwambia atembee mita mia mbili kuelekea mbele bila kugeuka, halafu apinde kushoto atakapofika kwenye mzunguko, na ataona hospitali ikiangalia lango la posta upande wa pili wa barabara.",
+                    question = "Ni sentensi ipi inayoelezea maelekezo hayo yote kwa Kiswahili sanifu?",
                     options = listOf(
-                        "Vuka barabara na uende mkabala wa kituo, nyuma ya ofisi ya posta.",
-                        "Kula barabara na uruke juu ya ofisi ya posta.",
-                        "Kaa hapa na usiende hospitalini kabisa.",
-                        "Lala barabarani karibu na kondakta."
+                        "Nenda moja kwa moja hadi mzungukoni, kata kushoto, kisha vuka barabara mkabala wa posta.",
+                        "Rudi nyuma hadi kituoni, kata kulia, kisha kaa ndani ya ofisi ya posta.",
+                        "Panda mti mrefu uone barabara, kisha uliza nauli kwa kondakta.",
+                        "Vuka mzunguko moja kwa moja na ulale kando ya hospitali."
                     ),
                     correctIndex = 0,
-                    explanation = "'Vuka barabara' (cross the road) na 'mkabala wa' (opposite) ni maneno sahihi ya maelekezo ya njia."
+                    explanation = "'Nenda moja kwa moja' (go straight), 'kata kushoto' (turn left), na 'mkabala wa' (opposite) ni misemo sahihi ya kuelekeza njia."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t3_q2",
-                    scenario = "Katika kituo cha afya cha Wakiso, Sarah anamweleza muuguzi kuwa mdogo wake ana joto jingi mwilini, anakohoa sana, na anakosa hamu ya kula.",
-                    question = "Muuguzi anaorodhesha vitu hivyo katika fomu ya mgonjwa chini ya kipengele gani?",
+                    scenario = "Katika kituo cha afya cha Wakiso, Sarah anamweleza muuguzi kuwa mdogo wake ana joto jingi mwilini, anakohoa usiku kucha, na anakosa hamu ya kula. Muuguzi anamshauri apimwe damu kwanza kabla ya kupewa vidonge na akumbushe familia kuhusu chanjo ya watoto.",
+                    question = "Katika kisa hiki, maneno 'homa kali na kikohozi', 'kipimo cha damu', na 'chanjo' yanahusu nini mtawalia?",
                     options = listOf(
-                        "Nauli ya safari",
-                        "Dalili za ugonjwa",
-                        "Sanduku la Posta",
-                        "Matokeo ya mtihani"
+                        "Nauli, mizani, na risiti",
+                        "Dalili za ugonjwa, uchunguzi wa maabara, na kinga ya maradhi",
+                        "Dawa za usingizi, ajali za barabarani, na barua rasmi",
+                        "Kituo cha mabasi, mkanda wa usalama, na ada ya shule"
                     ),
                     correctIndex = 1,
-                    explanation = "Homa (joto jingi), kikohozi, na kukosa hamu ya chakula ni dalili za ugonjwa."
+                    explanation = "Homa na kikohozi ni dalili za ugonjwa, kipimo cha damu ni uchunguzi wa kitaalamu wa maabara, na chanjo ni kinga dhidi ya magonjwa."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t3_q3",
-                    scenario = "Baraka wa Kidato cha Pili anamwandikia rafiki yake wa karibu anayeishi Fort Portal kumwalika kwenye sikukuu ya michezo shuleni. Ameweka anwani yake juu kulia.",
-                    question = "Ni hitimisho lipi linalofaa kumalizia barua hiyo ya kirafiki?",
+                    scenario = "Baraka wa Kidato cha Pili katika Shule ya Upili ya Fort Portal anamwandikia rafiki yake wa karibu Kigozi kumwalika kwenye sikukuu ya michezo. Ameandika tarehe na S.L.P. kulia juu, lakini akafika mwisho akashindwa kuchagua salamu na sahihi zinazoendana na barua ya kirafiki.",
+                    question = "Ni mpangilio upi wa mwanzo na mwisho unaofuata kanuni kamili za barua ya kirafiki?",
                     options = listOf(
-                        "Wako mwaminifu, / Saini: Baraka T. (Katibu)",
-                        "Wako mpendwa, / Baraka",
-                        "Kwa Mheshimiwa Mhariri, / Kwaheri",
-                        "Shikamoo sana, / S.L.P. 12"
+                        "Mwanzo: 'Ndugu Mkurugenzi,' -> Mwisho: 'Wako mwaminifu, Baraka (Mwanafunzi).'",
+                        "Mwanzo: 'Kwa rafiki yangu mpendwa Kigozi,' -> Mwisho: 'Wako mpendwa, Baraka.'",
+                        "Mwanzo: 'YAH: SIKUKUU YA MICHEZO' -> Mwisho: 'Kwaherini nyote, S.L.P. 14.'",
+                        "Mwanzo: 'Shikamoo Kigozi,' -> Mwisho: 'Wako mtumishi mtiifu.'"
                     ),
                     correctIndex = 1,
-                    explanation = "Barua ya kirafiki huhitimishwa kwa maneno ya ukaribu kama 'Wako mpendwa,' au 'Rafiki yako,' ikifuatiwa na jina la kwanza bila cheo rasmi."
+                    explanation = "Barua ya kirafiki haina kichwa cha YAH:/KUH: wala cheo rasmi; huanza kwa salamu ya urafiki na kuishia kwa 'Wako mpendwa,' na jina la kwanza."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t3_q4",
-                    scenario = "Mwalimu wa usalama barabarani anawaonya wanafunzi wanaotumia pikipiki za bodaboda kwenda shuleni juu ya matumizi ya kofia ngumu.",
-                    question = "Sentensi ipi ya sharti (-ki-) inaeleza faida ya kufuata sheria hiyo?",
+                    scenario = "Mwalimu wa usalama barabarani anawaonya abiria wa mabasi na pikipiki za bodaboda wanaosafiri kati ya Kampala na Jinja juu ya mwendo wa kasi usiku.",
+                    question = "Ni sentensi zipi mbili za sharti (-ki-) zinazotoa ushauri wa kiusalama na matokeo yake halisi?",
                     options = listOf(
-                        "Ukivaa kofia ya usalama, utalinda kichwa chako wakati wa ajali.",
-                        "Ukivua kofia ya usalama, basi litaenda haraka zaidi.",
-                        "Ukishuka pikipiki, utapata homa ya malaria.",
-                        "Ukikosa nauli, kofia italipa pesa."
+                        "Ukifunga mkanda wa usalama na kuvaa kofia ngumu, utapunguza hatari ya kuumia wakati wa ajali.",
+                        "Ukikosa nauli ya basi, dereva atakupa pikipiki bure.",
+                        "Ukishuka barabarani bila kuangalia kulia na kushoto, utapona ugonjwa wa malaria.",
+                        "Ukiendesha kwa kasi kubwa usiku, basi litajaza mafuta yenyewe."
                     ),
                     correctIndex = 0,
-                    explanation = "Kiambishi cha sharti '-ki-' katika 'Ukivaa' huonyesha matokeo chanya katika wakati ujao ('utalinda')."
+                    explanation = "Kiambishi '-ki-' ('ukifunga', 'kuvaa') huunganisha sharti la kiusalama na matokeo ya kujikinga na majeraha."
                 ),
                 QuizQuestion(
                     id = "kis_s2_t3_q5",
-                    scenario = "Katika anwani ya barua ya kirafiki iliyoandikwa na mwanafunzi wa shule ya upili ya Arua, aliandika: 'P.O. Box 45, Arua.' Mwalimu alimwomba aandike ufupisho huo kwa Kiswahili.",
-                    question = "Ufupisho sanifu wa Kiswahili badala ya 'P.O. Box' ni upi?",
-                    options = listOf("K.L.P.", "S.L.P.", "B.K.R.", "M.N.O."),
+                    scenario = "Katika zoezi la uhariri darasani, mwalimu anawapa wanafunzi anwani hii yenye makosa matatu: 'Arua Secondary School / P.O. Box 45 / Arua / 14/11/2026.' Anawataka waiandike upya yote kwa Kiswahili sanifu upande wa kulia juu wa barua.",
+                    question = "Anwani ipi iliyotafsiriwa na kupangwa kwa ufasaha kamili wa Kiswahili?",
+                    options = listOf(
+                        "Shule ya Upili ya Arua, / K.L.P. 45, / Arua. / 14-11-2026.",
+                        "Shule ya Upili ya Arua, / S.L.P. 45, / Arua. / 14 Novemba, 2026.",
+                        "Sekondari Arua, / Sanduku la Barua 45, / Aruani. / Novemba 14.",
+                        "Mkuu wa Shule Arua, / S.L.P. 45, / Arua. / Mwaka wa 2026."
+                    ),
                     correctIndex = 1,
-                    explanation = "'S.L.P.' ni ufupisho rasmi wa 'Sanduku la Posta' sawa na P.O. Box."
+                    explanation = "P.O. Box hutafsiriwa 'S.L.P.' (Sanduku la Posta), na tarehe huandikwa kwa jina la mwezi kwa Kiswahili ('14 Novemba, 2026') bila anwani ya mtu mwingine katika barua ya kirafiki."
+                ),
+                QuizQuestion(
+                    id = "kis_s2_t3_q6",
+                    scenario = "Amina alipotoka kituo cha mabasi kwenda kwenye kituo cha afya, alipanda basi fupi na kulipa nauli ya shilingi elfu tatu. Kondakta alikataa kumpa chenji yake ya shilingi elfu mbili alipotoa noti ya elfu tano, akidai nauli imeongezeka njiani bila tangazo.",
+                    question = "Amina anapaswa kumlalamikia nani kwa upole kisheria na kueleza jambo gani?",
+                    options = listOf(
+                        "Kumweleza dereva na uongozi wa kituo cha mabasi kuhusu makubaliano ya awali ya nauli na kudai chenji yake.",
+                        "Kuruka nje ya basi likiwa linakwenda kwa kasi kubwa.",
+                        "Kumwambia daktari wa hospitali ampe vidonge vya kupunguza nauli.",
+                        "Kuchana risiti yake ili kondakta asikumbuke safari."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Mzozo wa nauli hutatuliwa kwa kudai risiti au kuzungumza na dereva na uongozi wa kituo cha usafiri kwa utulivu."
+                ),
+                QuizQuestion(
+                    id = "kis_s2_t3_q7",
+                    scenario = "Katika barua ya kirafiki, aya ya utangulizi na aya ya hitimisho zina majukumu tofauti na aya za kiini. Mwanafunzi alichanganya ujumbe wa mwaliko na salamu za wazazi ndani ya sentensi moja fupi.",
+                    question = "Mpangilio bora wa aya katika kiini na hitimisho la barua ya kirafiki ni upi?",
+                    options = listOf(
+                        "Utangulizi (kujulia hali na lengo) -> Kiini (maelezo kamili ya tukio katika aya safi) -> Hitimisho (salamu kwa jamaa na kuaga).",
+                        "Sahihi kwanza -> Kichwa cha YAH -> Anwani ya rafiki -> Salamu.",
+                        "Kiini kirefu bila aya -> Anwani chini kushoto -> Tarehe mwishoni.",
+                        "Maswali matano ya mtihani -> Methali -> Anwani ya posta."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Barua ya kirafiki yenye alama za juu hufuata mtiririko wa Utangulizi (hali + lengo), Kiini (aya zenye hoja), na Hitimisho (salamu + kuaga)."
                 )
             )
         ),
@@ -688,48 +849,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s3_t1_q1",
-                    scenario = "Katika gazeti la jamii mjini Jinja, mwandishi anaripoti kuwa Mwalimu Mkuu amesaidia wanafunzi watano yatima kupata elimu ya sekondari kwa kuwalipia karo.",
-                    question = "Ni kitenzi kipi cha kauli ya KUTENDESHA kinachoeleza kitendo cha kuwezesha mtu mwingine asome?",
-                    options = listOf("alisomea", "alisomesha", "alisomwa", "alisomeka"),
+                    scenario = "Katika gazeti la jamii mjini Jinja, mwandishi anaripoti kuwa Mwalimu Mkuu amewasaidia wanafunzi watano yatima kupata elimu kwa kuwalipia karo. Mwandishi anataka kutumia kitenzi kimoja chenye kauli ya kutendesha kutokana na 'soma', na kisha kueleza kwamba karo hiyo 'ililipwa' kwa wakati (kauli ya kutendwa).",
+                    question = "Ni jozi ipi ya vitenzi vilivyonyambuliwa kwa usahihi wa kauli ya KUTENDESHA na KUTENDWA mtawalia?",
+                    options = listOf(
+                        "alisomea ... ililipisha",
+                        "alisomesha ... ililipwa",
+                        "alisomwa ... ililipika",
+                        "alisomeka ... ililipana"
+                    ),
                     correctIndex = 1,
-                    explanation = "Kitenzi 'soma' chenye irabu 'o' kinaponyambuliwa katika kauli ya kutendesha (causative) huchukua '-esh-' na kuwa 'somesha' (kusababisha/kulipia mtu asome)."
+                    explanation = "Mzizi 'som-' una irabu 'o' hivyo kutendesha huwa 'somesha' (kusababisha/kulipia asome); 'lipa' katika kutendwa huwa 'lipwa' ('ililipwa')."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t1_q2",
-                    scenario = "Baada ya mvua kubwa Wilayani Kasese, afisa wa ujenzi anatoa ripoti kuwa barabara moja yenye tope jingi haiwezi kutumiwa na magari kabisa.",
-                    question = "Ni kitenzi kipi cha kauli ya KUTENDEKA kinachokamilisha sentensi: 'Barabara hiyo ________ leo'?",
-                    options = listOf("haipitwi", "haipitiki", "haipitishi", "haipitani"),
+                    scenario = "Baada ya mvua kubwa ya mawe Wilayani Kasese, afisa wa ujenzi anatoa ripoti mbili fupi: kwanza, kuhusu barabara kuu yenye tope jingi ambapo magari hayawezi kupita bila kutaja mtu aliyesababisha; pili, kuhusu daraja la chuma lililobomolewa na mafuriko ya mto Nyamwamba.",
+                    question = "Ni sentensi ipi inayotofautisha kwa usahihi kauli ya KUTENDEKA (hali) na kauli ya KUTENDWA (yenye mtendaji)?",
+                    options = listOf(
+                        "Barabara haipitwi leo; daraja lilibomoka na mafuriko.",
+                        "Barabara haipitiki leo; daraja lilibomolewa na mafuriko.",
+                        "Barabara haipitishi leo; daraja lilibomoana na mafuriko.",
+                        "Barabara haipitani leo; daraja lilijibomoa na mafuriko."
+                    ),
                     correctIndex = 1,
-                    explanation = "Kauli ya kutendeka ya kitenzi 'pita' hutumia '-ik-' kuonyesha hali/uwezekano -> 'haipitiki' (is impassable)."
+                    explanation = "Kauli ya kutendeka (-ik-) hueleza hali ya kutowezekana kupita ('haipitiki') bila mtendaji, ilhali kutendwa (-w-) hutaja kisababishi ('lilibomolewa na mafuriko')."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t1_q3",
-                    scenario = "Katika mkutano wa ushirika wa wakulima wa kahawa huko Mbale, mwenyekiti anahimiza wanachama washirikiane kubeba magunia na kusaidiana kuvuna.",
-                    question = "Kitenzi 'saidia' kikiwekwa katika kauli ya KUTENDANA (ushirikiano) kitakuwa kipi?",
-                    options = listOf("kusaidiwa", "kusaidiana", "kusaidisha", "kusaidika"),
+                    scenario = "Katika mkutano wa ushirika wa wakulima wa kahawa huko Mbale, mwenyekiti anahimiza wanachama washirikiane kubeba magunia, washauriane juu ya bei, na waache kuibiana mavuno shambani.",
+                    question = "Vitenzi 'saidia', 'shauri', na 'iba' vikiwekwa katika kauli ya KUTENDANA (tendo la pande mbili) vitakuwa vipi?",
+                    options = listOf(
+                        "kusaidiwa, kushauriwa, kuibiwa",
+                        "kusaidiana, kushauriana, kuibiana",
+                        "kusaidisha, kushaurika, kuibisha",
+                        "kusaidika, kushauria, kuibika"
+                    ),
                     correctIndex = 1,
-                    explanation = "Kauli ya kutendana huongeza kiambishi '-na' kuonyesha tendo la pamoja/pande zote mbili ('kusaidiana')."
+                    explanation = "Kauli ya kutendana huongeza kiambishi '-na' kuonyesha ushirikiano au tendo la pande mbili kwa pamoja ('kusaidiana', 'kushauriana', 'kuibiana')."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t1_q4",
-                    scenario = "Katika barua ya klabu, Musa anataka kumweleza rafiki yake wa Kampala kuwa atamwandikia barua ndefu wikendi hii kwa niaba yake.",
-                    question = "Kitenzi 'andika' katika kauli ya KUTENDEA ('write to/for someone') kinafuata kanuni ipi?",
-                    options = listOf("andikea", "andikia", "andikwa", "andikisha"),
+                    scenario = "Katika barua ya mwanafunzi wa S3, Musa anataka kumweleza rafiki yake wa Kampala kuwa atamwandikia barua ndefu wikendi hii, kisha atamletea vitabu vya kumbukumbu wiki ijayo. Vitenzi vyote viwili vinahitaji kauli ya kutendea.",
+                    question = "Kwa kufuata kanuni ya uwiano wa irabu (vowel harmony) kwenye mizizi 'andik-' na 'let-', vitenzi hivyo viwili vitakuwa vipi?",
+                    options = listOf(
+                        "nitakuandikea ... nitakuletea",
+                        "nitakuandikia ... nitakuletea",
+                        "nitakuandikisha ... nitakuletia",
+                        "nitakuandikia ... nitakuletia"
+                    ),
                     correctIndex = 1,
-                    explanation = "Mzizi 'andik-' una irabu ya mwisho 'i', hivyo kulingana na kanuni ya irabu huchukua '-i-' -> 'andikia' ('Nitakuandikia')."
+                    explanation = "Mzizi 'andik-' una irabu 'i' -> huchukua '-i-' ('andikia'); mzizi 'let-' una irabu 'e' -> huchukua '-e-' ('letea')."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t1_q5",
-                    scenario = "Geuza sentensi hii ya kutenda kuwa kauli ya KUTENDWA (passive): 'Mhandisi alijenga daraja jipya mwaka jana.'",
-                    question = "Sentensi ipi iliyo sahihi katika kauli ya kutendwa?",
+                    scenario = "Soma sentensi hii ya kutenda katika habari za michezo: 'Serikali ya Uganda na kampuni binafsi zilijenga uwanja mpya wa michezo na kutoa mipira mingi kwa shule za sekondari.' Mhariri anataka uigeuze sentensi yote kuwa kauli ya KUTENDWA.",
+                    question = "Sentensi ipi iliyogeuzwa yote kwa upatanisho sahihi wa ngeli za M-MI ('uwanja') na I-ZI ('mipira' ni M-MI)?",
                     options = listOf(
-                        "Daraja jipya lilijengwa na mhandisi mwaka jana.",
-                        "Daraja jipya lilijengea mhandisi mwaka jana.",
-                        "Daraja jipya alijengwa na mhandisi mwaka jana.",
-                        "Mhandisi alijengeka daraja jipya mwaka jana."
+                        "Uwanja mpya ulijengwa na mipira mingi ilitolewa na serikali ya Uganda na kampuni binafsi.",
+                        "Uwanja mpya lilijengwa na mipira mingi zilitolewa na serikali ya Uganda.",
+                        "Uwanja mpya ulijengea na mipira mingi ilitoesha na serikali ya Uganda.",
+                        "Serikali ilijengwa uwanja mpya na mipira ilitoleka."
                     ),
                     correctIndex = 0,
-                    explanation = "'Daraja' liko ngeli ya LI-YA (kipatanishi 'li-'), na kitenzi 'jenga' katika kauli ya kutendwa huwa 'jengwa' ('lilijengwa na mhandisi')."
+                    explanation = "'Uwanja' (M-MI umoja -> 'ulijengwa'); 'mipira' (M-MI wingi -> 'ilitolewa'). Yambwa za awali zinakuwa viima vya sentensi ya kutendwa."
+                ),
+                QuizQuestion(
+                    id = "kis_s3_t1_q6",
+                    scenario = "Katika shule ya upili ya Arua, walimu walifurahishwa kuona kuwa wanafunzi wa S3 walianza kujitolea kusafisha maktaba kila Jumamosi na kujifunza msamiati mpya bila kulazimishwa.",
+                    question = "Kiambishi '-ji-' katika maneno 'kujitolea' na 'kujifunza' kina dhima gani kisarufi?",
+                    options = listOf(
+                        "Huonyesha kauli ya kutendeka bila mtendaji.",
+                        "Huonyesha mtendaji anajifanyia tendo hilo mwenyewe (kiambishi rejeshi cha kujitendea).",
+                        "Huonyesha wakati ujao kanushi.",
+                        "Huonyesha wingi wa ngeli ya JI-MA."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Kiambishi '-ji-' huwekwa kabla ya mzizi wa kitenzi ili kuonyesha kuwa kiima kinajielekezea tendo lenyewe ('kujifunza', 'kujitolea', 'kujisaidia')."
+                ),
+                QuizQuestion(
+                    id = "kis_s3_t1_q7",
+                    scenario = "Kitenzi chenye asili ya kigeni 'jibu' na kitenzi cha silabi moja 'nywa' mara nyingi huwasumbua wanafunzi wanapovigeuza kuwa kauli ya KUTENDWA katika sentensi: 'Mwalimu alijibu swali' na 'Mtoto alikunywa maziwa.'",
+                    question = "Maumbo sahihi ya kauli ya kutendwa kwa sentensi hizo mbili ni yapi?",
+                    options = listOf(
+                        "Swali lilijibwa; maziwa yalinywa.",
+                        "Swali lilijibiwa; maziwa yalinywewa.",
+                        "Swali lilijibika; maziwa yalinywesha.",
+                        "Swali alijibiwa; maziwa zilinyweka."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Vitenzi vya kigeni vinavyoishia na '-u/-i' huchukua '-iw-' ('jibu' -> 'jibiwa'); kitenzi cha silabi moja 'nywa' huwa 'nywewa' ('yalinywewa')."
                 )
             )
         ),
@@ -775,68 +982,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s3_t2_q1",
-                    scenario = "Katika shule ya upili ya Soroti, Odongo anamwandikia Mkuu wa Shule barua ya kuomba ruhusa ya kwenda kutibiwa hospitalini.",
-                    question = "Tofauti kuu za kimuundo zinazotofautisha barua ya Odongo (barua rasmi) na barua ya kirafiki ni zipi?",
+                    scenario = "Katika Shule ya Upili ya Soroti, Odongo anataka kumwandikia Mkuu wa Shule barua ya kuomba ruhusa ya kwenda kutibiwa hospitalini kwa siku tatu. Katika rasimu yake ya kwanza, aliweka anwani yake moja tu na kuanza kwa 'Kwa mpendwa Mkuu wa Shule'.",
+                    question = "Odongo anapaswa kufanya mabadiliko yapi muhimu ili rasimu yake iwe barua rasmi kamili kulingana na kanuni za UNEB?",
                     options = listOf(
-                        "Ina anwani moja tu na inaisha kwa 'Wako mpendwa'",
-                        "Ina anwani mbili, kichwa (YAH:/KUH:), lugha ya heshima isiyo na utani, na inaisha kwa 'Wako mwaminifu'",
-                        "Ina picha ya familia na mashairi mawili",
-                        "Haihitaji tarehe wala sahihi ya mwandishi"
+                        "Aweke anwani mbili (yake na ya Mkuu wa Shule), maamkizi 'Ndugu/Bwana/Bibi', kichwa cha YAH:/KUH:, lugha sanifu, na hitimisho 'Wako mwaminifu' lenye sahihi.",
+                        "Aongeze mashairi mawili ya kirafiki na kumalizia kwa 'Wako mpendwa, Odongo'.",
+                        "Aondoe tarehe na S.L.P. ili barua iwe fupi zaidi.",
+                        "Aandike kichwa cha YAH chini ya sahihi yake mwishoni mwa ukurasa."
                     ),
-                    correctIndex = 1,
-                    explanation = "Barua rasmi lazima iwe na anwani mbili (mwandishi na mwandikiwa), kichwa cha mada (YAH:/KUH:), na hitimisho 'Wako mwaminifu' pamoja na sahihi na jina kamili."
+                    correctIndex = 0,
+                    explanation = "Barua rasmi ina sifa za lazima: anwani mbili, tarehe, salamu ya cheo/heshima ('Ndugu'/'Bwana'/'Bibi'), kichwa kilichoangaziwa (YAH:/KUH:), na 'Wako mwaminifu' + sahihi."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t2_q2",
-                    scenario = "Kamati ya Michezo shuleni Masindi ilifanya kikao Ijumaa. Katibu aliandika orodha ya wanachama waliofika na wale waliotuma taarifa kuwa wako safarini.",
-                    question = "Wanachama waliotuma taarifa kabla ya mkutano kuwa hawataweza kufika huandikwa chini ya kichwa gani katika kumbukumbu?",
+                    scenario = "Kamati ya Michezo shuleni Masindi ilifanya kikao Ijumaa. Katika orodha ya wanachama kumi na wawili, wanane walihudhuria, wawili walituma taarifa mapema kuwa wako safarini Kampala, na wawili hawakutuma taarifa yoyote wala kufika.",
+                    question = "Katibu atawagawa wanachama hao chini ya vichwa vipi vitatu vya mahudhurio katika kumbukumbu za mkutano?",
                     options = listOf(
-                        "Waliohudhuria",
-                        "Waliotoa udhuru",
-                        "Mengineyo (AOB)",
-                        "Kufunga mkutano"
+                        "Waliohudhuria (8), Waliotoa udhuru (2), na Wasiotoa udhuru (2).",
+                        "Waliofaulu (8), Mengineyo (2), na Wako waaminifu (2).",
+                        "Ajenda kuu (8), Kufunga mkutano (2), na Kumbukumbu (2).",
+                        "Waliotoa udhuru (8), Waliohudhuria (2), na Wageni waalikwa (2)."
                     ),
-                    correctIndex = 1,
-                    explanation = "Katika kumbukumbu za mkutano, mahudhurio hugawanywa katika: Waliohudhuria, Waliotoa udhuru (absent with apology), na Wasiotoa udhuru."
+                    correctIndex = 0,
+                    explanation = "Kumbukumbu za mkutano hugawa mahudhurio katika makundi matatu rasmi: Waliohudhuria, Waliotoa udhuru, na Wasiotoa udhuru."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t2_q3",
-                    scenario = "Umealikwa kutoa hotuba fupi siku ya Uzinduzi wa Maktaba shuleni kwako. Mgeni rasmi ni Afisa wa Elimu wa Wilaya, pia wapo Mkuu wa Shule, walimu, na wanafunzi.",
-                    question = "Ni mwanzo upi unaozingatia itifaki sahihi ya hotuba ya Kiswahili?",
+                    scenario = "Umealikwa kutoa hotuba fupi siku ya Uzinduzi wa Maktaba shuleni kwako. Ukumbini wapo Afisa wa Elimu wa Wilaya (Mgeni Rasmi), Mkuu wa Shule, walimu, wazazi, na wanafunzi wenzako. Hotuba yako inalenga kuhimiza usomaji wa vitabu.",
+                    question = "Ni mwanzo na mwisho upi unaozingatia itifaki kamili na mtindo wa hotuba yenye ushawishi?",
                     options = listOf(
-                        "Wanafunzi wenzangu na Mgeni Rasmi, habari zenu!",
-                        "Mheshimiwa Mgeni Rasmi, Mkuu wa Shule, walimu wapendwa, na wanafunzi wenzangu, hamjambo!",
-                        "YAH: HOTUBA YA MAKTABA. Wako mwaminifu,",
-                        "Shikamoo nyote, mimi ninaenda haraka."
+                        "Mwanzo: 'Wanafunzi wenzangu, shikamooni!' -> Mwisho: 'Asante, nimemaliza haraka.'",
+                        "Mwanzo: 'Mheshimiwa Mgeni Rasmi, Mkuu wa Shule, walimu, wazazi, na wanafunzi wenzangu, hamjambo!' -> Mwisho: Mwito wa kuchukua hatua na shukrani.",
+                        "Mwanzo: 'YAH: UZINDUZI WA MAKTABA' -> Mwisho: 'Wako mwaminifu.'",
+                        "Mwanzo: 'Kwa rafiki yangu mpendwa Mgeni Rasmi,' -> Mwisho: 'Kwaheri ya kuonana.'"
                     ),
                     correctIndex = 1,
-                    explanation = "Hotuba rasmi huanza kwa kutambua vyeo vya wageni kuanzia kiongozi mkuu kabisa (Mgeni Rasmi) kushuka chini hadi rika."
+                    explanation = "Hotuba hufuata itifaki ya vyeo kuanzia Mgeni Rasmi kushuka hadi rika, na humalizika kwa mwito wa utekelezaji (call to action) na shukrani."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t2_q4",
-                    scenario = "Katika ajenda za mkutano wa klabu, baada ya kusoma kumbukumbu za kikao kilichopita, mwenyekiti anataka wanachama wajadili yale waliyoyapanga mwezi uliopita kama yamefanyika.",
-                    question = "Kipengele hiki cha ajenda huitwaje?",
+                    scenario = "Katika kikao cha klabu ya Kiswahili, Mwenyekiti alifuata ajenda rasmi: (1) Kufungua mkutano, (2) Kusoma na kuthibitisha kumbukumbu za kikao kilichopita. Kabla ya kuingia kwenye ajenda mpya ya siku, alitaka kufuatilia iwapo kamusi zilizoagizwa mwezi uliopita zilinunuliwa.",
+                    question = "Kipengele hicho cha kufuatilia utekelezaji wa maazimio ya zamani na kile cha mwisho cha mambo yasiyo kwenye ajenda kuu huitwaje mtawalia?",
                     options = listOf(
-                        "Yaliyotokana na kumbukumbu zilizopita",
-                        "Kufungua mkutano kwa maombi",
-                        "Uchaguzi wa mwaka ujao",
-                        "Mapokezi ya wageni"
+                        "Kufunga mkutano ... Kufungua mkutano",
+                        "Yaliyotokana na kumbukumbu zilizopita ... Mengineyo (AOB)",
+                        "Waliotoa udhuru ... Sahihi ya Katibu",
+                        "YAH: KAMUSI ... Wako mwaminifu"
                     ),
-                    correctIndex = 0,
-                    explanation = "'Yaliyotokana na kumbukumbu zilizopita' (Matters Arising) hufuatilia utekelezaji wa maazimio ya kikao kilichotangulia."
+                    correctIndex = 1,
+                    explanation = "Matters Arising ni 'Yaliyotokana na kumbukumbu zilizopita', na Any Other Business (AOB) ni 'Mengineyo'."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t2_q5",
-                    scenario = "Mwandishi wa barua rasmi ya kuomba kazi aliandika kichwa hiki: 'yah: nataka kazi kwenu tafadhali sana.'",
-                    question = "Ni kichwa kipi kinachoboresha sentensi hiyo kiwe sanifu na rasmi?",
+                    scenario = "Mwanafunzi wa S3 anayeomba kazi ya likizo ya ukarani katika benki ya kijiji aliandika kichwa hiki kwenye barua yake: 'yah: ninaomba mnisaidie kazi ya ukarani tafadhali.' Mwalimu alimwambia akirekebishe.",
+                    question = "Ni kichwa kipi kinachokidhi viwango vya barua rasmi ya Kiswahili?",
                     options = listOf(
-                        "YAH: MAOMBI YA NAFASI YA KAZI",
-                        "YAH: NINAOMBA MNISAIDIE PESA",
-                        "KWA: RAFIKI YANGU MKUU",
-                        "S.L.P.: KAZI NZURI"
+                        "YAH: MAOMBI YA KAZI YA UKARANI",
+                        "YAH: MSAADA WA PESA ZA LIKIZO",
+                        "KWA: BENKI YETU PENDWA",
+                        "KUH: SAMAHANI SANA MKURUGENZI"
                     ),
                     correctIndex = 0,
-                    explanation = "Kichwa cha barua rasmi kinapaswa kuwa kifupi, wazi, kwa herufi kubwa (au kupigiwa mstari), bila ombi la hisia zisizo rasmi."
+                    explanation = "Kichwa cha barua rasmi huandikwa kwa herufi kubwa (au kupigiwa mstari), kifupi na cha kitaalamu bila maombi ya hisia zisizo rasmi."
+                ),
+                QuizQuestion(
+                    id = "kis_s3_t2_q6",
+                    scenario = "Wakati wa kuandika kumbukumbu za mkutano wa bodi ya shule, katibu mpya aliandika sentensi hizi kwa mtindo wa mazungumzo ya moja kwa moja: 'Mweka Hazina akasema: Mimi nitawanunulia vitabu kesho.'",
+                    question = "Kwa mujibu wa kanuni za uandishi wa kumbukumbu, mtindo huo una dosari gani na urekebishwe vipi?",
+                    options = listOf(
+                        "Kumbukumbu hutumia taarifa ya wakati uliopita (reported speech): 'KUMB 04/2026: Mweka Hazina aliahidi kuwa angenunua vitabu.'",
+                        "Kumbukumbu lazima ziandikwe zote kwa wakati ujao (-ta-) na mashairi.",
+                        "Kumbukumbu hazihitaji namba za KUMB wala majina ya wahusika.",
+                        "Kumbukumbu zinapaswa kutiwa sahihi na wanafunzi wa S1 pekee."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Kumbukumbu huandikwa kama taarifa rasmi ya yaliyozungumzwa kwa wakati uliopita (usemi wa taarifa), zikiwa na namba ya KUMB."
+                ),
+                QuizQuestion(
+                    id = "kis_s3_t2_q7",
+                    scenario = "Katika hitimisho la kumbukumbu za mkutano wa Baraza la Wanafunzi shuleni Kabale, nafasi mbili za sahihi huachwa chini ya ukurasa wa mwisho ili kumbukumbu hizo ziwe halali kisheria zitakapothibitishwa katika kikao kijacho.",
+                    question = "Ni viongozi gani wawili wanaopaswa kutia sahihi na kuandika tarehe mwishoni mwa kumbukumbu?",
+                    options = listOf(
+                        "Mlinzi wa shule na Dereva",
+                        "Mwenyekiti na Katibu",
+                        "Mgeni Rasmi na Kiongozi wa michezo",
+                        "Mwanafunzi mgeni na Mzazi mmoja"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Kumbukumbu za mkutano huthibitishwa kwa sahihi za Katibu (aliyeandika) na Mwenyekiti (aliyeendesha kikao) pamoja na tarehe."
                 )
             )
         ),
@@ -883,58 +1116,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s3_t3_q1",
-                    scenario = "Kato alikuwa akimweka kando shilingi elfu moja kila wiki kutoka kwa pesa za matumizi ya nyumbani huko Mukono. Mwisho wa mwaka alinunua mbuzi wawili wa ufugaji.",
-                    question = "Ni methali ipi inayoeleza kwa ufasaha mafanikio ya hatua ndogondogo za Kato?",
+                    scenario = "Kato alikuwa akiweka kando shilingi elfu moja kila wiki kutoka kwa akiba yake ya shule huko Mukono kwa muda wa mwaka mmoja hadi akanunua mbuzi wawili. Wakati huohuo, rafiki yake aliyefanya haraka kujenga banda dhaifu bila mpango alipoteza kuku wake wote baada ya mvua.",
+                    question = "Ni jozi ipi ya methali inayowakilisha funzo la Kato na kosa la rafiki yake mtawalia?",
                     options = listOf(
-                        "Haraka haraka haina baraka.",
-                        "Haba na haba hujaza kibaba.",
-                        "Asiyesikia la mkuu huvunjika guu.",
-                        "Mwenda pole hajikwai."
+                        "Haraka haraka haina baraka ... Haba na haba hujaza kibaba.",
+                        "Haba na haba hujaza kibaba ... Haraka haraka haina baraka.",
+                        "Umoja ni nguvu ... Asiyesikia la mkuu huvunjika guu.",
+                        "Mtaka cha mvunguni sharti ainame ... Akiba haiozi."
                     ),
                     correctIndex = 1,
-                    explanation = "'Haba na haba hujaza kibaba' humaanisha akiba au juhudi ndogondogo zikikusanywa kwa uvumilivu huleta mafanikio makubwa."
+                    explanation = "Kato alikusanya kidogo kidogo ('Haba na haba hujaza kibaba'), ilhali rafiki yake alikosea kwa pupa ('Haraka haraka haina baraka')."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t3_q2",
-                    scenario = "Katika hadithi fupi ya darasani, baada ya kufeli mtihani wa awali wa Hisabati, Namukasa aliamua kutokata tamaa bali alijipa ujasiri mpya na kuomba msaada kwa walimu.",
-                    question = "Ni nahau ipi inayoeleza hatua ya Namukasa ya kujipa ujasiri?",
+                    scenario = "Katika hadithi fupi ya darasani, baada ya kufeli mtihani wa awali wa Hisabati, Namukasa alikataa kukata tamaa; badala yake alijipa ujasiri mpya na kumwomba msaada babu yake aliyeishi miaka tisini.",
+                    question = "Ni nahau zipi tatu zinazoelezea (1) kutokata tamaa, (2) kujipa ujasiri, na (3) kuishi miaka mingi katika kisa hicho?",
                     options = listOf(
-                        "Alikufa moyo.",
-                        "Alipiga moyo konde.",
-                        "Alikuwa na mkono mrefu.",
-                        "Alikula chumvi nyingi."
+                        "Kufa moyo ... kupiga moyo konde ... kula chumvi nyingi",
+                        "Kuwa na mkono mrefu ... kuvunja mbavu ... kuwa na ulimi mtamu",
+                        "Kupiga moyo konde ... kufa moyo ... kuwa na mkono wa birika",
+                        "Kula chumvi nyingi ... kukata tamaa ... kupiga kelele"
                     ),
-                    correctIndex = 1,
-                    explanation = "'Kupiga moyo konde' ni nahau yenye maana ya kujikaza au kujipa ujasiri licha ya magumu; 'kufa moyo' ni kukata tamaa."
+                    correctIndex = 0,
+                    explanation = "'Kufa moyo' ni kukata tamaa, 'kupiga moyo konde' ni kujipa ujasiri, na 'kula chumvi nyingi' ni kuishi umri mrefu."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t3_q3",
-                    scenario = "Katika kikao cha jioni cha Fasihi Simulizi, bibi anawapa wajukuu kitendawili hiki: 'Nyumba yangu kubwa nzuri haina mlango wala dirisha.'",
-                    question = "Jibu sahihi la kitendawili hiki ni lipi?",
-                    options = listOf("Chumba cha kulala", "Yai", "Darasa", "Gari la abiria"),
+                    scenario = "Katika kikao cha jioni cha Fasihi Simulizi wilayani Masaka, bibi anawapa wajukuu vitendawili viwili mfululizo: (a) 'Nyumba yangu kubwa nzuri haina mlango wala dirisha,' na (b) 'Askari wangu wote wamevaa kofia nyekundu.'",
+                    question = "Majibu sahihi ya vitendawili hivyo viwili mtawalia ni yapi?",
+                    options = listOf(
+                        "Darasa na mwavuli",
+                        "Yai na njiti za kibiriti",
+                        "Nanasi na chungwa",
+                        "Gari na paa la nyumba"
+                    ),
                     correctIndex = 1,
-                    explanation = "Yai limezungukwa na ganda zima lisilo na mlango wala dirisha lakini lina uhai ndani."
+                    explanation = "Nyumba isiyo na mlango ni 'yai', na askari wenye kofia nyekundu ni 'kibiriti / njiti za kibiriti'."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t3_q4",
-                    scenario = "Mwanafunzi wa S3 anachambua mshororo huu wa shairi: 'Elimu ni mwanga bora, huondoa giza lote.' Anaulizwa kutambua mwisho wa kipande cha kwanza na cha pili.",
-                    question = "Kipande cha kwanza ('Elimu ni mwanga bora') huitwaje katika uchambuzi wa mashairi?",
-                    options = listOf("Mkarara", "Ukwapi", "Ubeti", "Mtindo huru"),
+                    scenario = "Mwanafunzi wa S3 anachambua mshororo huu wa shairi la kimapokeo (tarbia): 'E-li-mu ni mwa-nga bo-ra, hu-o-ndo-a gi-za lo-te.' Kila ubeti una mishororo minne yenye muundo huu wa vipande viwili.",
+                    question = "Kipande cha kwanza ('Elimu ni mwanga bora'), kipande cha pili ('huondoa giza lote'), na idadi ya mizani katika mshororo huu ni vipi?",
+                    options = listOf(
+                        "Utao ... Ukwapi ... mizani 12",
+                        "Ukwapi ... Utao ... mizani 16 (8 + 8)",
+                        "Kibwagizo ... Ubeti ... mizani 14 (7 + 7)",
+                        "Vina vya kati ... Vina vya mwisho ... mizani 10"
+                    ),
                     correctIndex = 1,
-                    explanation = "Kipande cha kwanza cha mshororo mrefu wa shairi la kimapokeo huitwa 'ukwapi' na cha pili huitwa 'utao'."
+                    explanation = "Kipande cha kwanza ni 'ukwapi' (e-li-mu ni mwa-nga bo-ra = 8) na cha pili ni 'utao' (hu-o-ndo-a gi-za lo-te = 8), jumla mizani 16."
                 ),
                 QuizQuestion(
                     id = "kis_s3_t3_q5",
-                    scenario = "Mwalimu wa nidhamu anawashauri wanafunzi waepuke kutumia maneno ya kashfa dhidi ya mwanafunzi aliyesaidiwa na wenzake. Anasema mtu mwenye tabia ya wizi huleta aibu shuleni.",
-                    question = "Katika Kiswahili, mtu mwizi huelezwa kwa nahau gani?",
+                    scenario = "Katika kijiji kimoja, kulikuwa na wafanyabiashara wawili: wa kwanza alikuwa mchoyo sana asiyependa kumpa hata jirani maji ya kunywa, na wa pili alikuwa na tabia ya kuiba mali za wenzake sokoni.",
+                    question = "Wafanyabiashara hao wawili wanaelezewa kwa nahau zipi mtawalia?",
                     options = listOf(
-                        "Ana mkono wa birika",
-                        "Ana mkono mrefu",
-                        "Ana roho safi",
-                        "Ana ulimi mtamu"
+                        "Wa kwanza ana 'mkono mrefu'; wa pili ana 'roho safi'.",
+                        "Wa kwanza ana 'mkono wa birika'; wa pili ana 'mkono mrefu'.",
+                        "Wa kwanza amepiga moyo konde; wa pili amevunja mbavu.",
+                        "Wa kwanza anakula chumvi nyingi; wa pili anakufa moyo."
                     ),
                     correctIndex = 1,
-                    explanation = "'Kuwa na mkono mrefu' humaanisha tabia ya wizi; ilhali 'mkono wa birika' humaanisha uchoyo/ubakhili."
+                    explanation = "'Kuwa na mkono wa birika' humaanisha uchoyo/ubakhili, ilhali 'kuwa na mkono mrefu' humaanisha tabia ya wizi."
+                ),
+                QuizQuestion(
+                    id = "kis_s3_t3_q6",
+                    scenario = "Wakati wa tamasha la Muziki, Ngoma na Drama (MDD) mjini Fort Portal, shule moja iliimba shairi la beti tano ambapo mstari wa nne wa kila ubeti ulirudiwa uleule: 'Tutunze misitu yetu, ndiyo uhai wa kesho.'",
+                    question = "Mstari huo unaorudiwarudia mwishoni mwa kila ubeti huitwaje katika uchambuzi wa mashairi, na dhima yake ni ipi?",
+                    options = listOf(
+                        "Huitwa 'ukwapi' na kazi yake ni kuhesabu silabi tu.",
+                        "Huitwa 'kibwagizo / mkarara' na kazi yake ni kusisitiza ujumbe mkuu wa shairi.",
+                        "Huitwa 'kitendawili' na kazi yake ni kuuliza swali.",
+                        "Huitwa 'nahau' na kazi yake ni kuficha maana ya shairi."
+                    ),
+                    correctIndex = 1,
+                    explanation = "'Kibwagizo' (au mkarara) ni mshororo wa mwisho unaorudiwa katika kila ubeti ili kukazia dhamira kuu ya mshairi."
+                ),
+                QuizQuestion(
+                    id = "kis_s3_t3_q7",
+                    scenario = "Mzee mmoja aliwaambia vijana waliogombana wakati wa ujenzi wa daraja la jamii: 'Mkigombana na kuacha kufanya kazi kwa pamoja, mto utachukua vifaa vyenu; lakini mkiungana mtamaliza leo.'",
+                    question = "Ni methali ipi inayoendana moja kwa moja na wosia wa mzee huyo?",
+                    options = listOf(
+                        "Umoja ni nguvu, utengano ni udhaifu.",
+                        "Asiyesikia la mkuu huvunjika guu.",
+                        "Kuku wangu hutagia mibani.",
+                        "Haba na haba hujaza kibaba."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Wosia unasisitiza nguvu ya ushirikiano na madhara ya kutengana, jambo linalobebwa na methali 'Umoja ni nguvu, utengano ni udhaifu'."
                 )
             )
         ),
@@ -981,53 +1250,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s4_t1_q1",
-                    scenario = "Katika mjadala wa Kitaifa wa S4 mjini Kampala, mwanafunzi anatoa hoja juu ya manufaa ya Uganda kuendeleza Kiswahili katika nchi za Jumuiya ya Afrika Mashariki.",
-                    question = "Ni hoja ipi inayotetea vizuri zaidi umuhimu wa Kiswahili katika utangamano wa EAC?",
+                    scenario = "Katika mjadala wa Kitaifa wa S4 mjini Kampala, mwanafunzi wa upinzani anadai kuwa Uganda haipaswi kutilia mkazo Kiswahili kwa kuwa Kiingereza kinatosha. Wewe umepewa nafasi ya kutoa hoja nzito za kiuchumi na kidiplomasia zinazoonyesha umuhimu wa Kiswahili katika Jumuiya ya Afrika Mashariki (EAC).",
+                    question = "Ni kundi lipi la hoja linalotetea vizuri zaidi nafasi ya Kiswahili katika maendeleo ya Uganda?",
                     options = listOf(
-                        "Kinazuia wanafunzi kujifunza masomo ya Sayansi",
-                        "Kinaunganisha wananchi na wafanyabiashara wa Uganda na nchi jirani kama Kenya, Tanzania, na DRC katika Soko la Pamoja",
-                        "Kinatumika katika jiji la Kampala pekee",
-                        "Kinafuta lugha zote za asili za Uganda"
+                        "Kinazuia wanafunzi kusoma masomo ya sayansi na historia ya Uganda.",
+                        "Kinarahisisha biashara ya mipakani (Busia, Malaba, Mutukula, Mpondwe), huongeza ajira katika utalii, na huimarisha Soko la Pamoja la EAC.",
+                        "Kinatumika katika ikulu ya Kampala pekee bila kuwasaidia wananchi wa kawaida.",
+                        "Kinafuta kabisa lugha zote za asili za Uganda katika muda wa miaka miwili."
                     ),
                     correctIndex = 1,
-                    explanation = "Kiswahili ni lugha ya mawasiliano ya pamoja kote EAC, kikikuza biashara ya mipakani, utalii, na ushirikiano wa kikanda."
+                    explanation = "Kiswahili ni lugha rasmi ya EAC inayowezesha mawasiliano ya kibiashara mipakani, ajira za kikanda, na ushirikiano katika Soko la Pamoja."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t1_q2",
-                    scenario = "Mwandishi wa kijitabu cha utalii wa Uganda anaboresha sentensi hii kwa Kiswahili fasaha: 'Wageni ambao walifika jana walipiga picha za masokwe katika msitu wa Bwindi.'",
-                    question = "Kiambishi rejeshi kikiunganishwa ndani ya kitenzi ('walifika'), sentensi ipi ni sahihi?",
+                    scenario = "Mwandishi wa kijitabu cha utalii wa Uganda anaboresha sentensi mbili kwa kuunganisha kiambishi rejeshi ('-o-') ndani ya kitenzi badala ya kutumia 'ambao/ambayo': (1) 'Wageni ambao walifika jana waliona masokwe.' (2) 'Hifadhi ya Bwindi ambayo inahifadhi masokwe iko kusini-magharibi.'",
+                    question = "Sentensi zote mbili zikiunganishwa kwa '-o-' rejeshi ndani ya vitenzi zitakuwa zipi?",
                     options = listOf(
-                        "Wageni waliofika jana walipiga picha za masokwe.",
-                        "Wageni waliowafika jana walipiga picha za masokwe.",
-                        "Wageni waliyefika jana walipiga picha za masokwe.",
-                        "Wageni walichofika jana walipiga picha za masokwe."
+                        "Wageni waliofika jana waliona masokwe; Hifadhi ya Bwindi inayohifadhi masokwe iko kusini-magharibi.",
+                        "Wageni waliowafika jana waliona masokwe; Hifadhi ya Bwindi inachohifadhi masokwe iko kusini-magharibi.",
+                        "Wageni waliyefika jana waliona masokwe; Hifadhi ya Bwindi iliyoko hifadhi masokwe iko kusini-magharibi.",
+                        "Wageni walichofika jana waliona masokwe; Hifadhi ya Bwindi yanayohifadhi masokwe iko kusini-magharibi."
                     ),
                     correctIndex = 0,
-                    explanation = "Kwa ngeli ya A-WA (wingi), kiambishi rejeshi ni '-o-' -> 'waliofika' (wa + li + o + fika)."
+                    explanation = "'Wageni' (A-WA wingi) -> 'waliofika' (-o-); 'Hifadhi' (I-ZI umoja) -> 'inayohifadhi' (-yo-)."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t1_q3",
-                    scenario = "Mwongoza watalii huko Kasese anawaeleza wageni kuhusu hifadhi yenye ziwa la chumvi (Katwe): 'Hiki ni kivutio ________ huwavutia watafiti wa Jiografia.'",
-                    question = "Ni neno lipi sahihi la 'amba-' linalowiana na nomino 'kivutio' (ngeli ya KI-VI)?",
-                    options = listOf("ambaye", "ambacho", "ambao", "ambayo"),
+                    scenario = "Mwongoza watalii huko Kasese anaandika maelezo ya picha tatu katika brosha ya hifadhi: 'Hiki ni kivutio ________ huwavutia watafiti; huu ni mlima ________ una theluji kileleni; na hawa ni wanyamapori ________ tunawalinda.'",
+                    question = "Ni mseto upi wa viwakilishi rejeshi vya 'amba-' unaopatana na 'kivutio' (KI-VI), 'mlima' (M-MI), na 'wanyamapori' (A-WA wingi)?",
+                    options = listOf(
+                        "ambaye ... ambayo ... ambavyo",
+                        "ambacho ... ambao ... ambao",
+                        "ambayo ... ambacho ... ambao",
+                        "ambavyo ... ambao ... ambazo"
+                    ),
                     correctIndex = 1,
-                    explanation = "'Kivutio' iko katika ngeli ya KI-VI (umoja), hivyo huchukua kiwakilishi rejeshi 'ambacho' (au ndani ya kitenzi: 'kinachowavutia')."
+                    explanation = "'Kivutio' (KI-VI umoja) -> 'ambacho'; 'mlima' (M-MI umoja) -> 'ambao'; 'wanyamapori' (A-WA wingi) -> 'ambao'."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t1_q4",
-                    scenario = "Mkutano wa viongozi wa biashara wa mpaka wa Mutukula unajadili makao makuu ya Jumuiya ya Afrika Mashariki yanayoratibu sera za ushuru.",
-                    question = "Makao Makuu ya Jumuiya ya Afrika Mashariki (EAC) yanapatikana katika mji gani?",
-                    options = listOf("Mombasa", "Arusha", "Goma", "Dodoma"),
+                    scenario = "Mkutano wa mawaziri wa biashara wa nchi wanachama wanane wa EAC (ikiwemo Uganda, Kenya, Tanzania, Rwanda, Burundi, Sudan Kusini, DRC na Somalia) unajadili mikataba ya Ushuru wa Forodha na sheria za Bunge la Afrika Mashariki (EALA).",
+                    question = "Makao Makuu ya EAC na Bunge la EALA yanapatikana katika mji gani, na mipango ya forodha inalenga nini?",
+                    options = listOf(
+                        "Mombasa — kuweka kodi kali zaidi kati ya nchi wanachama",
+                        "Arusha, Tanzania — kurahisisha biashara huru na kuondoa vikwazo vya forodha mipakani",
+                        "Goma, DRC — kuzuia usafiri wa mabasi baina ya nchi",
+                        "Dodoma, Tanzania — kufunga masoko yote ya mipakani"
+                    ),
                     correctIndex = 1,
-                    explanation = "Makao Makuu ya Sekretarieti ya EAC na EALA yapo Arusha, Tanzania."
+                    explanation = "Sekretarieti ya EAC na Bunge la EALA ziko Arusha, Tanzania; Ushuru wa Forodha na Soko la Pamoja huondoa vikwazo vya biashara baina ya wanachama."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t1_q5",
-                    scenario = "Katika brosha ya utalii ya Murchison Falls, mhariri ameandika: 'Maporomoko ya maji ________ yanapatikana kaskazini mwa Uganda ni ya kupendeza.'",
-                    question = "Kamilisha nafasi hiyo kwa neno sahihi la rejeshi kwa 'maporomoko' (LI-YA wingi):",
-                    options = listOf("ambayo", "ambazo", "ambavyo", "ambao"),
+                    scenario = "Katika brosha ya utalii ya Murchison Falls, mhariri ameandika: 'Maporomoko ya maji ________ yanapatikana kwenye Mto Nile ni kivutio kikuu, lakini mitumbwi ________ iliyochakaa inahitaji ukarabati.'",
+                    question = "Kamilisha nafasi hizo mbili kwa viwakilishi rejeshi sahihi kwa 'maporomoko' (LI-YA wingi) na 'mitumbwi' (M-MI wingi):",
+                    options = listOf(
+                        "ambayo ... ambayo",
+                        "ambazo ... ambavyo",
+                        "ambavyo ... ambao",
+                        "ambao ... ambazo"
+                    ),
                     correctIndex = 0,
-                    explanation = "'Maporomoko' ni wingi wa ngeli ya LI-YA ('ya-'), hivyo rejeshi lake ni 'ambayo'."
+                    explanation = "Ngeli ya LI-YA wingi ('ya-') na ngeli ya M-MI wingi ('ya-') zote mbili hutumia kiwakilishi rejeshi 'ambayo'."
+                ),
+                QuizQuestion(
+                    id = "kis_s4_t1_q6",
+                    scenario = "Shirika la Uhifadhi wa Wanyamapori Uganda (UWA) lilitoa takwimu zinazoonyesha kuwa wageni wanaotembelea masokwe wa milimani huko Bwindi na maporomoko ya Murchison Falls huongeza mapato ya serikali kwa sarafu za kimataifa kama Dola na Yuro.",
+                    question = "Kwa Kiswahili sanifu, mapato hayo ya sarafu za kimataifa na manufaa yake kwa jamii za karibu na hifadhi huitwaje?",
+                    options = listOf(
+                        "Fedha za kigeni — zinazosaidia kujenga shule, barabara, na kuwapa vijana ajira za uongozaji watalii.",
+                        "Hasara ya kitaifa — inayozuia kilimo cha kahawa.",
+                        "Ushuru wa ndani — unaotolewa na wanafunzi wa S1 pekee.",
+                        "Punguzo la bei — linalopunguza wanyamapori msituni."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Utalii huingiza 'fedha za kigeni' (foreign exchange) zinazosaidia maendeleo ya miundombinu na ajira za uongozaji watalii."
+                ),
+                QuizQuestion(
+                    id = "kis_s4_t1_q7",
+                    scenario = "Katika mahojiano ya mpakani Mpondwe (kati ya Uganda na DRC) na Malaba (kati ya Uganda na Kenya), waandishi wa habari waliona wafanyabiashara wa nchi zote tatu wakinunua nafaka na matunda bila mkalimani.",
+                    question = "Hali hii inathibitisha dhana ipi kuu katika mtaala wa Kiswahili wa S4?",
+                    options = listOf(
+                        "Kiswahili ni lugha ya mawasiliano ya kikanda (lingua franca) inayovunja mipaka ya kikabila na kitaifa.",
+                        "Kiswahili kinafundishwa kwa watalii wa Ulaya pekee.",
+                        "Mpakani Malaba hakuna biashara yoyote ya kimataifa.",
+                        "Wafanyabiashara wa DRC hawazungumzi Kiswahili kamwe."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Kiswahili hutumika kama daraja la mawasiliano (lingua franca) katika mipaka ya Uganda–Kenya, Uganda–Tanzania, na Uganda–DRC."
                 )
             )
         ),
@@ -1074,68 +1384,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s4_t2_q1",
-                    scenario = "Katika mtihani wa UCE, kifungu kinazungumzia faida za kilimo cha umwagiliaji maji huko Lira, pia kinataja changamoto mbili za gharama ya pampu. Swali linakutaka ufupishe 'faida za kilimo hicho' kwa maneno yasiyozidi 40.",
-                    question = "Ni hatua ipi ambayo mtahiniwa anapaswa KUEPUKA kabisa katika ufupisho wake?",
+                    scenario = "Katika mtihani wa UCE, kifungu kinazungumzia faida nne za kilimo cha umwagiliaji maji huko Lira, pia kinataja changamoto tatu za gharama za pampu na mafuta. Swali la Ufupisho linakutaka ufupishe 'faida za kilimo cha umwagiliaji maji pekee' kwa maneno yasiyozidi 40 katika aya moja.",
+                    question = "Ni mbinu ipi inayomhakikishia mtahiniwa alama kamili katika swali hilo la ufupisho?",
                     options = listOf(
-                        "Kuweka hoja za faida katika aya moja kwa maneno yake mwenyewe",
-                        "Kuingiza maelezo marefu ya gharama ya pampu ambazo hazikuulizwa na kuvuka maneno 40",
-                        "Kutumia viunganishi vifupi kuunganisha hoja mbili za faida",
-                        "Kuhesabu maneno yote ya nakala safi kabla ya kuwasilisha"
+                        "Kuweka hoja za faida na changamoto zote katika orodha ya nukta za maneno 65.",
+                        "Kuchagua hoja nne za faida pekee, kuziunganisha kwa maneno yake mwenyewe katika aya moja safi bila mifano mirefu, na kubaki ndani ya maneno 40.",
+                        "Kunakili neno kwa neno aya mbili za kwanza za kifungu cha ufahamu.",
+                        "Kuongeza maoni yake binafsi kuhusu bei ya pampu mjini Kampala."
                     ),
                     correctIndex = 1,
-                    explanation = "Ufupisho unajibu swali lililoulizwa pekee (faida) ndani ya ukomo wa maneno; maelezo ya ziada hupoteza alama."
+                    explanation = "Ufupisho unajibu kipengele kilichoulizwa pekee (faida), kwa aya moja, bila mifano mirefu wala mawazo ya nje, na ndani ya ukomo wa maneno."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t2_q2",
-                    scenario = "Mwanafunzi wa S4 anatafsiri bango la shule kutoka Kiingereza kwenda Kiswahili: 'Learners who have already completed the science project must submit their reports tomorrow.'",
-                    question = "Ni tafsiri ipi iliyo fasaha na sahihi zaidi?",
+                    scenario = "Mwanafunzi wa S4 anatafsiri bango la maabara ya shule kutoka Kiingereza kwenda Kiswahili: 'Learners who have already completed the science project must submit their reports before Friday.' Lazima ahifadhi rejeshi, wakati timilifu, na maana halisi.",
+                    question = "Ni tafsiri ipi iliyo fasaha na sahihi zaidi kisarufi?",
                     options = listOf(
-                        "Wanafunzi ambao tayari wamekamilisha mradi wa sayansi lazima wawasilishe ripoti zao kesho.",
-                        "Wanafunzi wote wanapanda mradi wa sayansi na ripoti jana.",
-                        "Wanafunzi ambao walikosa mradi wa sayansi watachukua basi kesho.",
-                        "Wanafunzi wamekamilisha sayansi bila ripoti kesho."
+                        "Wanafunzi ambao tayari wamekamilisha mradi wa sayansi lazima wawasilishe ripoti zao kabla ya Ijumaa.",
+                        "Wanafunzi wote wanapanda mradi wa sayansi na ripoti zake baada ya Jumamosi.",
+                        "Wanafunzi ambao walikosa mradi wa sayansi watachukua basi siku ya Ijumaa.",
+                        "Wanafunzi wamekamilika sayansi kabla ya kuwasilisha ripoti zangu."
                     ),
                     correctIndex = 0,
-                    explanation = "Inahifadhi rejeshi ('ambao'), wakati timilifu ('wamekamilisha'), ulazima ('lazima wawasilishe'), na umiliki ('ripoti zao')."
+                    explanation = "Tafsiri hii inahifadhi rejeshi ('ambao'), wakati timilifu ('wamekamilisha'), ulazima ('lazima wawasilishe'), umiliki ('ripoti zao'), na siku ('kabla ya Ijumaa')."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t2_q3",
-                    scenario = "Soma sentensi hii kutoka makala kuhusu uvuvi katika Ziwa Kyoga: 'Wavuvi waliokuwa wakitumia nyavu haramu walikiona cha mtema kuni walipokamatwa na walinzi wa ziwa.'",
-                    question = "Kwa kutumia muktadha wa sentensi, fungu la maneno 'walikiona cha mtema kuni' lina maana gani?",
+                    scenario = "Soma kifungu hiki kuhusu uvuvi katika Ziwa Kyoga: 'Ingawa maofisa walikuwa wamewaonya mara kadhaa, wavuvi waliokuwa wakitumia nyavu haramu walikiona cha mtema kuni walipokamatwa alfajiri na kutozwa faini kubwa huku nyavu zao zikiteketezwa.'",
+                    question = "Kwa kuzingatia muktadha wa aya hiyo, fungu la maneno 'walikiona cha mtema kuni' lina maana gani?",
                     options = listOf(
-                        "Walipata zawadi ya kuni bure",
-                        "Walipata adhabu kali na mateso makubwa",
-                        "Walivua samaki wakubwa sana",
-                        "Walipewa nyavu mpya na serikali"
+                        "Walipata zawadi ya kuni bure kutoka kwa maofisa wa ziwa.",
+                        "Walikumbana na adhabu kali, taabu, na matokeo mabaya ya uhalifu wao.",
+                        "Walivua samaki wakubwa sana kuliko wenzao.",
+                        "Walipewa nyavu mpya na ushirika wa wavuvi."
                     ),
                     correctIndex = 1,
-                    explanation = "'Kuona cha mtema kuni' ni msemo/nahau ya Kiswahili yenye maana ya kupata taabu au adhabu kali kutokana na kosa."
+                    explanation = "'Kuona cha mtema kuni' ni nahau yenye maana ya kupata taabu au adhabu kali; muktadha wa kutozwa faini na kuchomewa nyavu unathibitisha maana hiyo."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t2_q4",
-                    scenario = "Mtafsiri chipukizi alitafsiri sentensi 'He broke the school record in 100 metres' kuwa 'Alivunja rekodi ya shule kwa jiwe katika mita mia.'",
-                    question = "Kosa kubwa katika tafsiri yake ni lipi?",
+                    scenario = "Mtafsiri chipukizi alitafsiri sentensi mbili kutoka ripoti ya michezo na afya: (1) 'He broke the school record in 100 metres' kuwa 'Alivunja rekodi kwa jiwe', na (2) 'She took a bus to Mbale' kuwa 'Alichukua basi kwenda Mbale'.",
+                    question = "Kosa la kimbinu linalojitokeza katika tafsiri zote mbili ni lipi, na tafsiri sahihi ya pili ni ipi?",
                     options = listOf(
-                        "Alitafsiri nahau ya Kiingereza neno kwa neno na kuongeza neno lisilokuwepo ('kwa jiwe')",
-                        "Alitumia wakati uliopita badala ya wakati ujao",
-                        "Alipaswa kutafsiri '100 metres' kama 'kilomita mia'",
-                        "Neno 'shule' halipo katika Kiswahili"
+                        "Alitafsiri neno kwa neno (literal translation); tafsiri sahihi ya 'took a bus' ni 'alipanda basi kwenda Mbale' na 'broke the record' ni 'aliweka rekodi mpya'.",
+                        "Alitumia wakati ujao badala ya wakati uliopita.",
+                        "Alipaswa kutafsiri 'Mbale' kama 'Mbaleni'.",
+                        "Neno 'basi' halina maana ya gari la abiria katika Kiswahili."
                     ),
                     correctIndex = 0,
-                    explanation = "'To break a record' ni msemo wa kimichezo unaomaanisha kuweka rekodi mpya bora zaidi—siyo kuvunja kitu kwa jiwe."
+                    explanation = "Tafsiri ya kisemantiki huhamisha maana ya asili ('to take a bus' = 'kupanda basi'; 'to break a record' = 'kuweka rekodi mpya') badala ya kutafsiri neno moja moja."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t2_q5",
-                    scenario = "Kifungu cha ufahamu kinajadili jinsi nishati ya jua (sola) inavyowasaidia wanafunzi vijijini kusoma usiku bila moshi wa taa za mafuta ya taa, kupunguza gharama za familia, na kulinda afya ya macho.",
-                    question = "Ni kichwa kipi kinachofaa zaidi kwa kifungu hicho?",
+                    scenario = "Kifungu cha ufahamu kinajadili jinsi nishati ya jua (sola) inavyowasaidia wanafunzi vijijini kusoma usiku bila moshi wa taa za mafuta ya taa, kupunguza gharama za familia, kuchaji simu za mawasiliano, na kulinda afya ya macho na mapafu.",
+                    question = "Ni kichwa kipi kinachokidhi vigezo vyote vya anwani bora ya kifungu (kifupi, chenye herufi kubwa, na kinachojumuisha kiini kizima)?",
                     options = listOf(
-                        "Mafuta ya Taa na Moshi",
-                        "Manufaa ya Nishati ya Jua Vijijini",
-                        "Historia ya Kampala",
-                        "Bei ya Betri Sokoni"
+                        "Mafuta ya Taa na Moshi Mweusi Usiku",
+                        "MANUFAA YA NISHATI YA JUA VIJIJINI",
+                        "Historia ya Bei ya Betri Mjini Kampala",
+                        "WANAFUNZI WOTE WANASOMA USIKU"
                     ),
                     correctIndex = 1,
-                    explanation = "Kichwa bora ni kifupi na kinajumuisha kiini kizima cha kifungu (manufaa ya nishati ya jua katika elimu, uchumi, na afya vijijini)."
+                    explanation = "Anwani bora ni fupi (maneno 2–6), ya herufi kubwa, na inabeba wazo kuu la kifungu chote (manufaa mengi ya nishati ya jua vijijini)."
+                ),
+                QuizQuestion(
+                    id = "kis_s4_t2_q6",
+                    scenario = "Katika swali la ufahamu wa UCE linalouliza: 'Kwa mujibu wa kifungu, kwa nini baadhi ya wakulima wa Nakasongola walikataa kutumia mbolea za kemikali?', mwanafunzi mmoja alijibu kwa kuandika maarifa aliyojifunza katika somo la Kemia ambayo hayakutajwa kabisa kwenye habari aliyosoma.",
+                    question = "Kwa nini jibu la mwanafunzi huyo linaweza kukosa alama katika sehemu ya Ufahamu?",
+                    options = listOf(
+                        "Kwa sababu maswali ya 'Kwa mujibu wa kifungu' hutaka ushahidi na hoja zilizomo ndani ya kifungu husika pekee.",
+                        "Kwa sababu somo la Kemia halina uhusiano na kilimo.",
+                        "Kwa sababu wakulima hawapendi mbolea zote za asili.",
+                        "Kwa sababu alipaswa kuandika jibu lake kwa Kiingereza."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Katika Ufahamu, majibu ya 'Kwa mujibu wa kifungu' yanapaswa kutokana na taarifa zilizo ndani ya kifungu chenyewe, si kukisia kutoka nje."
+                ),
+                QuizQuestion(
+                    id = "kis_s4_t2_q7",
+                    scenario = "Tafsiri sentensi hii ya afya ya jamii kwenda Kiswahili sanifu bila kupoteza wakati wala maana: 'Clean water and proper sanitation prevent cholera outbreaks in crowded towns.'",
+                    question = "Ni tafsiri ipi inayokidhi ubora wa juu wa kisarufi na kimsamiati?",
+                    options = listOf(
+                        "Maji safi na usafi bora wa mazingira huzuia milipuko ya kipindupindu katika miji yenye msongamano wa watu.",
+                        "Maji mazuri na vyoo vipya vilizuia kipindupindu katika vijiji vikubwa jana.",
+                        "Maji ya kunywa na barabara pana hupendeza katika miji ya Uganda.",
+                        "Usafi safi wa maji unazuia miji kuwa na watu wengi."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Inahifadhi wakati wa mazoea ('huzuia' kwa 'prevent'), 'cholera outbreaks' ('milipuko ya kipindupindu'), na 'crowded towns' ('miji yenye msongamano wa watu')."
                 )
             )
         ),
@@ -1182,68 +1518,94 @@ object KiswahiliData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "kis_s4_t3_q1",
-                    scenario = "Katika swali la UCE la uandishi wa ubunifu, mtahiniwa amepewa kichwa cha methali: 'Mtaka cha mvunguni sharti ainame.'",
-                    question = "Mtahiniwa anapaswa kujenga insha yake kwa mtindo upi ili apate alama za juu?",
+                    scenario = "Katika swali la UCE la uandishi wa ubunifu, mtahiniwa amepewa kichwa cha methali: 'Mtaka cha mvunguni sharti ainame.' Mtahiniwa mmoja anafikiria kuandika aya fupi inayofafanua maana ya kamusi pekee, ilhali mwingine anapanga kusimulia kisa kirefu chenye kilele na funzo.",
+                    question = "Ni mtindo upi unaokidhi matakwa ya Insha ya Methali na kumpa mtahiniwa alama za juu zaidi?",
                     options = listOf(
-                        "Kuandika sentensi moja tu ikieleza maana ya methali na kuacha ukurasa wazi",
-                        "Kusimulia kisa halisi chenye mtiririko wa matukio kinachoonyesha mhusika akifanya bidii na kuvumilia shida ili afanikiwe",
-                        "Kuorodhesha methali nyingine ishirini zisizohusiana",
-                        "Kuandika barua ya kirafiki isiyotaja bidii yoyote"
+                        "Kuandika sentensi mbili za kamusi pekee na kuacha ukurasa wazi.",
+                        "Kusimulia kisa halisi chenye mtiririko mzuri wa aya kinachoonyesha mhusika akivumilia juhudi na shida ili afikie mafanikio yake, bila kulazimisha maana kavu.",
+                        "Kuorodhesha methali nyingine ishirini zisizohusiana na uvumilivu.",
+                        "Kuandika barua rasmi ya kuomba pesa bila kutaja methali."
                     ),
                     correctIndex = 1,
-                    explanation = "Insha ya methali hutumia kisa au maelezo yanayoonyesha matokeo ya kufuata (au kupuuza) funzo la methali husika—'uvumilivu na bidii huleta mafanikio'."
+                    explanation = "Insha ya methali hujengwa kwa hadithi au hoja zinazothibitisha ukweli wa methali husika ('mafanikio yanahitaji kujituma na kuvumilia')."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t3_q2",
-                    scenario = "Wakati wa kuhariri insha ya S4 kuhusu kilimo cha kisasa huko Wakiso, unaona sentensi hii: 'Kwa sababu ya mvua haikunyesha mapema, mahindi hayakuota vizuri.'",
-                    question = "Kwa nini sentensi hii ina kosa dogo la kisarufi na irekebishwe vipi?",
+                    scenario = "Wakati wa kuhariri insha ya S4 kuhusu kilimo cha kisasa huko Wakiso, unaona sentensi mbili zenye dosari: (1) 'Kwa sababu ya mvua haikunyesha mapema, mahindi hayakuota vizuri.' (2) 'Tulipanga kupalilia na kuvuna na kuuza mazao yetu.'",
+                    question = "Marekebisho sahihi ya kisarufi na kimtindo kwa sentensi zote mbili ni yapi?",
                     options = listOf(
-                        "Ondoa 'ya' baada ya 'kwa sababu', kwa kuwa kinachofuata ni kishazi kizima ('mvua haikunyesha...') wala si nomino pekee",
-                        "Badilisha 'mvua' kuwa 'mamvua'",
-                        "Badilisha 'hayakuota' kuwa 'hawakuota'",
-                        "Ongeza 'na' mbele ya 'kwa sababu'"
+                        "Ondoa 'ya' baada ya 'kwa sababu' katika sentensi ya 1; na tumia koma badala ya kurudia 'na' katika sentensi ya 2 ('kupalilia, kuvuna, na kuuza').",
+                        "Badilisha 'mvua' kuwa 'mamvua' katika sentensi ya 1; na ondoa vitenzi vyote katika sentensi ya 2.",
+                        "Badilisha 'hayakuota' kuwa 'hawakuota'; na weka 'na' mara nne zaidi.",
+                        "Ongeza 'ya' baada ya 'kwa kuwa' na uache sentensi ya 2 kama ilivyo."
                     ),
                     correctIndex = 0,
-                    explanation = "'Kwa sababu ya' hufuatiwa na nomino ('Kwa sababu ya ukame...'), ilhali 'Kwa sababu' (bila 'ya') hufuatiwa na kitenzi/sentensi nzima."
+                    explanation = "'Kwa sababu' (bila 'ya') hufuatiwa na sentensi nzima ('mvua haikunyesha'), na mfululizo wa vitenzi hutumia koma badala ya kurudia 'na' kila mara."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t3_q3",
-                    scenario = "Kundi la wanafunzi wa S4 linajadili ajira kwa vijana. Mmoja anaandika: 'Mwanafunzi aliyemaliza S4 leo hana mtaji wa kuanzisha biashara, lakini mafunzo ya ufundi yanamsaidia.'",
-                    question = "Ikiwa tunasema wanafunzi hao ni wengi katika wakati uliopita ('hawakuwa na mtaji'), ni sentensi ipi iliyo sahihi?",
+                    scenario = "Kundi la wanafunzi wa S4 linajadili ajira kwa vijana. Mmoja aliandika kwa makosa: 'Mimi sinina mtaji leo, na wahitimu wa mwaka jana hawakukuwa na mtaji.' Mwalimu aliwaagiza watumie ukanusho sahihi wa kitenzi 'kuwa na'.",
+                    question = "Ni sentensi ipi inayorekebisha makosa yote mawili ya 'kuwa na' katika wakati uliopo na uliopita?",
                     options = listOf(
-                        "Wanafunzi waliomaliza S4 hawakuwa na mtaji wa kuanzisha biashara.",
-                        "Wanafunzi waliomaliza S4 hawana mtaji mwaka jana.",
-                        "Wanafunzi waliomaliza S4 hawakukuwa na mtaji.",
-                        "Wanafunzi waliomaliza S4 siwakuwa na mtaji."
+                        "Mimi sina mtaji leo, na wahitimu wa mwaka jana hawakuwa na mtaji.",
+                        "Mimi sinina mtaji leo, na wahitimu wa mwaka jana hawana mtaji.",
+                        "Mimi sikuwa na mtaji leo, na wahitimu wa mwaka jana hawajawa na mtaji.",
+                        "Mimi hana mtaji leo, na wahitimu wa mwaka jana siwakuwa na mtaji."
                     ),
                     correctIndex = 0,
-                    explanation = "Ukanusho wa wakati uliopita wa kitenzi 'kuwa na' kwa wingi ni 'hawakuwa na' (kiambishi 'hawa-' + '-ku-' + mzizi '-wa' + 'na')."
+                    explanation = "Ukanusho wa 'kuwa na' katika wakati uliopo ni 'sina/huna/hana/hatuna/hamna/hawana'; katika wakati uliopita ni 'sikuwa na/hawakuwa na' (si 'hawakukuwa na')."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t3_q4",
-                    scenario = "Katika UCE, umepewa mazingira haya: 'Vijana wengi wa kijiji chenu cha Kabale wanahamia mijini wakitafuta kazi za ofisini na kuacha mashamba ya kilimo yakikaa tupu.' Umeombwa kutoa hotuba au insha ya ushauri.",
-                    question = "Ni hoja ipi iliyo na nguvu na uhalisia zaidi katika muktadha wa Uganda wa leo?",
+                    scenario = "Katika mtihani wa UCE, umepewa mazingira haya: 'Vijana wengi wa kijiji chenu cha Kabale wanahamia mijini wakitafuta kazi za ofisini na kuacha mashamba yenye rutuba yakikaa tupu, ilhali wengi wanakosa ajira mijini.' Umeombwa kuandika insha ya hoja au hotuba ya ushauri.",
+                    question = "Mpangilio upi wa hoja unaakisi kiwango cha juu cha ubunifu na uhalisia wa mtaala wa NCDC?",
                     options = listOf(
-                        "Kuwahimiza vijana kubadili kilimo kuwa kilimo-biashara cha kisasa, kuunda vyama vya ushirika (SACCO), na kuongeza thamani ya mazao vijijini",
-                        "Kuwataka vijana wote wachome mashamba na kuhamia mijini haraka",
-                        "Kusema kuwa elimu haina umuhimu wowote kwa wakulima",
-                        "Kuwazuia watu wote kusafiri kwa basi kwenda mijini"
+                        "Kuwalaumu vijana pekee na kuwataka wasisome kabisa.",
+                        "Kuwahimiza vijana kubadili kilimo kuwa kilimo-biashara cha kisasa, kuunda vyama vya ushirika (SACCO), na kuongeza thamani ya mazao huku wakijibu hoja kinzani kuhusu uhaba wa mitaji.",
+                        "Kushauri wazee wote wahamie mijini pamoja na vijana.",
+                        "Kusema kuwa teknolojia ya kilimo haiwezekani katika milima ya Kigezi."
                     ),
-                    correctIndex = 0,
-                    explanation = "Mtaala wa NCDC na mitihani ya UCE huthamini suluhu bunifu na halisi kama kilimo-biashara, ushirika, na kuongeza thamani ya mazao."
+                    correctIndex = 1,
+                    explanation = "Insha ya hoja ya kiwango cha juu hutambua chanzo (uhaba wa mitaji kama hoja kinzani) na kupendekeza suluhu halisi kama kilimo-biashara, SACCO, na uongezaji thamani."
                 ),
                 QuizQuestion(
                     id = "kis_s4_t3_q5",
-                    scenario = "Dakika tano za mwisho za mtihani zimebaki. Mwanafunzi tayari amemaliza kuandika insha yake ya maneno 250.",
-                    question = "Ni hatua ipi yenye manufaa makubwa zaidi katika dakika hizo tano?",
+                    scenario = "Katika Insha ya Hoja yenye kichwa 'Matumizi ya Simu za Mkononi Shuleni', mwanafunzi anajenga aya zinazotetea faida za utafiti mtandaoni, lakini anakumbuka kuwa wazazi wengi wanapinga wazo hilo kwa kuhofia utovu wa nidhamu.",
+                    question = "Katika muundo imara wa insha ya hoja, mwanafunzi anapaswa kushughulikiaje wasiwasi huo wa wazazi?",
                     options = listOf(
-                        "Kufuta insha yote na kuanza upya kwa wino mwingine",
-                        "Kusoma insha polepole ili kusahihisha upatanisho wa ngeli, nyakati, alama za uandishi, na mpangilio wa aya",
-                        "Kuongeza methali kumi zisizohusiana chini ya ukurasa",
-                        "Kubadilisha kichwa cha insha kiwe tofauti na ujumbe wote"
+                        "Aupuuze kabisa wasiwasi huo ili asiudhi wasomaji.",
+                        "Auweke kama 'hoja kinzani' katika aya maalumu, kisha aujibu kwa kupendekeza sheria za matumizi yaliyodhibitiwa katika maabara ya kompyuta.",
+                        "Abadilishe msimamo wake katikati ya insha na kupinga matumizi yote ya teknolojia.",
+                        "Andike barua ya kirafiki katikati ya aya ya nne."
                     ),
                     correctIndex = 1,
-                    explanation = "Kuhariri na kusahihisha sarufi, tahajia, upatanisho wa ngeli, na vituo/koma ndani ya dakika za mwisho huokoa alama nyingi muhimu."
+                    explanation = "Kutambua hoja kinzani na kuijibu kwa mantiki ya udhibiti huongeza uzito wa ushawishi na ukomavu wa insha ya hoja."
+                ),
+                QuizQuestion(
+                    id = "kis_s4_t3_q6",
+                    scenario = "Dakika tano za mwisho za mtihani zimebaki. Mwanafunzi tayari amemaliza kuandika insha yake ya maneno 260 kuhusu elimu ya mtoto wa kike, lakini hajaisoma tangu aanze kuandika kwa kasi.",
+                    question = "Ni hatua ipi ya uhariri yenye manufaa makubwa zaidi katika dakika hizo tano za mwisho?",
+                    options = listOf(
+                        "Kufuta aya tatu za mwanzo na kuanza upya kwa haraka.",
+                        "Kusoma insha nzima kwa makini ili kusahihisha upatanisho wa ngeli, uwiano wa nyakati, tahajia, na alama za uandishi kama nukta na koma.",
+                        "Kuongeza methali kumi zisizohusiana chini ya karatasi.",
+                        "Kubadilisha kichwa cha insha kiwe tofauti kabisa na aya za kiini."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Uhariri wa mwisho huondoa makosa madogo ya kisarufi, tahajia, na alama za uandishi ambayo hupunguza alama katika uandishi wa insha."
+                ),
+                QuizQuestion(
+                    id = "kis_s4_t3_q7",
+                    scenario = "Katika kuandaa mpango wa dakika tano kabla ya kuanza kuandika insha ya UCE, mwalimu anawasihi watahiniwa waepuke kuchanganya lugha ya mtaani ('Sheng') au maneno ya Kiingereza bila ulazima ndani ya aya za Kiswahili.",
+                    question = "Kwa nini kuchanganya msimbo au maneno ya Kiingereza katikati ya insha rasmi hupunguza alama za mtahiniwa?",
+                    options = listOf(
+                        "Kwa sababu inaonyesha upungufu wa msamiati sanifu wa Kiswahili na huvunja usafi wa mtindo wa uandishi.",
+                        "Kwa sababu maneno ya Kiingereza hayawezi kuandikwa kwa herufi kubwa.",
+                        "Kwa sababu insha za UCE zinapaswa kuandikwa bila vitenzi.",
+                        "Kwa sababu methali zote zinatoka katika lugha ya Kilatini."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Mtihani wa Kiswahili hupima umilisi wa lugha sanifu; matumizi ya maneno ya kigeni au misimu yasiyo ya lazima hupunguza alama za msamiati na sarufi."
                 )
             )
         )

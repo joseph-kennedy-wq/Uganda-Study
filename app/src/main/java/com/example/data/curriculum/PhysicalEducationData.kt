@@ -47,68 +47,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s1_t1_q1",
-                    scenario = "At the end of an intense 1,500 m school heats race in Lira, a runner drops straight onto the grass motionless instead of jogging slowly, and within 30 seconds complains of dizziness and blurred vision.",
-                    question = "What physiological error caused the runner's dizziness, and how should teammates help safely?",
+                    scenario = "At the finish of an exhausting 1,500 m inter-house track race in Lira, a Senior 1 runner collapses straight onto the grass motionless instead of jogging slowly. Within 25 seconds she complains of tunnel vision, cold sweat, and severe dizziness.",
+                    question = "What physiological process triggered her post-race dizziness, and what immediate cool-down action reverses it safely?",
                     options = listOf(
-                        "Too much cool-down; stop drinking water",
-                        "Stopping dead halted leg muscle pumping, causing blood (venous pooling) to pool in the legs; walk gently in a cool-down and elevate feet if dizzy",
-                        "Running too slowly",
-                        "Wearing two shoes"
+                        "Excess oxygen delivery; stop drinking water immediately",
+                        "Abruptly stopping halted the calf muscle venous pump, causing blood to pool in leg veins (venous pooling) and lowering brain blood pressure; walk gently in a cool-down or elevate her legs",
+                        "Excess dynamic RAMP warm-up before the race",
+                        "High flexibility in the hamstring tendons"
                     ),
                     correctIndex = 1,
-                    explanation = "A gradual walking cool-down keeps calf muscles squeezing veins to return blood to the heart, preventing fainting."
+                    explanation = "Gradual walking cool-downs keep skeletal leg muscles squeezing venous blood upward to the heart, preventing venous pooling and fainting."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t1_q2",
-                    scenario = "A Senior 1 PE prefect prepares fitness stations to measure two distinct abilities: Station A uses the Sit-and-Reach box, and Station B times a zig-zag shuttle run around 5 closely spaced cones.",
-                    question = "Which respective fitness components are Station A (health-related) and Station B (skill-related) testing?",
+                    scenario = "Setting up Senior 1 fitness-testing stations, a PE prefect arranges Station A with a wooden Sit-and-Reach box, Station B with an Illinois zig-zag cone shuttle course, and Station C with a 30 cm ruler-drop catch test.",
+                    question = "Which exact combination of Health-Related and Skill-Related fitness components do Stations A, B, and C assess respectively?",
                     options = listOf(
-                        "Station A = Speed; Station B = Body composition",
-                        "Station A = Flexibility; Station B = Agility",
-                        "Station A = Power; Station B = Muscular strength",
-                        "Station A = Reaction time; Station B = Flexibility"
+                        "Station A = Speed; Station B = Body composition; Station C = Power",
+                        "Station A = Flexibility (health-related); Station B = Agility (skill-related); Station C = Reaction Time (skill-related)",
+                        "Station A = Power; Station B = Muscular strength; Station C = Balance",
+                        "All three stations measure only Cardiovascular endurance"
                     ),
                     correctIndex = 1,
-                    explanation = "Sit-and-Reach measures hamstring/lower-back flexibility (health-related), while cone-weaving tests rapid directional change (agility, skill-related)."
+                    explanation = "Sit-and-Reach evaluates hamstring/lumbar flexibility, zig-zag shuttles assess rapid directional change (agility), and ruler drop measures reaction speed."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t1_q3",
-                    scenario = "During community service at school, two learners prepare to move a full 20-litre water jerrycan onto a raised veranda. Learner X locks his knees straight and bends his back 90°; Learner Y places feet wide, squats close with a straight back, and lifts with her thighs.",
-                    question = "Why is Learner Y's technique biomechanically safer for the spine?",
+                    scenario = "During school community cleanup, two learners lift a heavy 20-litre water jerrycan onto a raised veranda. Learner X locks both knees straight and hinges his back flat over at 90°, whereas Learner Y takes a wide stance close to the jerrycan, squats bending hips and knees with a neutral straight spine, tightens her core, and drives smoothly upward.",
+                    question = "Why does Learner Y's lifting technique prevent acute lumbar disc injury compared with Learner X?",
                     options = listOf(
-                        "Twisting while bending straight-legged locks muscles stronger",
-                        "Keeping the load close with bent knees lets strong quadriceps/glutes lift vertically without crushing lumbar spinal discs",
-                        "Straight knees protect the lower back",
-                        "Jerking upward fast prevents injury"
+                        "Locking knees and twisting quickly stabilizes lower vertebrae better",
+                        "Keeping the load close to her centre of gravity while driving through strong quadriceps and glutes eliminates crushing shear stress on lumbar spinal discs",
+                        "Straight knees protect spinal cartilage automatically",
+                        "Jerking rapidly reduces gravitational pull on water"
                     ),
                     correctIndex = 1,
-                    explanation = "Squat-lifting transfers load to strong leg muscles and keeps compressive stress off fragile intervertebral discs."
+                    explanation = "Leg-driven squatting keeps spinal discs neutrally aligned while transferring lifting force to powerful thigh and hip muscles."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t1_q4",
-                    scenario = "Before a morning football trial on cold wet grass, the coach tells strikers to sit still on the ground for 10 minutes holding passive toe-touches, then immediately sprint 50 m at 100% effort—two players pull their hamstrings.",
-                    question = "How does the RAMP warm-up protocol fix the coach's mistake?",
+                    scenario = "On a chilly morning before football trials in Kabale, a team captain makes all strikers sit motionless on damp grass holding passive 60-second static hamstring stretches for ten minutes, then sends them straight into 100% full-speed 50 m sprints—resulting in two sudden hamstring strains.",
+                    question = "How does replacing cold static stretching with the RAMP Warm-Up protocol prevent those sprint injuries?",
                     options = listOf(
-                        "Skip warm-up completely",
-                        "Start with 4–5 minutes light jogging (Raise) + dynamic moving stretches (Activate/Mobilize) before gradual sprints (Potentiate)",
-                        "Hold static stretches for 20 minutes while shivering",
-                        "Sprint max speed first, then jog"
+                        "Skip every warm-up drill and start maximal shooting immediately",
+                        "Raise muscle temperature via light jogging (4–5 min), Activate/Mobilize joints with dynamic lunges/leg swings, and Potentiate smoothly into progressive sprints",
+                        "Hold motionless static stretches for 25 minutes instead",
+                        "Run maximal sprints first, then do light walking before matches"
                     ),
                     correctIndex = 1,
-                    explanation = "Cold static stretching temporarily lowers muscle elasticity/power; raising blood flow and dynamic movement prepare muscles safely for sprinting."
+                    explanation = "Cold static stretches fail to raise blood flow and can temporarily reduce explosive stiffness; RAMP prepares tissues dynamically for sprints."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t1_q5",
-                    scenario = "A Senior 1 day scholar weighing 48 kg packs 11 kg of textbooks inside a bag with a broken strap and slings it solely over her right shoulder walking 3 km daily.",
-                    question = "Which two postural corrections should her PE teacher recommend immediately?",
+                    scenario = "A Senior 1 day scholar weighing 48 kg walks 3 km daily to school in Wakiso carrying 11 kg of heavy textbooks and metal geometry tins inside a rucksack with one snapped strap slung solely over her right shoulder.",
+                    question = "Using NCDC posture and load safety limits, which TWO corrections protect her growing spine immediately?",
                     options = listOf(
-                        "Switch to the left shoulder forever",
-                        "Repair both shoulder straps so load stays symmetrical, and pack heavy unused books out so bag mass stays ≤10–15% (~5–7 kg)",
-                        "Carry the bag on her head while sprinting",
-                        "Bend forward 45° while walking"
+                        "Sling the 11 kg load over her left shoulder every second week",
+                        "Restore symmetrical two-shoulder carriage and remove unnecessary items so backpack weight stays ≤10–15% of body mass (≤4.8–7.2 kg)",
+                        "Lean forward 45° from the waist while running to class",
+                        "Carry all 11 kg balanced rigidly in one hand"
                     ),
                     correctIndex = 1,
-                    explanation = "Balanced two-strap carriage within ≤15% of body weight protects growing adolescent spines from uneven strain."
+                    explanation = "Balanced two-strap wear within ≤15% body weight (~7.2 kg max) prevents lateral scoliosis stress and neck/back pain."
+                ),
+                QuizQuestion(
+                    id = "pe_s1_t1_q6",
+                    scenario = "Comparing two athletic tasks during PE class: Task 1 requires completing a Cooper 12-minute continuous field run without stopping, while Task 2 requires launching straight upward from two feet to touch the highest chalk mark on a wall (Vertical Jump).",
+                    question = "Classify Task 1 and Task 2 accurately into Health-Related vs Skill-Related fitness components.",
+                    options = listOf(
+                        "Task 1 = Reaction Time; Task 2 = Flexibility",
+                        "Task 1 = Cardiovascular/Aerobic Endurance (Health-Related); Task 2 = Explosive Power (Skill-Related)",
+                        "Both tasks test solely Muscular Strength",
+                        "Task 1 = Agility; Task 2 = Static Balance"
+                    ),
+                    correctIndex = 1,
+                    explanation = "The 12-min Cooper test measures aerobic endurance (health foundation), whereas vertical jump measures explosive Power (Force × Velocity)."
+                ),
+                QuizQuestion(
+                    id = "pe_s1_t1_q7",
+                    scenario = "During a hot afternoon inter-house athletics afternoon in Entebbe, a PE student plans hydration for 20-minute netball halves and notices several classmates avoiding water altogether until evening dinner out of fear of stitches.",
+                    question = "Which practical hydration schedule keeps learners safe from dehydration cramps without causing stomach sloshing?",
+                    options = listOf(
+                        "Gulp two full litres of icy soda one minute before whistle",
+                        "Drink 200–300 mL clean water ~20 minutes before activity and take small regular sips every 15–20 minutes during breaks",
+                        "Avoid all fluids throughout intense afternoon exercise",
+                        "Drink salty cooking broth between sprints"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Steady pre-hydration and modest 15–20 min sips maintain plasma volume and cooling sweat rates comfortably without bloating."
                 )
             )
         ),
@@ -155,68 +181,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s1_t2_q1",
-                    scenario = "During a district 4×100 m final in Mbale, the third runner drops the baton inside the takeover zone; panicked, her anchor teammate picks it up smoothly inside the zone and completes the race, while a rival team's runner throws the baton 2 metres ahead into her teammate's hands.",
-                    question = "According to World Athletics relay rules, how must officials rule on both teams?",
+                    scenario = "During a tense district 4×100 m relay final in Mbale, Team A's third-leg sprinter accidentally drops the baton inside her own lane within the 30 m takeover zone; keeping calm, she retrieves it without bumping rivals, passes cleanly inside the zone, and finishes. In Lane 5, Team B's incoming sprinter throws the baton two metres forward into her teammate's hands inside the zone.",
+                    question = "Under World Athletics competition rules, how must track umpires adjudicate BOTH teams?",
                     options = listOf(
-                        "Disqualify the team that dropped it inside the zone; award bonus to the thrower",
-                        "Allow the runner who recovered a dropped baton cleanly in her lane/zone (no obstruction), and DISQUALIFY the team that threw the baton",
+                        "Disqualify Team A for touching the ground and reward Team B for speed",
+                        "Allow Team A's clean recovery without obstruction, and DISQUALIFY Team B because a relay baton must be handed—never thrown",
                         "Disqualify both teams automatically",
-                        "Restart the entire final"
+                        "Re-run the final with only two lanes"
                     ),
                     correctIndex = 1,
-                    explanation = "A dropped baton may be picked up by the dropping runner cleanly without impeding others, whereas throwing/tossing a baton is strictly illegal."
+                    explanation = "World Athletics rules permit the dropping runner to retrieve a dropped baton cleanly in-zone without impeding others, while throwing the baton results in immediate disqualification."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t2_q2",
-                    scenario = "In an inter-house Long Jump final, Brian's heels land clearly at 5.60 m, but he leans backward and plants his right hand in the sand at 5.10 m while recovering balance.",
-                    question = "What official distance must the field judge record, and what technical correction should his coach give?",
+                    scenario = "In an inter-house Long Jump final on a newly raked sand pit, Brian hits a clean takeoff behind the plasticine board. His heels cut first into the sand at 5.65 m, yet as his momentum settles he loses balance backward and drops his right palm behind him in the sand at 5.08 m.",
+                    question = "What official jump distance must the field judge measure and record, and what landing fix prevents losing 57 cm?",
                     options = listOf(
-                        "Record 5.60 m; jump higher with stiff knees",
-                        "Record 5.10 m (nearest sand break to takeoff board); coach him to flex knees and drive arms/hips forward on landing",
-                        "Average to 5.35 m; look down at the board",
-                        "Declare a foul jump"
+                        "Record 5.65 m; land with locked knees",
+                        "Record 5.08 m (from takeoff line perpendicular to the NEAREST sand break); coach him to flex knees and drive arms/hips forward past heel marks",
+                        "Average to 5.36 m; stare down at the board",
+                        "Declare a foul jump despite clean takeoff"
                     ),
                     correctIndex = 1,
-                    explanation = "Measurement always reads from the takeoff line to the closest break in the sand made by any part of the body."
+                    explanation = "Long jump measurement always reads from the takeoff board edge to the closest sand mark left by any body part."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t2_q3",
-                    scenario = "During a S1 Shot Put practical, a boy steps into the circle holding a 4 kg metal shot far behind his right ear like a baseball/cricket thrower and drops his elbow below his waist.",
-                    question = "Why will the field judge raise the red flag (foul throw) if he releases the shot that way?",
+                    scenario = "During Senior 1 Shot Put trials, a boy steps into the 2.135 m concrete circle holding a 4 kg metal shot far behind his right ear like a cricket/javelin thrower, drops his throwing elbow down beside his ribs, and flings it forward into the sector.",
+                    question = "Why will the field judge raise a red flag (foul attempt) immediately upon release?",
                     options = listOf(
-                        "Because the shot is too light",
-                        "Shot put requires pushing ('putting') from close against the neck/chin without dropping behind the shoulder line",
-                        "Because cricket throws go too far",
-                        "Because he stood inside the circle"
+                        "Because 4 kg shots are barred from grass sectors",
+                        "Because legal Shot Put requires pushing ('putting') continuously from tucked close against the jaw/neck ('clean palm, dirty neck')—throwing from behind the shoulder plane is illegal",
+                        "Because he stood inside the concrete circle",
+                        "Because he pushed at a 41° angle"
                     ),
                     correctIndex = 1,
-                    explanation = "Dropping the shot behind the shoulder plane turns a legal push/put into an illegal throwing action risking shoulder injury."
+                    explanation = "Dropping the hand behind the shoulder line converts an illegal sling/throw instead of a legal put and stresses the shoulder joint."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t2_q4",
-                    scenario = "Before a 400 m school final around a curved oval track, a S1 runner in Lane 8 complains it looks unfair that Lane 1 starts far behind him.",
-                    question = "How should the PE teacher explain the staggered starting positions?",
+                    scenario = "Standing in Lane 8 prior to a 400 m one-lap school heat around a curved track, a Senior 1 runner protests loudly to the starter: 'It isn't fair that the runner in Lane 1 starts 40 metres behind me!'",
+                    question = "What geometric explanation settles his complaint accurately?",
                     options = listOf(
-                        "Lane 8 runners must run an extra 50 m",
-                        "Outer lanes have larger curve circumferences, so staggered starting lines equalize every runner's exact 400 m distance",
-                        "Lane 1 runners are punished for slow times",
-                        "Timers cannot see Lane 1"
+                        "Lane 8 runners carry a 50 m handicap penalty",
+                        "Outer lanes travel wider curved radii with larger circumferences; staggered starts offset distances so EVERY lane covers an exact 400.0 m to the shared finish line",
+                        "Lane 1 runners are punished for slower seeding times",
+                        "Timekeepers sit only near Lane 8"
                     ),
                     correctIndex = 1,
-                    explanation = "Because outer lanes follow wider radii around bends, staggered starts ensure all athletes run precisely 400 m."
+                    explanation = "Since curve circumference grows with radius (2πr), staggered starts place outer lanes farther ahead so total distance equals 400 m in every lane."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t2_q5",
-                    scenario = "During the 'Set' command of a 100 m heat, one sprinter twitches slightly and lurches off the line 0.2 seconds before the starter's whistle/gun sounds.",
-                    question = "What ruling applies, and why must runners remain completely motionless at 'Set'?",
+                    scenario = "After responding to 'On your marks' and rising smoothly into the 'Set' hold of a 100 m heat, one sprinter loses stillness and lurches forward out of the starting line 0.25 seconds BEFORE the starter fires the whistle/gun.",
+                    question = "What official decision applies, and what technical position characterizes a balanced 'Set' stance?",
                     options = listOf(
-                        "False start penalty; holding steady pre-tensions leg drive cleanly on the signal",
-                        "Automatic lane upgrade",
-                        "Wind-assisted bonus",
-                        "Baton exchange violation"
+                        "False start penalty; hips rise slightly higher than shoulders with front knee ~90° and weight balanced motionless over hands and toes until the signal",
+                        "Warning with a 2-metre head start",
+                        "Wind-assisted bonus score",
+                        "Mandatory switch to standing marathon start"
                     ),
                     correctIndex = 0,
-                    explanation = "Moving before the starting signal is a false start, ensuring fair equal reaction at the start."
+                    explanation = "Twitching or leaving blocks prior to the gun is a false start; clean 'Set' geometry loads hip/knee angles motionless for explosive drive."
+                ),
+                QuizQuestion(
+                    id = "pe_s1_t2_q6",
+                    scenario = "Coaching a Senior 1 4×100 m relay quartet in Gulu, the teacher notices runners losing precious tenths of a second because outgoing runners stand motionless looking back over their shoulders until the incoming runner reaches the line, AND both athletes hold batons in their right hands causing awkward mid-zone collisions.",
+                    question = "Which two technical relay fixes turn their handoffs into smooth high-speed exchanges?",
+                    options = listOf(
+                        "Stop inside the zone and switch hands after grabbing the baton",
+                        "Start outgoing sprinting early at a pre-measured checkmark to hit speed before receiving 'blind' inside the 30 m zone, using alternating hands (R–L–R–L)",
+                        "Carry the baton exclusively in left hands throughout all four legs",
+                        "Toss the baton lightly before entering the 30 m zone"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Checkmark-timed blind exchanges at matching speed combined with alternating R–L–R–L carriage prevent crashes and cut tenths off team time."
+                ),
+                QuizQuestion(
+                    id = "pe_s1_t2_q7",
+                    scenario = "During school Sports Day Shot Put heats, two impatient competitors stand inside the 34.92° chalk landing sector retrieving a measuring tape while the next thrower prepares to glide inside the circle, and another pupil rolls a shot carelessly back toward the circle across grass.",
+                    question = "Which mandatory field-event safety rules must the Shot Put official enforce immediately?",
+                    options = listOf(
+                        "Let competitors watch from just 5 metres inside the sector boundary",
+                        "Clear EVERYONE outside the 34.92° sector before any thrower enters the circle, and instruct helpers to CARRY—never roll or fling—the heavy shot back cleanly",
+                        "Remove sector boundary chalk lines altogether",
+                        "Throw only when spectators stand behind the stop board"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Strict sector clearance and carrying heavy shots by hand prevent life-threatening head or ankle impact injuries."
                 )
             )
         ),
@@ -262,68 +314,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s1_t3_q1",
-                    scenario = "During a fast school netball match in Kampala, the opposing Centre catches a rebound inside the defending shooting circle, holds the ball for 4 seconds while looking downcourt, and hops onto her landing foot again before throwing.",
-                    question = "Which THREE netball rule violations occurred in that play?",
+                    scenario = "During an intense USSSA school netball match in Kampala, the opposing Centre leaps inside the defending team's shooting semicircle to grab a stray rebound, clutches the ball against her chest for four full seconds searching for a teammate, and hops back onto her landing foot before releasing a chest pass.",
+                    question = "Which THREE distinct World Netball violations occurred consecutively in that single play?",
                     options = listOf(
-                        "None—play continues",
-                        "Offside (Centre cannot enter the shooting circle), 3-second held-ball violation, and Footwork (re-grounding/hopping on landing foot)",
-                        "Double-dribble, traveling, and corner kick",
-                        "Throw-in foul only"
+                        "None—the Centre is permitted inside every zone",
+                        "Offside (Centre cannot enter either Shooting Circle), 3-second held-ball violation, and Footwork (re-grounding/hopping on the landing foot)",
+                        "Double dribble, traveling, and corner kick",
+                        "Obstruction under 0.9 m only"
                     ),
                     correctIndex = 1,
-                    explanation = "A Centre is barred from both shooting circles (offside), must release within 3 seconds, and cannot step/hop back onto the landing foot."
+                    explanation = "A Centre plays the Centre Third and Goal Thirds only (never inside circles), must pass/shoot within 3 seconds, and may not hop/step back onto her landing foot."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t3_q2",
-                    scenario = "A football striker stands two metres behind the last defender when his teammate launches a long THROW-IN directly from the touchline to his feet, and he scores calmly.",
-                    question = "What ruling must the assistant referee and centre referee make?",
+                    scenario = "In a district football semifinal in Mbale, an attacking winger stands two metres behind the final opposing defender when his fullback launches a fast legal THROW-IN straight from the touchline to his chest; he controls the ball cleanly and curls it into the far net.",
+                    question = "Under FIFA Laws of the Game, how must the assistant referee and centre referee judge this goal?",
                     options = listOf(
-                        "Disallow goal for offside",
-                        "Award a valid GOAL—there is no offside offense directly from a throw-in",
-                        "Give a yellow card to the thrower",
-                        "Retake as a penalty kick"
+                        "Wave offside and award an indirect free kick to defenders",
+                        "Allow play and award a valid GOAL—a player cannot be judged offside directly from a throw-in, corner kick, or goal kick",
+                        "Caution the winger with a yellow card for goal-hanging",
+                        "Order a retake of the throw-in from the penalty spot"
                     ),
                     correctIndex = 1,
-                    explanation = "Under FIFA Law 11, a player cannot be offside directly from a throw-in, corner kick, or goal kick."
+                    explanation = "FIFA Law 11 explicitly exempts direct throw-ins, goal kicks, and corner kicks from offside infractions."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t3_q3",
-                    scenario = "Right after twisting an ankle on a pothole during football practice, a teammate urges rubbing hot deep-heat balm vigorously onto the swollen joint and telling him to 'jog it off.'",
-                    question = "Why is that advice harmful, and what should the first aider apply instead?",
+                    scenario = "Minutes after twisting his right ankle inside a murram pitch pothole during evening football practice, a Senior 1 player grimaces in swelling pain. A well-meaning senior teammate brings a jar of hot deep-heat rub, starts massaging the swollen ankle vigorously, and urges him to 'jog three slow laps so blood moves.'",
+                    question = "Why does hot balm and early massage violate sports first aid, and what exact R.I.C.E. protocol should replace it?",
                     options = listOf(
-                        "Hot rubbing melts muscles; jog faster",
-                        "Heat and vigorous early massage increase internal bleeding and swelling (H.A.R.M.); apply R.I.C.E. (Rest, wrapped Ice 15–20 min, gentle Compression, Elevation)",
-                        "Tie a tight wire tourniquet",
-                        "Wait 5 days before resting"
+                        "Cold slows ligament recovery; keep running flat-out",
+                        "Heat and vigorous early massage violate 'No H.A.R.M.' by worsening internal bleeding/swelling; apply R.I.C.E. (Rest, wrapped Ice 15–20 min, gentle Compression bandage, Elevation above heart)",
+                        "Tie an unyielding wire tourniquet around the calf",
+                        "Wait 72 hours before resting the joint"
                     ),
                     correctIndex = 1,
-                    explanation = "Heat and massage dilate blood vessels, worsening acute swelling; cold compression, rest, and elevation minimize inflammation."
+                    explanation = "Early Heat, Alcohol, Running, and Massage dilate torn capillaries and intensify swelling; R.I.C.E. restricts inflammation during the first 48 hours."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t3_q4",
-                    scenario = "During midday PE under hot sun, a S1 girl develops a sudden nosebleed; a bystander tells her to lie flat on her back and tilt her chin straight up at the sky.",
-                    question = "What correction must the trained PE student make immediately?",
+                    scenario = "Under bright midday sun during inter-house netball trials in Tororo, a Senior 1 Goal Attack develops a sudden steady nosebleed. A panicked friend instructs her to lie flat on her back on the bench and tilt her chin vertically upward toward the sky.",
+                    question = "What immediate first-aid correction must the trained school medic apply?",
                     options = listOf(
-                        "Keep tilting head back",
-                        "Sit her upright leaning SLIGHTLY FORWARD, pinch the soft fleshy sides of the nose for 10 minutes, and breathe through the mouth",
-                        "Pack soil into the nostrils",
-                        "Tell her to sprint laps"
+                        "Hold her chin high upward for twenty minutes",
+                        "Sit her upright leaning SLIGHTLY FORWARD, pinch the soft fleshy lower bridge of the nose steadily for 10 full minutes, and let her breathe calmly through her mouth",
+                        "Stuff dry tissue rolls deep inside both nostrils and let her resume play immediately",
+                        "Pour boiling water over a cloth onto her nose"
                     ),
                     correctIndex = 1,
-                    explanation = "Leaning slightly forward while pinching the soft nasal bridge prevents swallowing blood and helps clotting cleanly."
+                    explanation = "Tilting backward channels blood down the throat causing choking or vomiting; leaning forward while pinching soft nostrils aids safe clotting."
                 ),
                 QuizQuestion(
                     id = "pe_s1_t3_q5",
-                    scenario = "A netball defender jumps straight in front of the Goal Shooter at 0.5 metres distance with arms stretched wide, blocking the shot.",
-                    question = "What penalty must the umpire blow?",
+                    scenario = "Inside the netball shooting circle, a tall Goal Keeper steps to just 0.5 metres in front of the Goal Shooter's landing foot and stretches both arms straight outward horizontally before the ball leaves the shooter's hands.",
+                    question = "What penalty must the netball umpire blow immediately, and what minimum legal distance applies?",
                     options = listOf(
-                        "Play on—legal defence",
-                        "Obstruction penalty (free pass/shot) because defenders must keep at least 0.9 m (3 ft) distance from the landing foot",
-                        "Throw-in",
-                        "Offside against Goal Shooter"
+                        "Play on—raising arms at 0.5 m is skilled marking",
+                        "Obstruction penalty (free pass/shot for the attacker)—defenders must maintain at least 0.9 m (3 feet) clearance from the ball-carrier's landing foot",
+                        "Throw-in from the backline",
+                        "Re-throw by the Centre"
                     ),
                     correctIndex = 1,
-                    explanation = "Defending closer than 0.9 m (3 feet) before the ball leaves the shooter's hands is an obstruction penalty."
+                    explanation = "Defending closer than 0.9 m (3 feet) before the ball is released constitutes Obstruction."
+                ),
+                QuizQuestion(
+                    id = "pe_s1_t3_q6",
+                    scenario = "During a fast counter-attack in football, a left-footed midfielder approaches a rolling ball to deliver a crisp 15-metre push pass to a teammate while avoiding wild mis-kicks.",
+                    question = "Which biomechanical cues ensure an accurate inside-of-the-foot push pass?",
+                    options = listOf(
+                        "Strike beneath the ball with stiff toes while leaning far backward",
+                        "Plant the non-kicking foot beside the ball pointing at the target, lock the kicking ankle firmly at 90°, and strike cleanly through the ball's midline with the broad inside arch",
+                        "Kick blindly with the heel while jumping upward",
+                        "Plant the standing foot one metre behind the ball"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Alignment of the plant foot plus a locked 90° ankle contacting the ball's centre ensures crisp ground accuracy."
+                ),
+                QuizQuestion(
+                    id = "pe_s1_t3_q7",
+                    scenario = "While competing for a header during football training, two players bang shins hard; Player A limps off with severe bone tenderness mid-shin and visible angulation, unable to bear even slight weight on his toes.",
+                    question = "Why would applying simple R.I.C.E. and sending him home walking be dangerous, and what must the pitch-side first aider do?",
+                    options = listOf(
+                        "Wrap tightly and tell him to run slowly until numbness fades",
+                        "Recognize fracture Red Flags (visible deformity, focal bone pain, inability to bear weight)—keep him still, immobilize/splint the leg in its found position, and arrange urgent clinical transport/X-ray",
+                        "Pull the crooked shin bone sharply straight with teammates holding his shoulders",
+                        "Ignore until tomorrow morning"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Deformity and inability to bear weight indicate a potential fracture; never force realignment or weight-bearing—immobilize and refer urgently."
                 )
             )
         ),
@@ -370,63 +448,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s2_t1_q1",
-                    scenario = "In the final set of an inter-school Volleyball match, Team A's middle blocker touches an opponent's spike at the net, redirecting it backward. Then Player 1 digs it up, Player 2 sets it high, and Player 3 smashes it over the net for a point.",
-                    question = "Why must the first referee award the point to Team A rather than whistling 'Four Hits'?",
+                    scenario = "In the fifth deciding set of an inter-school Volleyball final in Jinja, Team A's middle blocker leaps at the net and deflects an opponent's sharp spike downward onto Team A's court. Immediately, Player 1 digs the ball up, Player 2 sets it high, and Player 3 smashes it over the net onto Team B's floor.",
+                    question = "Why must the first referee award the rally point to Team A rather than whistling a 'Four Hits' fault?",
                     options = listOf(
-                        "Four hits are allowed in the final set",
-                        "Under FIVB rules, a block contact does NOT count as one of the team's three allowed hits",
-                        "Digging never counts as a hit",
-                        "Sets are limited to 15 hits"
+                        "Fifth sets allow four team hits",
+                        "Under FIVB rules, a net block contact does NOT count as one of the defending team's three allowed contacts—leaving three full touches (dig, set, spike)",
+                        "Underarm digs are excluded from hit counts",
+                        "Spiking from the front row cancels earlier hits"
                     ),
                     correctIndex = 1,
-                    explanation = "A block touch is excluded from the three-hit count, leaving the blocking team three full subsequent contacts (dig–set–spike)."
+                    explanation = "A block touch is officially excluded from a team's three-hit allowance, so Team A legally completed three subsequent contacts."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t1_q2",
-                    scenario = "During a fast Basketball break, a point guard drives into the lane, stops dribbling and grips the ball firmly with both hands while trapped, pivots once on his left foot, then bounces the ball again to dribble past the defender.",
-                    question = "Which specific violation must the basketball referee signal immediately?",
-                    options = listOf("Offside", "Double dribble (resuming a dribble after holding the ball with both hands)", "Three-second lane foul", "Goal tending"),
+                    scenario = "Driving along the baseline in a USSSA Basketball match, a point guard stops her bounce cleanly, grips the ball firmly with both hands while boxed in by defenders, pivots smoothly on her left foot, then bounces the ball onto the hardwood again to dribble toward the hoop.",
+                    question = "Which specific FIBA violation must the trailing official blow immediately?",
+                    options = listOf(
+                        "Three-second key lane violation",
+                        "Double dribble—initiating a fresh dribble after having terminated the previous dribble with a two-hand hold",
+                        "Eight-second backcourt failure",
+                        "Shot-clock goaltending"
+                    ),
                     correctIndex = 1,
-                    explanation = "Once a player ends a dribble by gripping the ball in one or both hands, starting another dribble before passing/shooting is a double dribble."
+                    explanation = "Once a ball-handler picks up a live dribble in one or both hands, starting another dribble without passing or shooting is a double dribble."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t1_q3",
-                    scenario = "During S2 floor gymnastics, a student attempts a forward roll while staring straight ahead at the teacher across the room instead of tucking his chin, landing heavily on the crown of his head.",
-                    question = "Which urgent correction must the PE teacher make before another attempt?",
+                    scenario = "During a Senior 2 floor gymnastics lesson in Mbarara, a student attempts a forward roll on padded mats while staring straight ahead at the teacher instead of bending his neck—causing the crown of his head to strike the mat awkwardly.",
+                    question = "What urgent safety correction must the teacher enforce before allowing another roll?",
                     options = listOf(
-                        "Jump higher onto the top of the head",
-                        "Tuck the chin firmly to the chest so contact rolls smoothly over rounded upper back/shoulders—protecting neck vertebrae",
-                        "Remove the gymnastics mats",
-                        "Cross legs tightly during takeoff"
+                        "Spring higher onto the top of his skull for extra momentum",
+                        "Tuck his chin tightly onto his chest ('grip an imaginary orange under the chin') so body weight rolls smoothly across the rounded upper back/shoulders, protecting cervical vertebrae",
+                        "Pull the padded mats apart so friction drops",
+                        "Cross legs tightly mid-roll"
                     ),
                     correctIndex = 1,
-                    explanation = "Staring forward exposes the top of the head and neck to dangerous compression; tucking the chin ensures a safe curved shoulder roll."
+                    explanation = "Cervical chin-tuck keeps force safely across rounded shoulder blades rather than compressing delicate neck vertebrae."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t1_q4",
-                    scenario = "In Volleyball, Team B wins a point while receiving serve (side-out) and steps up to serve next, but the player in Front-Right runs directly to the baseline instead of shifting positions.",
-                    question = "Which rotational error did Team B commit?",
+                    scenario = "Trailing 18–20 in Volleyball, Team B wins a crucial side-out point while receiving Team A's serve and earns the right to serve next. However, Team B's Front-Left player immediately runs back to the service line while Front-Right stays near the net.",
+                    question = "What FIVB rotational infraction has Team B committed?",
                     options = listOf(
-                        "Teams never rotate in school matches",
-                        "All six players must rotate ONE position CLOCKWISE upon winning serve back (Front-Right moves to Back-Right server)",
-                        "Players rotate counter-clockwise",
-                        "Only setters rotate"
+                        "Teams keep fixed court spots throughout a whole set",
+                        "Winning serve triggers a mandatory ONE-position CLOCKWISE rotation—so Front-Right (Zone 2) shifts to Back-Right (Zone 1) to serve",
+                        "Players must rotate one spot counter-clockwise",
+                        "Only back-row players rotate positions"
                     ),
                     correctIndex = 1,
-                    explanation = "Winning serve triggers a mandatory one-position clockwise rotation around the six court zones."
+                    explanation = "Every side-out winning service requires all six on-court players to shift one zone clockwise so Zone 2 becomes the new Zone 1 server."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t1_q5",
-                    scenario = "A young basketballer misses free throws consistently because his shooting elbow flares far outward to the side and his wrist freezes stiffly instead of snapping downward.",
-                    question = "Which two cues from the BEEF shooting principle correct his mechanics?",
+                    scenario = "Practicing basketball free throws after school, a shooting guard releases shots cleanly with balanced knees, yet misses right and short consistently because his shooting elbow sticks far outward and his wrist remains locked flat after release.",
+                    question = "Applying the BEEF shooting checklist, which two mechanical fixes straighten accuracy and add soft backspin?",
                     options = listOf(
-                        "Close Eyes and jump sideways",
-                        "Tuck Elbow directly under the ball aligned with the basket and snap wrist smoothly in Follow-through",
-                        "Slap ball with flat palm",
-                        "Dribble during the free throw"
+                        "Close Eyes early and lean sideways",
+                        "Align the Elbow directly beneath the ball facing the rim ('E') and snap the shooting wrist downward in crisp Follow-through ('F')",
+                        "Slap the ball with a flat rigid palm",
+                        "Jump backward two metres away from the line"
                     ),
                     correctIndex = 1,
-                    explanation = "Alignment of Elbow ('E') and relaxed wrist Follow-through ('F') keep shot trajectory straight and impart soft backspin."
+                    explanation = "Alignment under the ball (Elbow) keeps line true while relaxed wrist snap (Follow-through) provides soft arcing touch."
+                ),
+                QuizQuestion(
+                    id = "pe_s2_t1_q6",
+                    scenario = "During an intense basketball fourth quarter, Team X crosses half-court in 6 seconds, yet their tall centre stands planted motionless with both feet inside the opponent's painted key lane for 5 full seconds waiting for a lob pass—while a teammate fires a shot just as the 24-second buzzer sounds.",
+                    question = "Which violation did the referee correctly whistle BEFORE the shot was even released?",
+                    options = listOf(
+                        "8-second backcourt violation",
+                        "3-second painted key lane violation against the stationary offensive centre",
+                        "Double dribble",
+                        "5-second throw-in delay"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Under FIBA rules, an attacking player cannot remain inside the opponents' restricted painted key area for more than 3 consecutive seconds while their team controls a live ball in the frontcourt."
+                ),
+                QuizQuestion(
+                    id = "pe_s2_t1_q7",
+                    scenario = "Before a Senior 2 gymnastic balance and rolling circuit, the PE prefect inspects the hall: two mats are separated by a 15 cm bare concrete gap, three learners still wear metal wristwatches and dangling earrings, and no spotter stands beside the shoulder-stand station.",
+                    question = "Which THREE pre-session safety controls must be rectified before any pupil touches a mat?",
+                    options = listOf(
+                        "Dim hall lights and remove shoes only",
+                        "Push mats flush together eliminating concrete gaps, remove all watches/earrings/sharp hairpins, and station an alert Spotter beside inversion/balance mats",
+                        "Apply cooking oil onto mats to slide smoothly",
+                        "Ask everyone to skip warm-up stretches"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Flush gap-free mats, zero jewelry, and attentive spotting prevent preventable joint, skin, and neck injuries in gymnastics."
                 )
             )
         ),
@@ -472,68 +581,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s2_t2_q1",
-                    scenario = "Before joining the school cross-country team in January, Sarah's resting radial pulse is 76 bpm with stroke volume 65 mL/beat. After 4 months of regular training, her heart pumps 85 mL/beat while supplying virtually the same resting blood volume.",
-                    question = "How does Sarah's Resting Heart Rate change after training, and why?",
+                    scenario = "Before joining her school cross-country squad in January, Sarah records a resting radial pulse of 76 bpm and an estimated stroke volume of 65 mL/beat. After four months of consistent aerobic distance training, her stronger left ventricle pumps 85 mL/beat while supplying the exact same resting Cardiac Output (Q).",
+                    question = "Calculate Sarah's baseline resting Cardiac Output and her new adapted Resting Heart Rate after training.",
                     options = listOf(
-                        "It rises to 105 bpm because heart muscles shrink",
-                        "It drops to ~58 bpm because a stronger left ventricle ejects more blood per beat (higher stroke volume)",
-                        "It stays exactly 76 bpm forever",
-                        "Cardiac output drops to zero"
+                        "Q = 4.94 L/min; Resting HR rises to 98 bpm",
+                        "Q = 4.94 L/min (4,940 mL/min); Resting HR drops to ~58 bpm (4,940 ÷ 85)",
+                        "Q = 6.50 L/min; Resting HR stays 76 bpm",
+                        "Q = 3.20 L/min; Resting HR drops to 40 bpm"
                     ),
                     correctIndex = 1,
-                    explanation = "Resting Cardiac Output ≈ 76 × 65 = 4,940 mL/min. With SV = 85 mL, new resting HR ≈ 4,940 ÷ 85 ≈ 58 bpm."
+                    explanation = "Cardiac Output Q = 76 × 65 = 4,940 mL/min (4.94 L/min). With SV adapted to 85 mL/beat, Resting HR = 4,940 ÷ 85 ≈ 58 bpm."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t2_q2",
-                    scenario = "A Ugandan 400 m sprinter runs flat-out for 48 seconds; crossing the finish line, she bends over gasping deeply for air for two full minutes even though her legs are no longer moving.",
-                    question = "What physiological process explains her prolonged heavy panting after finishing?",
+                    scenario = "A Ugandan 400 m hurdler runs maximally for 52 seconds in Kampala. Crossing the finish line, she stops running immediately yet keeps gasping deeply and rapidly for nearly three minutes while her calves feel stiff and burning.",
+                    question = "What physiological mechanism drives her prolonged heavy breathing AFTER muscle movement stops?",
                     options = listOf(
-                        "Repaying Oxygen Debt (EPOC) built up during anaerobic respiration to clear lactic acid and replenish muscle ATP/creatine phosphate",
-                        "Lack of slow-twitch fibers",
-                        "Cooling down stops lung function",
-                        "Excess dietary fat blocking nostrils"
+                        "Repaying Oxygen Debt (EPOC) built up during anaerobic glycolysis so liver and muscles oxidize lactic acid and restore ATP/PC stores",
+                        "Sudden collapse of alveolar surface area at finish",
+                        "Excess Type I slow-twitch muscle fat accumulation",
+                        "Blocked intercostal expansion from warm-up stretches"
                     ),
                     correctIndex = 0,
-                    explanation = "Maximal 400 m sprinting outpaces aerobic O₂ supply, accumulating lactic acid and creating an Oxygen Debt repaid post-race."
+                    explanation = "Maximal 400 m sprinting outpaces oxygen delivery, producing lactic acid and an Oxygen Debt repaid post-exercise via elevated ventilation."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t2_q3",
-                    scenario = "During a school football drill, a striker extends his right leg powerfully forward to strike a penalty kick while his knee straightens rapidly.",
-                    question = "Which muscle group acts as the Agonist (contracting) and which acts as the Antagonist (relaxing) to extend the knee?",
+                    scenario = "Watching a video clip of a school footballer kicking a free kick, S2 learners freeze the frame at the forward kicking phase as his right knee snaps straight from bent to extended to propel the ball.",
+                    question = "Identify the exact Agonist (contracting) and Antagonist (relaxing) muscle pair controlling that knee extension.",
                     options = listOf(
-                        "Biceps contracts; Triceps relaxes",
-                        "Quadriceps contracts as Agonist; Hamstrings relax as Antagonist",
-                        "Hamstrings contract; Quadriceps relax",
-                        "Calves push the kneecap backward"
+                        "Biceps femoris contracts; Biceps brachii relaxes",
+                        "Quadriceps contract forcefully as Agonist while Hamstrings lengthen/relax smoothly as Antagonist",
+                        "Hamstrings contract as Agonist while Quadriceps relax",
+                        "Gastrocnemius pushes the kneecap backward"
                     ),
                     correctIndex = 1,
-                    explanation = "Quadriceps on the front thigh contract to extend the knee during a kick while rear hamstrings lengthen smoothly."
+                    explanation = "Antagonistic pairs work oppositely: Quadriceps extend the knee while rear Hamstrings relax to permit fast, injury-free leg swing."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t2_q4",
-                    scenario = "Two athletes take muscle-biopsy tests: Athlete 1 dominates 10,000 m road races without tiring; Athlete 2 sets school records in 100 m sprints and standing long jump.",
-                    question = "Which predominant muscle fiber distribution characterizes Athlete 1 vs Athlete 2?",
+                    scenario = "Sports physiologists compare two elite Ugandan athletes: Athlete 1 consistently wins 10,000 m mountain road races with minimal muscle burn, whereas Athlete 2 produces blistering 100 m sprint starts and 7.5 m long jumps before tiring within 20 seconds.",
+                    question = "Which predominant skeletal muscle fiber traits account for Athlete 1 vs Athlete 2?",
                     options = listOf(
-                        "Both have 100% Type II fast-twitch",
-                        "Athlete 1 has high Type I slow-twitch endurance fibers; Athlete 2 has high Type II fast-twitch power fibers",
-                        "Athlete 1 has Type II; Athlete 2 has Type I",
-                        "Muscle fibers play no role in speed vs stamina"
+                        "Both rely solely on white anaerobic fibers",
+                        "Athlete 1 possesses high Type I slow-twitch fibers (rich myoglobin, dense mitochondria); Athlete 2 relies on high Type II fast-twitch fibers (rapid explosive force)",
+                        "Athlete 1 carries Type II fibers; Athlete 2 carries Type I fibers",
+                        "Fiber composition has zero impact on speed versus endurance"
                     ),
                     correctIndex = 1,
-                    explanation = "Type I slow-twitch fibers resist fatigue aerobically for distance; Type II fast-twitch fibers fire rapidly for explosive power."
+                    explanation = "Type I red fibers sustain aerobic contractions over distance; Type II fast-twitch fibers generate rapid anaerobic power."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t2_q5",
-                    scenario = "Three weeks before an international marathon in Europe, Kenyan and Ugandan elite runners spend a month training at 2,200 m elevation in Kapchorwa on Mt. Elgon.",
-                    question = "What natural physiological advantage do they gain when descending to compete near sea level?",
+                    scenario = "Four weeks before an international marathon in London, Ugandan national runners conduct high-volume camp training at 2,200 m above sea level in Kapchorwa on the slopes of Mount Elgon before descending to sea level.",
+                    question = "What natural hematological adaptation acquired in Kapchorwa boosts oxygen delivery at sea level?",
                     options = listOf(
-                        "Weaker lung capacity",
-                        "Stimulated EPO hormone raised red blood cell and hemoglobin count, enhancing oxygen transport to racing muscles",
-                        "Heavier body fat stores",
-                        "Shorter stride length"
+                        "Reduced lung tidal volume during rest",
+                        "Lower oxygen partial pressure triggers kidney EPO release, increasing natural red blood cell and hemoglobin concentration for greater O₂ transport",
+                        "Decreased stroke volume of the left ventricle",
+                        "Complete elimination of lactic acid buildup"
                     ),
                     correctIndex = 1,
-                    explanation = "Altitude acclimatization naturally boosts red blood cell density, raising aerobic oxygen delivery back at sea level."
+                    explanation = "Hypoxia at ~2,200 m stimulates erythropoietin (EPO), elevating natural red-cell hemoglobin capacity upon returning to sea level."
+                ),
+                QuizQuestion(
+                    id = "pe_s2_t2_q6",
+                    scenario = "During a maximal 1,500 m track final, an elite runner's Heart Rate peaks at 195 bpm while Stroke Volume averages 125 mL/beat—compared with her resting baseline of 60 bpm × 75 mL/beat (4.5 L/min).",
+                    question = "What is the runner's maximal Cardiac Output in litres per minute during the race, and roughly how many times higher is it than resting?",
+                    options = listOf(
+                        "12.0 L/min (about 2.7× resting)",
+                        "24.375 L/min (~24.4 L/min — roughly 5.4× resting output)",
+                        "18.0 L/min (4.0× resting)",
+                        "9.5 L/min (2.1× resting)"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Q_max = 195 × 125 = 24,375 mL/min = 24.375 L/min; 24.375 ÷ 4.5 ≈ 5.42× resting Cardiac Output."
+                ),
+                QuizQuestion(
+                    id = "pe_s2_t2_q7",
+                    scenario = "A school footballer spends months exclusively training heavy front-thigh leg-extension machines without ever stretching or strengthening his rear hamstrings, then pulls his hamstring violently mid-sprint.",
+                    question = "Using antagonistic muscle balance and breathing mechanics, why do unbalanced strength routines risk soft-tissue tears?",
+                    options = listOf(
+                        "Strong quadriceps outpull tight weak hamstrings when decelerating high-speed leg swings",
+                        "Diaphragm contraction tears hamstrings",
+                        "Slow-twitch fibers snap during resting sleep",
+                        "Strong veins burst during walking"
+                    ),
+                    correctIndex = 0,
+                    explanation = "During fast sprint follow-through, eccentric braking by weak tight hamstrings against overpowering quadriceps causes acute tears."
                 )
             )
         ),
@@ -580,63 +715,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s2_t3_q1",
-                    scenario = "Forty minutes before her 1,500 m district final, a student eats a huge plate of greasy fried pork and chips washed down with two bottles of fizzy soda, then suffers severe stomach cramps halfway through Lap 2.",
-                    question = "How should a PE nutritionist redesign her pre-race eating schedule?",
+                    scenario = "Forty minutes before her district 1,500 m final in Soroti, a runner eats a large greasy plate of deep-fried pork and chips washed down with two chilled bottles of sugary carbonated soda. By Lap 2 she clutches sharp abdominal stitches and drops out.",
+                    question = "How should a sports nutritionist redesign her match-day meal schedule to deliver clean glycogen without gut distress?",
                     options = listOf(
-                        "Eat double fried pork 10 minutes before racing",
-                        "Eat a light complex-carbohydrate meal (e.g., millet porridge, sweet potato, banana) 2.5–3 hours before race time and sip plain water",
-                        "Fast completely for 48 hours",
-                        "Drink salty cooking oil"
+                        "Eat double fried pork 15 minutes before the gun to keep fullness high",
+                        "Consume a moderate low-fat complex-carbohydrate meal (millet porridge, sweet potato, steamed matooke, or ripe banana) 2.5–3 hours pre-race and sip plain water",
+                        "Fast completely for 36 hours before racing",
+                        "Drink concentrated sugar syrup five minutes before starting"
                     ),
                     correctIndex = 1,
-                    explanation = "Fats digest slowly and sugary sodas upset stomach fluid balance; easily digested complex carbs eaten 2–3 hours ahead fuel muscles smoothly."
+                    explanation = "Fats and heavy meats slow gastric emptying while fizzy sodas cause bloating; complex carbohydrates eaten 2.5–3 hours beforehand digest cleanly into muscle glycogen."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t3_q2",
-                    scenario = "A promising school sprinter is offered unmarked 'energy booster capsules' by an unlicensed gym trainer promising instant muscle bulk, telling him 'Nobody tests school athletes anyway.'",
-                    question = "Under WADA ethics and health science, why must the sprinter refuse the mystery capsules immediately?",
+                    scenario = "Inside an unregulated roadside gym in Kampala, a private trainer offers a promising school 200 m sprinter unlabeled white 'Power Gain' capsules, insisting: 'USSSA doesn't drug-test students anyway, and these build instant muscle!'",
+                    question = "Under WADA anti-doping rules and athlete health science, why must the sprinter reject unlabeled supplements completely?",
                     options = listOf(
-                        "Capsules only slow down weight gain",
-                        "Risk of hidden banned steroids/stimulants causing liver/heart damage and violating Strict Liability—ending athletic careers in disgrace",
-                        "Water is banned by WADA",
-                        "Beans contain illegal steroids"
+                        "Because capsules contain only harmless bean flour",
+                        "Unmarked pills often conceal banned Anabolic Steroids or Stimulants risking liver tumors, heart damage, and Strict Liability sanctions (every athlete is strictly accountable for anything in their sample)",
+                        "Because WADA prohibits drinking clean oral rehydration salts",
+                        "Because carbohydrates are banned under Olympic law"
                     ),
                     correctIndex = 1,
-                    explanation = "Under Strict Liability, ingesting contaminated or unlabeled supplements risks both severe organ damage and lifetime doping bans."
+                    explanation = "Strict Liability makes athletes personally liable for any prohibited substance detected, while hidden steroids cause serious cardiovascular and endocrine harm."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t3_q3",
-                    scenario = "After an exhausting two-hour football training session in Gulu, players feel sore thigh muscles and crave recovery food at the school dining hall.",
-                    question = "Which affordable Ugandan meal combination best refills BOTH depleted glycogen and repairs muscle micro-tears?",
+                    scenario = "Returning from an exhausting two-hour football training session in Gulu, players experience heavy thigh soreness and depleted energy stores as they line up at the school dining hall.",
+                    question = "Which affordable Ugandan meal combination restores BOTH muscle glycogen and amino acids for micro-tear repair plus micronutrients within 60 minutes?",
                     options = listOf(
-                        "Plain black tea and biscuits",
-                        "Posho/rice (complex carbs) + beans & mukene/egg (protein) + dodo greens & mango (iron/vitamins)",
-                        "Raw sugar water alone",
-                        "Only deep-fried samosas"
+                        "Black tea with two dry wheat biscuits",
+                        "Posho/rice (complex carbs) + beans & mukene/tilapia (protein) + dodo greens & fresh mango (iron + Vitamin C)",
+                        "Plain salted cold water only",
+                        "Three deep-fried samosas and carbonated soda"
                     ),
                     correctIndex = 1,
-                    explanation = "Combining complex carbohydrates with complete proteins and leafy greens/fruit maximizes post-exercise muscle repair and glycogen recovery."
+                    explanation = "Pairing complex carbohydrates with beans/silverfish protein and iron/Vitamin-C vegetables accelerates glycogen refill and muscle fiber repair."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t3_q4",
-                    scenario = "During rainy-day indoor PE, a teacher organizes teams playing Omweso boards alongside timed rope-skipping and Ekizino cultural dance routines.",
-                    question = "What distinct developmental strengths do Omweso and Ekizino build respectively?",
+                    scenario = "When heavy afternoon rain forces PE indoors in Kabale, the sports teacher pairs half the class on 32-pit wooden Omweso boards while the remaining squads rotate through energetic Ekizino folk jump-dance and timed rope-skipping intervals.",
+                    question = "Which complementary cognitive and physiological capacities do Omweso and Ekizino train respectively?",
                     options = listOf(
-                        "Both test only bench press",
-                        "Omweso sharpens mental calculation and tactical foresight; Ekizino builds aerobic stamina and leg power",
-                        "Omweso causes muscle tears; Ekizino teaches chemistry",
-                        "Neither counts as Ugandan heritage"
+                        "Both solely test single-rep upper-body bench press",
+                        "Omweso builds rapid mental arithmetic, strategic prediction, and patience; Ekizino elevates aerobic heart rate and explosive calf/quad power",
+                        "Omweso trains shoulder flexibility; Ekizino requires zero heart-rate rise",
+                        "Neither preserves indigenous Ugandan movement heritage"
                     ),
                     correctIndex = 1,
-                    explanation = "Omweso trains cognitive strategy while vigorous Ugandan folk dances develop cardiovascular and lower-body fitness."
+                    explanation = "Omweso sharpens strategic memory and counting under pressure while high-energy traditional dances develop aerobic stamina and lower-limb power."
                 ),
                 QuizQuestion(
                     id = "pe_s2_t3_q5",
-                    scenario = "A teenage female distance runner feels constantly exhausted during training; a nurse checks her diet and sees she avoids meat, beans, mukene, and dark leafy greens, causing low blood hemoglobin.",
-                    question = "Which micronutrient deficiency linked to low O₂ transport should her coach address urgently?",
-                    options = listOf("Vitamin D toxicity", "Iron deficiency (anemia)", "Excess calcium", "Too much starch"),
+                    scenario = "A talented Senior 2 female 3,000 m runner grows unusually pale, dizzy during warm-ups, and short of breath mid-race. Clinical screening reveals low hemoglobin while her meal log shows she avoids beans, silverfish (mukene), liver, and dodo/nakati greens.",
+                    question = "Which mineral deficiency explains her impaired oxygen transport, and what dietary pairing improves absorption?",
+                    options = listOf(
+                        "Excess dietary sodium blocking lungs",
+                        "Iron-deficiency anemia lowering hemoglobin oxygen binding; eat iron-rich mukene/beans/dodo alongside Vitamin-C fruits (oranges/guavas)",
+                        "Calcium overdose weakening alveoli",
+                        "Too much millet porridge"
+                    ),
                     correctIndex = 1,
-                    explanation = "Iron is essential to build hemoglobin in red blood cells; beans, dodo/nakati, liver, and mukene paired with Vitamin C restore iron."
+                    explanation = "Iron forms the oxygen-carrying heme core of hemoglobin; Vitamin C substantially enhances absorption of plant-based non-heme iron."
+                ),
+                QuizQuestion(
+                    id = "pe_s2_t3_q6",
+                    scenario = "During a hot afternoon regional netball festival in Jinja, players sweat heavily across three back-to-back games and begin suffering painful calf muscle cramps despite drinking tiny sips of sugary soda between halves.",
+                    question = "What hydration imbalance triggered the cramps, and what affordable fluid strategy prevents it?",
+                    options = listOf(
+                        "Excessive oxygen intake during intervals",
+                        "Water and Na⁺/K⁺ electrolyte loss through heavy sweat; drink cool plain water regularly every 15–20 min plus natural salted fruit juice or ORS post-match",
+                        "Drinking hot tea during breaks",
+                        "Avoiding all fluids until bedtime"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Prolonged sweat depletes both fluid volume and sodium/potassium electrolytes vital for normal neuromuscular firing."
+                ),
+                QuizQuestion(
+                    id = "pe_s2_t3_q7",
+                    scenario = "At a traditional games gala in Lira, two students organize Kwepena (traditional dodgeball) on a stony courtyard beside broken concrete blocks, insisting boys play exclusively while telling a learner with mild asthma to watch silently from the edge.",
+                    question = "Which THREE PE management corrections turn that traditional game into a safe, inclusive educational session?",
+                    options = listOf(
+                        "Replace dodgeballs with solid wooden blocks",
+                        "Clear stones onto flat grassy ground, organize fair mixed/inclusive gender participation, and allow paced roles with prescribed inhaler nearby for the asthmatic learner",
+                        "Force all participants onto bare concrete",
+                        "Eliminate dodging boundaries altogether"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Traditional games thrive when grounds are hazard-cleared, gender-inclusive, and adapted safely for learners with chronic conditions."
                 )
             )
         ),
@@ -684,63 +850,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s3_t1_q1",
-                    scenario = "An 18-year-old school cross-country runner estimates his Maximum Heart Rate using (220 − age) and wants to run his Wednesday tempo workout inside the 70%–80% Aerobic Target Zone.",
-                    question = "What is his Maximum Heart Rate, and between which beats per minute should his pulse stay during that run?",
+                    scenario = "A 17-year-old school football midfielder plans a six-week pre-season conditioning block. Using the standard Maximum Heart Rate formula (220 − age), he wants his Wednesday continuous run to remain strictly inside the 70%–80% Aerobic Target Zone.",
+                    question = "What is his estimated Maximum Heart Rate, and between which exact pulse bounds should he monitor his radial/carotid heart rate?",
                     options = listOf(
-                        "Max HR 180 bpm; Zone 100–120 bpm",
-                        "Max HR 202 bpm; Zone ~141–162 bpm",
-                        "Max HR 220 bpm; Zone 154–176 bpm",
-                        "Max HR 190 bpm; Zone 120–130 bpm"
+                        "Max HR 185 bpm; Target Zone 111–130 bpm",
+                        "Max HR 203 bpm; Target Zone ~142–162 bpm",
+                        "Max HR 220 bpm; Target Zone 154–176 bpm",
+                        "Max HR 193 bpm; Target Zone 125–140 bpm"
                     ),
                     correctIndex = 1,
-                    explanation = "Max HR = 220 − 18 = 202 bpm. 70% × 202 = 141.4 bpm; 80% × 202 = 161.6 bpm → 141–162 bpm."
+                    explanation = "Max HR = 220 − 17 = 203 bpm. 70% × 203 = 142.1 bpm; 80% × 203 = 162.4 bpm → ~142–162 bpm."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t1_q2",
-                    scenario = "After sitting idle during two months of recovery from malaria, a goalkeeper complains his sprint times slowed badly and he tires during warm-ups.",
-                    question = "Which training principle explains his drop in fitness, and how should he return safely?",
+                    scenario = "After recovering from malaria and resting motionless at home for six weeks during school holidays, a previously sharp goalkeeper returns to pitch trials, winds up breathless during basic warm-ups, and finds his explosive dive power faded markedly.",
+                    question = "Which training principle accounts for his fitness drop, and how should his FITT return avoid injury?",
                     options = listOf(
-                        "Specificity; start with 100% maximal sprints on Day 1",
-                        "Reversibility ('use it or lose it'); rebuild gradually using gentle Progressive Overload (increasing FITT ~5–10% weekly)",
-                        "Tedium; never warm up again",
-                        "Overtraining; skip sleep completely"
+                        "Specificity; start with double 100 m maximal sprints and heavy weights on Day 1",
+                        "Reversibility ('use it or lose it'); rebuild systematically using gradual Progressive Overload (~5–10% weekly increase in Frequency or Time first)",
+                        "Tedium; eliminate warm-ups completely",
+                        "Overtraining; skip sleep to catch up rapidly"
                     ),
                     correctIndex = 1,
-                    explanation = "Reversibility reverses fitness gains when training stops; safe return requires gradual progressive overload."
+                    explanation = "Cardiorespiratory and muscular gains regress during prolonged inactivity (Reversibility); gradual progressive overload restores fitness safely."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t1_q3",
-                    scenario = "A student preparing for the school 100 m sprint final trains solely by jogging slowly around a 10 km road loop every morning without ever doing blocks, plyometrics, or 60 m bursts.",
-                    question = "Which key SPORT principle is her program violating?",
-                    options = listOf("Reversibility", "Specificity (failing to train fast-twitch anaerobic power and sprint biomechanics)", "Recovery", "Tedium only"),
+                    scenario = "Aiming to win the district 100 m sprint title in Gulu, a student spends six weeks jogging slowly for 60 minutes every morning along flat tarmac roads without ever performing block starts, 40 m maximal accelerations, or plyometric bounds.",
+                    question = "Which core SPORT principle is missing from her sprint preparation program?",
+                    options = listOf(
+                        "Reversibility",
+                        "Specificity—failing to recruit Type II fast-twitch fibers, anaerobic ATP-PC speed, and sprint acceleration mechanics",
+                        "Recovery only",
+                        "Cooling down"
+                    ),
                     correctIndex = 1,
-                    explanation = "Specificity demands training the exact energy system (anaerobic) and fast-twitch recruitment pattern needed for 100 m sprinting."
+                    explanation = "Training slow aerobic road miles adapts Type I slow-twitch fibers rather than the fast-twitch explosive speed needed in a 100 m sprint."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t1_q4",
-                    scenario = "Coach Okello sets up 8 cones in a circle on the school pitch: Station 1 push-ups, 2 burpees, 3 squats, 4 plank, 5 shuttle runs, 6 lunges—working 30 s per station with 20 s rest.",
-                    question = "Which training method is Coach Okello running, and what is its main strength for Ugandan schools?",
+                    scenario = "Coach Okello marks eight grass stations in a circle on a school pitch: push-ups, burpees, squat jumps, plank holds, shuttle runs, dips, lunges, and skipping—rotating 35 seconds work / 20 seconds recovery across two laps for 40 students simultaneously.",
+                    question = "Which training method is Coach Okello applying, and why is it especially practical across Ugandan schools?",
                     options = listOf(
-                        "Continuous marathon; needs swimming pools",
-                        "Circuit training; develops balanced muscular & aerobic endurance for large groups using almost zero expensive gear",
-                        "Weightlifting; needs heavy barbells",
-                        "Static stretching only"
+                        "High-altitude endurance swimming requiring heated pools",
+                        "Circuit training—builds balanced muscular endurance and aerobic fitness for large classes with minimal low-cost equipment",
+                        "Olympic barbell lifting requiring gym machines",
+                        "Passive static stretching"
                     ),
                     correctIndex = 1,
-                    explanation = "Circuit training uses varied bodyweight stations to build all-round fitness efficiently with minimal equipment."
+                    explanation = "Bodyweight/cone circuit stations simultaneously train diverse muscle groups for large squads at almost zero equipment cost."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t1_q5",
-                    scenario = "A driven netballer runs intense sprints 7 days a week without a single rest day; by Week 4 her resting pulse stays high, shins ache painfully, and match performance drops sharply.",
-                    question = "What training mistake caused her slump?",
+                    scenario = "Determined to break the school 800 m record, a netballer adds extra brutal track intervals seven days per week with zero rest days. By Week 4 her morning resting pulse spikes by 12 bpm, her shins ache persistently, and her 800 m time actually worsens.",
+                    question = "Which vital training principle did she violate, leading to overtraining breakdown?",
                     options = listOf(
-                        "Insufficient recovery/rest days causing overtraining syndrome and stress-injury risk",
-                        "Drinking too much clean water",
-                        "Too much sleep",
-                        "Doing dynamic warm-ups"
+                        "Recovery & Supercompensation—neglecting rest days and sleep needed for micro-torn muscles and bones to repair stronger",
+                        "Drinking water too frequently during practice",
+                        "Performing RAMP dynamic mobility drills",
+                        "Using Fartlek speed play once weekly"
                     ),
                     correctIndex = 0,
-                    explanation = "Muscles and bones remodel stronger during rest/sleep; training hard daily without recovery triggers overtraining breakdown."
+                    explanation = "Adaptation occurs during recovery; continuous intense load without rest triggers overtraining fatigue, elevated resting pulse, and shin splints."
+                ),
+                QuizQuestion(
+                    id = "pe_s3_t1_q6",
+                    scenario = "At a Senior 3 PE seminar, an athletics coach uses the Karvonen Heart Rate Reserve formula—Target HR = [(MaxHR − RestHR) × %Intensity] + RestHR—for an 18-year-old runner whose Resting HR is 62 bpm, aiming for 75% intensity.",
+                    question = "Using MaxHR = 220 − 18 = 202 bpm, what exact Target Heart Rate does the Karvonen formula prescribe?",
+                    options = listOf(
+                        "132 bpm",
+                        "152 bpm",
+                        "167 bpm",
+                        "186 bpm"
+                    ),
+                    correctIndex = 2,
+                    explanation = "HR Reserve = 202 − 62 = 140 bpm. 75% × 140 = 105 bpm. Target HR = 105 + 62 = 167 bpm."
+                ),
+                QuizQuestion(
+                    id = "pe_s3_t1_q7",
+                    scenario = "Three weeks into an inter-house 1,500 m plan, Coach Sarah wants to apply Progressive Overload safely while keeping a school football squad engaged over varying grass hills and flat tracks rather than boring identical laps.",
+                    question = "Which training method naturally eliminates Tedium for field games, and which FITT rule keeps overload injury-free?",
+                    options = listOf(
+                        "Double both Intensity and Time by 50% on identical flat laps daily",
+                        "Use Fartlek ('speed play') mixing sprints, hills, and steady jogs, and increase ONLY ONE FITT variable gradually (~5–10% per week)",
+                        "Skip aerobic work and test 1RM squats daily",
+                        "Run downhill barefoot on gravel every afternoon"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Fartlek keeps field sessions varied and match-specific while progressing one FITT dimension slowly prevents overuse injuries."
                 )
             )
         ),
@@ -787,68 +984,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s3_t2_q1",
-                    scenario = "In a competitive school Badminton singles match in Entebbe, the server leads 11–8. Confused, he stands in the RIGHT service box and tosses a fast high smash-like serve with his racket head above his chest.",
-                    question = "Which TWO BWF service faults has the player committed?",
+                    scenario = "During a competitive school Badminton singles match in Entebbe, the server leads 11–8. Confused after a long rally, he steps into the RIGHT service court and strikes a fast high overhead-height serve with his racket head level with his chest.",
+                    question = "Which TWO BWF singles service faults must the umpire call immediately?",
                     options = listOf(
-                        "Too low and wrong color shuttle",
-                        "Standing in the wrong box (score 11 is ODD → must serve from LEFT court) and striking the shuttle above legal waist/1.15 m height",
-                        "Using a forehand grip and rallying to 21",
-                        "Rotating clockwise"
+                        "Using a feather shuttle and serving diagonally",
+                        "Serving from the wrong court (11 is ODD → must serve from LEFT court) AND striking the shuttle above the legal 1.15 m waist height limit",
+                        "Recovering toward center court too rapidly",
+                        "Playing best-of-three games to 21 points"
                     ),
                     correctIndex = 1,
-                    explanation = "Odd server scores (11) require serving from the Left service court, and legal serves must contact the shuttle below 1.15 m."
+                    explanation = "Odd scores (11) always serve from the Left court diagonally, and under BWF rules the whole shuttle must be hit below 1.15 m."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t2_q2",
-                    scenario = "During a tight Table Tennis match tied at 10–10 (deuce), Player A insists she still gets two consecutive serves, while Player B catches the ball in his palm and hits it straight out of his closed fist without tossing it upward.",
-                    question = "Which two ITTF rules must the umpire enforce immediately?",
+                    scenario = "In a tense Table Tennis district final locked at 10–10 deuce, Player A insists she is entitled to serve two consecutive points as earlier in the game, while Player B catches the ball inside his cupped fingers and strikes it directly out of his palm without tossing it.",
+                    question = "Which two ITTF rules must the table umpire enforce before continuing?",
                     options = listOf(
-                        "Play to 21 points",
-                        "At 10–10 deuce, players alternate serves EVERY 1 point until one leads by 2; AND a legal serve must toss the ball vertically ≥16 cm off an open flat palm",
-                        "Change tables every point",
-                        "Allow closed-fist serves"
+                        "Play first to 15 points and allow palm strikes",
+                        "From 10–10 deuce onward, service alternates EVERY 1 point until a 2-point lead; AND every legal serve requires an open-palm vertical toss of ≥16 cm",
+                        "Switch sides after every single rally",
+                        "Award two points per topspin loop"
                     ),
                     correctIndex = 1,
-                    explanation = "From 10–10 onward, server changes every single point, and every serve requires an open-palm ≥16 cm vertical toss."
+                    explanation = "ITTF rules switch to single-point service rotation at 10–10 deuce and strictly mandate an unhidden ≥16 cm open-palm toss."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t2_q3",
-                    scenario = "During a cricket match on a slightly bumpy school outfield in Soroti, a fast drive races toward deep mid-wicket; the fielder tries bending straight over legs wide apart, and the ball shoots cleanly between his ankles for four runs.",
-                    question = "Which fielding technique prevents the ball passing through his legs next over?",
+                    scenario = "During a cricket match on a rough grass outfield in Soroti, an opposing batsman lashes a fierce ground drive toward deep mid-wicket. The boundary fielder bends straight down from the waist with feet apart—allowing the bouncing ball to shoot cleanly between his ankles to the rope for four runs.",
+                    question = "Which specialized fielding barrier technique prevents ground balls slipping through on uneven surfaces?",
                     options = listOf(
-                        "Turning his back to the batter",
-                        "Using the Long Barrier—turning sideways onto one knee with heel touching opposite foot to seal the ground behind cupped hands",
-                        "Kicking the ball sideways",
-                        "Standing still on tiptoes"
+                        "Turning sideways and kicking the ball toward the wicketkeeper",
+                        "Dropping into the Long Barrier—kneeling one knee onto the turf touching the opposite heel to form a solid wall behind cupped hands",
+                        "Closing fingers upward at eye level",
+                        "Jogging backward while waiting for the ball to slow"
                     ),
                     correctIndex = 1,
-                    explanation = "The Long Barrier forms an unbroken shin-boot wall behind soft hands, reliably stopping bouncing balls on rough outfields."
+                    explanation = "The Long Barrier seals the turf between shin and boot behind soft hands so fast skips never slip underneath."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t2_q4",
-                    scenario = "In a Badminton rally, Sarah hits a crisp net drop shot that lands just past her opponent's net, then stands admired near the front net watching her opponent race up and lob a high clear straight over Sarah's head.",
-                    question = "What tactical habit did Sarah forget immediately after hitting her drop shot?",
+                    scenario = "In a fast Badminton rally, Sarah hits a sharp tight net drop shot that forces her rival to sprint forward, then remains standing just a metre from the net admiring her shot—leaving the entire rear court wide open for an effortless deep clear winner over her head.",
+                    question = "Which fundamental badminton footwork habit did Sarah fail to execute after her drop shot?",
                     options = listOf(
-                        "Switching hands",
-                        "Recovering quickly back to the central 'ready base' position so she can reach both net shots and deep clears",
-                        "Serving from outside the court",
-                        "Hitting into the net"
+                        "Switching to a penhold grip",
+                        "Recovering explosively back toward the central court T-base ready position to defend all four corners equally",
+                        "Serving from behind the back tramline",
+                        "Tapping the net cord with her racket"
                     ),
                     correctIndex = 1,
-                    explanation = "Returning promptly to central court base keeps equal reach to all four corners after every shot."
+                    explanation = "Prompt recovery to central court base after every stroke keeps equal reach to both rear clears and front drops."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t2_q5",
-                    scenario = "A cricket batter drives the ball straight toward cover where a teammate hesitates; the non-striker sprints halfway down the pitch without calling, while the striker stays in his crease watching—leading to an easy run-out.",
-                    question = "Which simple tactical rule avoids this unnecessary wicket?",
+                    scenario = "During a school cricket over in Lugogo, the striker drives the ball straight toward mid-off. Seeing the fielder stoop slowly, the non-striker races halfway down the pitch silently without calling, while the striker stays anchored inside his crease watching—leading to a disastrous double-up run-out.",
+                    question = "Which batting communication rule avoids mid-pitch hesitation and needless run-outs?",
                     options = listOf(
-                        "Never run in cricket",
-                        "Decisive loud calling ('YES!' / 'NO!' / 'WAIT!') led by whichever batter sees the ball clearly in front",
-                        "Both batters run with eyes closed",
-                        "Drop the bat before crossing crease"
+                        "Ban running between wickets whenever fielders stand inside the circle",
+                        "Establish early decisive verbal calls ('YES!' / 'NO!' / 'WAIT!') initiated by whichever batter sees the ball clearly in front of the crease",
+                        "Both batters sprint blindly without glancing at the ball",
+                        "Leave the bat outside the crease to run lighter"
                     ),
                     correctIndex = 1,
-                    explanation = "Clear, committed verbal calls between batting partners prevent hesitation and mid-pitch collisions."
+                    explanation = "Loud, immediate 'YES/NO/WAIT' calls led by the batter facing the ball eliminate hesitation and collisions."
+                ),
+                QuizQuestion(
+                    id = "pe_s3_t2_q6",
+                    scenario = "A school table-tennis player constantly sends aggressive forehand attacks sailing 30 cm long off the back edge of the opponent's table whenever returning heavy topspin loops, even though he uses his full arm swing.",
+                    question = "Adjusting racket blade angle and stroke direction, how should his coach fix balls flying long?",
+                    options = listOf(
+                        "Open the racket face flat skyward and scoop from underneath",
+                        "Close (tilt forward) the racket face slightly and brush upward over the top of the ball to impart downward-dipping topspin",
+                        "Step three metres closer and hit flat with a stiff vertical bat",
+                        "Switch to serving twice per point at deuce"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Closing the blade slightly and brushing upward imparts topspin (Magnus effect), pulling the fast ball cleanly down onto the far half."
+                ),
+                QuizQuestion(
+                    id = "pe_s3_t2_q7",
+                    scenario = "During a fast-paced Rounders inter-house game, a batter connects solidly and sprints around Post 1, Post 2, and Post 3 cleanly without stopping, yet gets caught stepping inside Post 3's marker pole and fails to touch Post 4 before the backstop fields the ball onto Post 4.",
+                    question = "Under Rounders rules, how many rounders can be awarded, and what path rule did she violate around Post 3?",
+                    options = listOf(
+                        "1 full rounder because she reached Post 3 quickly",
+                        "Zero/forfeited run or out—batters must run OUTSIDE all post markers and touch Post 4 cleanly before it is stumped to score 1 rounder",
+                        "Double rounders for speed",
+                        "½ rounder automatically even after stepping inside Post 3"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Rounders requires staying outside posts during rounding and safely reaching Post 4 in one run for 1 rounder (Post 2 for ½ rounder) without obstruction/inside cuts."
                 )
             )
         ),
@@ -894,63 +1117,89 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s3_t3_q1",
-                    scenario = "Your school Sports Committee has 10 football houses/streams and only ONE afternoon (4 hours) on a single pitch, so they choose a Straight Knockout Cup.",
-                    question = "How many total matches will crown the champion, and how many teams receive a Round-1 Bye so brackets reach Quarterfinals cleanly?",
+                    scenario = "Your school Sports Committee in Mbale invites 10 house/stream football teams for an inter-house tournament, but has only one standard pitch and four hours of afternoon daylight, so organizers adopt a Straight Knockout Cup format.",
+                    question = "How many total matches will produce the champion, and how many teams must receive a Round-1 Bye so the bracket narrows cleanly into Quarterfinals?",
                     options = listOf(
-                        "45 matches; 2 Byes",
-                        "9 total matches (N−1); 6 Byes (16 − 10 = 6 teams advance directly while 4 play 2 Round-1 matches)",
-                        "10 matches; 4 Byes",
-                        "16 matches; 0 Byes"
+                        "45 total matches; 2 Round-1 Byes",
+                        "9 total matches (N − 1); 6 Round-1 Byes (next power of 2 is 16 → 16 − 10 = 6 teams advance directly while 4 play 2 prelim games)",
+                        "10 total matches; 4 Round-1 Byes",
+                        "16 total matches; 0 Round-1 Byes"
                     ),
                     correctIndex = 1,
-                    explanation = "Total knockout matches = 10 − 1 = 9. Next power of 2 above 10 is 16 → 16 − 10 = 6 Byes; remaining 4 teams play 2 Round-1 games leaving 8 for quarterfinals."
+                    explanation = "Single knockout needs N − 1 = 9 matches. Next higher power of 2 is 16, giving 16 − 10 = 6 Byes so 2 Round-1 winners join 6 seeded teams in the Quarterfinals."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t3_q2",
-                    scenario = "Eight Ugandan schools arrive for a 4-day USSSA zonal basketball festival. Organizers want every school guaranteed multiple games before crowning the most consistent winner in a single Round-Robin league.",
-                    question = "How many total matches must organizers schedule across the 8 schools?",
+                    scenario = "Eight secondary schools from across Busoga arrive in Jinja for a four-day USSSA zonal basketball festival. Organizers want every visiting school guaranteed a match against every other rival before crowning the most consistent points champion in a single Round-Robin league.",
+                    question = "How many total matches must the fixtures committee schedule across the four days?",
                     options = listOf("7 matches", "16 matches", "28 matches", "56 matches"),
                     correctIndex = 2,
-                    explanation = "Round-Robin matches = N(N − 1) ÷ 2 = 8 × 7 ÷ 2 = 28 matches."
+                    explanation = "Single Round-Robin matches = N(N − 1) ÷ 2 = 8 × 7 ÷ 2 = 28 matches."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t3_q3",
-                    scenario = "During an inter-house football semi-final, a student referee hesitates to award a clear handball penalty against his own dormitory house; angry spectators rush onto the pitch shouting at him.",
-                    question = "Which two leadership principles broke down in this match?",
+                    scenario = "During an emotional inter-house football semi-final in Wakiso, a Senior 3 student referee hesitates to blow a clear intentional handball inside his own house's penalty box. Sensing favoritism, partisan spectators rush across the touchline shouting threats and halting play.",
+                    question = "Which TWO core tournament governance failures triggered this breakdown?",
                     options = listOf(
-                        "FITT overload and agility",
-                        "Impartial officiating without house favoritism, and tournament perimeter crowd-safety management",
-                        "Round-robin tie-breaking",
-                        "Carbon-14 dating"
+                        "Insufficient plyometric overload and poor static balance",
+                        "Biased house-loyal officiating instead of strict impartiality, plus absent perimeter crowd control barriers",
+                        "Scheduling a Round-Robin league instead of a Knockout Cup",
+                        "Measuring long-jump marks from the nearest sand break"
                     ),
                     correctIndex = 1,
-                    explanation = "Officials must remain completely neutral regardless of house loyalty, while organizers keep spectators safely outside touchlines."
+                    explanation = "Credible tournaments demand zero-bias neutral officiating (often using neutral house/school officials) and clear spectator touchline separation."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t3_q4",
-                    scenario = "A Senior 3 class includes a bright student with severe hearing loss who misses referee whistle blows during football, and another classmate using a wheelchair who loves net/court games.",
-                    question = "Applying the STEP inclusion model, how should the PE captain adapt sessions safely?",
+                    scenario = "A Senior 3 PE class includes Musa, who has profound hearing loss and misses referee whistles during five-a-side football, alongside Grace, a keen sportswoman using a wheelchair who excels at upper-body coordination and court tactics.",
+                    question = "Applying the STEP inclusion framework (Space, Task, Equipment, People), how should the PE captain adapt sessions genuinely?",
                     options = listOf(
-                        "Assign both students permanently to carry water buckets",
-                        "Use bright raised hand-flags alongside the whistle for the deaf footballer, and organize lowered-net Sitting Volleyball so wheelchair users play on equal terms",
-                        "Play in total darkness",
-                        "Ban whistles for everyone"
+                        "Assign both Musa and Grace permanently to keep written attendance rolls on the sidelines",
+                        "Pair bright raised flags with the referee's whistle for Musa (Equipment/Task), and organize lowered-net Sitting Volleyball so Grace competes on equal terms (Space/Task)",
+                        "Ban whistles across all school sports",
+                        "Eliminate net height and court boundaries altogether"
                     ),
                     correctIndex = 1,
-                    explanation = "Visual flag cues (Equipment/Task) and Sitting Volleyball (Space/Task) include both learners meaningfully without tokenism."
+                    explanation = "STEP adaptations modify Equipment/visual cues and Sitting Volleyball rules so learners with sensory or mobility impairments play actively."
                 ),
                 QuizQuestion(
                     id = "pe_s3_t3_q5",
-                    scenario = "On tournament morning, two visiting teams tie on 7 points after group play. Organizers forgot to announce tie-breaker rules beforehand, sparking a heated argument over who enters the final.",
-                    question = "What pre-tournament administrative document prevents such disputes?",
+                    scenario = "At the end of group play in a Soroti school netball gala, two schools tie on 7 points. Captains discover the tournament booklet never specified whether Goal Difference, Goals Scored, or Head-to-Head settles ties, sparking a bitter standoff that delays the final past dusk.",
+                    question = "What pre-competition administrative control prevents tie-breaker disputes?",
                     options = listOf(
-                        "Only verbal promises at kick-off",
-                        "Written tournament rules circulated before play stating points (3/1/0), goal difference, goals scored, and head-to-head tie-breakers",
-                        "Flipping a coin only for friends",
-                        "Deleting match scorecards"
+                        "Decide winners verbally by host captain preference after group play",
+                        "Publish and brief written Tournament Regulations beforehand detailing points (3/1/0), tie-breaker hierarchy, walkover time limits, and protest procedure",
+                        "Replay the entire group stage from zero",
+                        "Flip an unannounced coin in private"
                     ),
                     correctIndex = 1,
-                    explanation = "Publishing clear written competition rules and tie-breakers before kickoff protects fairness and credibility."
+                    explanation = "Pre-circulated written rules establish transparent tie-break criteria (goal difference, head-to-head, etc.) before kickoff."
+                ),
+                QuizQuestion(
+                    id = "pe_s3_t3_q6",
+                    scenario = "Sixteen district football teams qualify for a 3-day USSSA championship in Mbarara. Organizers want every visiting school guaranteed at least three pool games before advancing to dramatic elimination playoffs, while capping total fixtures reasonably.",
+                    question = "How does the mixed Group + Knockout format structure those 16 teams, and how many total matches are played?",
+                    options = listOf(
+                        "16-team full Round-Robin (120 matches)",
+                        "4 groups of 4 Round-Robin (6 matches × 4 = 24 group matches), then top 2 per group advance to 8-team Knockout Quarterfinals/Semis/Final (+7 = 31 matches)",
+                        "Single elimination only (15 matches, half go home after Game 1)",
+                        "2 groups of 8 Round-Robin (56 matches)"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Four groups of 4 guarantee 3 matches each (24 total), and an 8-team knockout adds 7 matches (31 total)—balancing fairness and schedule limits."
+                ),
+                QuizQuestion(
+                    id = "pe_s3_t3_q7",
+                    scenario = "Acting as sole centre referee in a fast Senior 3 football match without assistant linesmen, Joseph stands stationary near the centre circle throughout both halves, repeatedly guessing offsides and missing pushes inside both penalty boxes.",
+                    question = "Which officiating positioning technique corrects Joseph's poor angle of view immediately?",
+                    options = listOf(
+                        "Stand permanently behind one goalpost",
+                        "Use the dynamic Diagonal System of Control—keeping play between himself and key lines while moving close enough to judge fouls and angles clearly",
+                        "Sit on the substitutes' bench blowing by ear",
+                        "Follow strictly behind the goalkeeper"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Moving diagonally near active play gives officials clear sightlines on challenges, handballs, and goal-line incidents."
                 )
             )
         ),
@@ -998,63 +1247,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s4_t1_q1",
-                    scenario = "During a biomechanical PE lab, a basketballer pushes up forcefully onto the balls of her toes to leap upward for a rebound, while next to her a footballer curls a dumbbell using his biceps at the elbow.",
-                    question = "Which lever classes operate at the basketballer's ankle and the footballer's elbow respectively?",
+                    scenario = "During a Senior 4 sports biomechanics practical in Kampala, a basketball centre drives powerfully onto the balls of her toes to leap for a rebound, while a teammate beside her curls a 6 kg dumbbell upward toward his shoulder by contracting his biceps across the elbow joint.",
+                    question = "Using the '1–2–3 = F–L–E' rule, which lever classes govern the basketballer's ankle push-off and the dumbbell biceps curl respectively?",
                     options = listOf(
-                        "Ankle = 3rd Class; Elbow = 1st Class",
-                        "Ankle = 2nd Class (Load in middle: F–L–E); Elbow biceps curl = 3rd Class (Effort in middle: F–E–L)",
-                        "Both are 1st Class levers",
-                        "Ankle = 1st Class; Elbow = 2nd Class"
+                        "Ankle = 3rd Class (Effort in middle); Elbow curl = 1st Class (Fulcrum in middle)",
+                        "Ankle = 2nd Class (Load down ankle sits between toe Fulcrum and calf Effort: F–L–E); Elbow curl = 3rd Class (biceps Effort pulls between elbow Fulcrum and hand Load: F–E–L)",
+                        "Both movements operate as 1st Class levers",
+                        "Ankle = 1st Class; Elbow curl = 2nd Class"
                     ),
                     correctIndex = 1,
-                    explanation = "Rising on toes places body Load between toe Fulcrum and calf Effort (2nd class), whereas biceps pulls between elbow Fulcrum and hand Load (3rd class)."
+                    explanation = "Standing onto toes places total body weight (Load) in the middle (2nd Class, high mechanical advantage), whereas a biceps curl places Effort in the middle (3rd Class, high speed/range)."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t1_q2",
-                    scenario = "A tall S4 rugby defender stands upright with his knees locked straight and heels touching close together while preparing to receive a hard opponent tackle—and gets knocked backward immediately.",
-                    question = "Which two biomechanical adjustments will make him far harder to topple on the next play?",
+                    scenario = "A tall Senior 4 rugby winger waits to absorb a hard oncoming tackle in Entebbe while standing straight-legged with his knees locked and both boots pressed tight together—and is immediately knocked flat backward.",
+                    question = "Which combination of biomechanical principles will dramatically increase his stability before contact?",
                     options = listOf(
-                        "Stand on one foot and look skyward",
-                        "Bend knees to lower his Centre of Mass and widen his feet into a broad Base of Support",
-                        "Cross legs at the ankles",
-                        "Hold the ball high overhead"
+                        "Rise onto tiptoes and tilt torso slightly backward",
+                        "Flex knees/hips to lower his Centre of Mass and widen his foot stance so his Line of Gravity stays centered inside a broad Base of Support",
+                        "Cross one foot behind the other while lifting the ball above his helmet",
+                        "Keep feet narrow so he can spin faster when hit"
                     ),
                     correctIndex = 1,
-                    explanation = "Lowering Centre of Mass and widening the Base of Support keeps the Line of Gravity stable inside the stance."
+                    explanation = "Lowering the Centre of Mass inside a widened Base of Support increases torque resistance against external tackles."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t1_q3",
-                    scenario = "A shot-putter releases the 5 kg metal shot powerfully from 1.9 m shoulder height, but consistently aims too steeply upward at ~72° so the shot rises high into the sky and lands only 6 m away.",
-                    question = "At what approximate release angle should the coach re-train her launch to maximize horizontal throw distance?",
-                    options = listOf("10°–15°", "40°–42° (slightly below 45° due to elevated shoulder release height)", "75°–80°", "90° straight vertical"),
+                    scenario = "A school shot-putter releases the 5 kg metal shot forcefully from 1.9 m shoulder height, yet launches almost vertically at ~72° so the shot climbs steeply and lands barely 6.2 m past the stop board.",
+                    question = "Ignoring heavy air drag, what approximate release angle should her coach drill to maximize horizontal projectile range?",
+                    options = listOf(
+                        "12°–15° nearly parallel to the grass",
+                        "40°–42° (slightly below 45° because release height from the shoulder lies above landing ground level)",
+                        "70°–75° to prolong flight duration",
+                        "85°–90° vertical thrust"
+                    ),
                     correctIndex = 1,
-                    explanation = "Because shot put releases from shoulder height above ground level, ~40°–42° maximizes horizontal projectile range."
+                    explanation = "Because shot put leaves shoulder height (~1.9 m) above landing level, ~40°–42° converts maximum impulse into horizontal distance."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t1_q4",
-                    scenario = "A sprinter sets up starting blocks on a slippery wet track without spikes; when the gun fires, his shoes slip backward instead of gripping firmly, leaving him last after 10 metres.",
-                    question = "Which of Newton's Laws explains why poor backward friction ruined his forward start?",
+                    scenario = "Before a wet morning 100 m heat on clay-murram lanes in Mbale, a sprinter wears worn smooth-soled trainers instead of spikes; when the whistle sounds, his rear foot skids backward on the blocks and he trails the field badly by 15 metres.",
+                    question = "Which of Newton's Laws explains how slipping backward ruined his block clearance acceleration?",
                     options = listOf(
-                        "Law of Gravitational Cooling",
-                        "Newton's Third Law (Action–Reaction): without solid backward push against the blocks, there is weak equal-and-opposite forward reaction force",
-                        "2nd Class Lever Rule",
-                        "Inverted-U Law"
+                        "Newton's First Law—he lacked resting inertia",
+                        "Newton's Third Law (Action–Reaction)—without firm grip to drive forcefully backward against the blocks, the blocks cannot return equal forward reaction thrust",
+                        "Newton's Law of Cooling",
+                        "Second-Class Lever torque reduction"
                     ),
                     correctIndex = 1,
-                    explanation = "Pushing backward against fixed blocks triggers an equal forward reaction propelling the sprinter; slipping wastes that force."
+                    explanation = "Block acceleration relies on Action–Reaction: pushing firmly backward against fixed blocks generates equal forward thrust."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t1_q5",
-                    scenario = "At half-time in a school football match, Team X leads 1–0, yet their midfielders are exhausted because Team Y's 5 midfielders outnumber Team X's 4-4-2 central duo and control possession.",
-                    question = "Which tactical adjustment can Team X's coach make at half-time to regain midfield balance?",
+                    scenario = "Leading 1–0 at half-time of a district semi-final, Team X sees their two central midfielders overrun in a 4-4-2 formation because opponents use three central midfielders plus two inverted wingers (five players crowding midfield) and maintain 70% possession.",
+                    question = "Which half-time tactical restructuring stabilizes Team X's midfield control while protecting their 1–0 lead?",
                     options = listOf(
-                        "Remove the goalkeeper",
-                        "Shift from 4-4-2 into a 4-5-1 or 3-5-2 shape, adding a fifth midfielder to press centrally and guard the 1–0 lead",
-                        "Tell defenders never to cross halfway",
-                        "Play with 9 players only"
+                        "Pull the goalkeeper onto the halfway line permanently",
+                        "Switch from 4-4-2 to a compact 4-5-1 or 3-5-2 shape, adding a fifth midfielder to close central passing triangles and absorb counter-attacks",
+                        "Order all defenders never to clear past the penalty spot",
+                        "Instruct strikers to drop behind the goal line"
                     ),
                     correctIndex = 1,
-                    explanation = "Matching central midfield numbers (4-5-1 / 3-5-2) closes passing lanes and protects tired legs."
+                    explanation = "Matching central midfield numbers via 4-5-1 or 3-5-2 neutralizes numerical overload while shielding tired defenders."
+                ),
+                QuizQuestion(
+                    id = "pe_s4_t1_q6",
+                    scenario = "Two S4 football strikers kick stationary dead balls with identical leg muscle tension, yet Striker A strikes the ball with a short cramped knee flick while Striker B swings from an extended hip backswing with long lever follow-through—sending Striker B's shot far faster into the top corner.",
+                    question = "Why does extending a 3rd-Class limb lever (F–E–L) during the swing generate greater foot velocity at ball contact?",
+                    options = listOf(
+                        "Third-class levers reduce load distance to zero",
+                        "Even though 3rd-class levers operate at Mechanical Advantage < 1, they amplify angular-to-linear speed at the distant foot across a wide range of motion",
+                        "Long swings switch the hip into a 2nd-class fulcrum",
+                        "Extended knees eliminate Newton's Second Law"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Third-class limb levers trade raw force advantage for large distal velocity (v = ωr), accelerating the foot rapidly through impact."
+                ),
+                QuizQuestion(
+                    id = "pe_s4_t1_q7",
+                    scenario = "During a school netball shooting clinic, a Goal Shooter extends her elbow overhead by contracting her triceps muscle attached at the olecranon tip behind the elbow joint while holding a 450 g netball in her hand.",
+                    question = "Identify the Fulcrum, Effort, and Load of that elbow extension and state which lever class acts when releasing the ball.",
+                    options = listOf(
+                        "2nd Class lever because the ball rests near the wrist",
+                        "1st Class lever (E–F–L): triceps pulls Effort behind the elbow Fulcrum to propel the hand/ball Load forward/upward",
+                        "3rd Class lever because triceps sits inside the palm",
+                        "No lever acts above shoulder height"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Triceps elbow extension places the joint Fulcrum between olecranon Effort and forearm/ball Load, making it a classic 1st-Class lever."
                 )
             )
         ),
@@ -1101,68 +1381,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s4_t2_q1",
-                    scenario = "In the final 10 seconds of a tied school netball championship, the crowd screams wildly; the Goal Shooter panics, breathes rapidly in her upper chest, grips the ball tightly, and mutters 'Everyone will hate me if I miss!'—sending the easy shot wide.",
-                    question = "According to the Inverted-U theory, what psychological state ruined her shot, and which calming routine helps?",
+                    scenario = "With eight seconds left in a tied USSSA national netball semi-final in Kampala, the Goal Shooter steps up for a crucial close-range shot. Deafened by whistling spectators, she starts panting rapidly in her upper chest, grips the ball rigidly, and whispers, 'If I miss now, the whole school will blame me!'—sending the shot violently off the rim.",
+                    question = "Using Yerkes-Dodson Inverted-U Theory, explain what disrupted her accuracy and which composure toolkit restores precision.",
                     options = listOf(
-                        "Under-arousal; drink triple coffee",
-                        "Over-arousal / high somatic & cognitive anxiety impairing fine motor control; use slow belly breathing, positive instructional self-talk, and mental imagery",
-                        "Intrinsic motivation; stop practicing",
-                        "Muscular hypertrophy"
+                        "Under-arousal caused sleepiness; she needed high-caffeine energy drinks beforehand",
+                        "Severe over-arousal (somatic muscle tension + negative cognitive anxiety) narrowed attention and broke fine coordination; apply diaphragmatic box breathing, positive instructional self-talk, and mental imagery",
+                        "Excessive intrinsic motivation lowered shot force",
+                        "High stroke volume caused arm fatigue"
                     ),
                     correctIndex = 1,
-                    explanation = "Precision shooting demands calm optimal arousal; slow breathing and positive process cues restore relaxed motor control."
+                    explanation = "Precision shooting drops sharply beyond optimal moderate arousal; slow breathing, mental rehearsal, and process-focused cues calm over-arousal."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t2_q2",
-                    scenario = "Comparing two pre-competition preparation states: Athlete A (playing fine Table Tennis) needs calm steady hands, while Athlete B (a Rugby prop entering the front row of a scrum) needs high energetic drive.",
-                    question = "How does optimal arousal differ for Athlete A vs Athlete B?",
+                    scenario = "At a dual sports psychology workshop, coaches examine two athletes preparing backstage: Athlete A is a national Table Tennis server relying on subtle wrist-spin deception, whereas Athlete B is a heavyweight Rugby prop preparing to lock into a first-minute scrum.",
+                    question = "How does the optimal Inverted-U arousal peak differ between Athlete A and Athlete B?",
                     options = listOf(
-                        "Both require identical extreme panic",
-                        "Fine precision sports (Table Tennis) peak at LOWER calm arousal, while gross strength/power sports (Rugby scrum) perform best at HIGHER arousal",
-                        "Table tennis needs high aggression; rugby needs sleepiness",
-                        "Arousal never varies by sport"
+                        "Both athletes achieve peak performance only when pushed to maximum adrenaline",
+                        "Table Tennis (complex fine-motor precision) peaks at LOWER calm arousal, whereas a Rugby scrum (gross muscular force) peaks at HIGHER vigorous arousal",
+                        "Table Tennis requires fierce hostility while Rugby demands sleepy relaxation",
+                        "Optimal arousal depends solely on age, never on task complexity"
                     ),
                     correctIndex = 1,
-                    explanation = "Complex fine-motor skills suffer from jittery high arousal, whereas simple gross-power tasks benefit from higher energetic readiness."
+                    explanation = "Tasks demanding fine hand-eye control deteriorate at high tension, while gross strength/contact tasks utilize higher energetic arousal effectively."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t2_q3",
-                    scenario = "During a competitive football match, a striker barges shoulder-to-shoulder cleanly while shielding the ball (Player 1), whereas an angry defender kicks an opponent off the ball from behind (Player 2).",
-                    question = "In sports psychology, how are Player 1's and Player 2's actions classified?",
+                    scenario = "During an intense Wakiso football derby, a centre-back executes a hard, well-timed shoulder-to-shoulder shield to win possession cleanly within FIFA laws (Action X). Two minutes later, frustrated after losing the ball, an opposing winger deliberately kicks the centre-back's calves from behind far away from play (Action Y).",
+                    question = "How do sports psychologists classify Action X and Action Y respectively?",
                     options = listOf(
-                        "Both are hostile aggression",
-                        "Player 1 shows lawful Assertive play; Player 2 commits unlawful Hostile aggression",
-                        "Both are fair sportsmanship",
-                        "Player 1 is doping"
+                        "Both actions exemplify unethical hostile aggression",
+                        "Action X is lawful Assertive play channelled into legal skill; Action Y is unlawful Hostile aggression intended to injure outside game rules",
+                        "Action X is passive yielding; Action Y is intrinsic motivation",
+                        "Both are tactical fouls rewarded by coaches"
                     ),
                     correctIndex = 1,
-                    explanation = "Assertive play channels vigorous legal effort toward winning the ball cleanly; hostile aggression intends harm outside rules."
+                    explanation = "Assertive effort exerts high legal force toward winning fairly; hostile aggression acts angrily to harm opponents outside the rules."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t2_q4",
-                    scenario = "Two S4 school-leavers take town office jobs: James rides a bicycle 25 min each way daily and plays evening basketball twice a week, while Peter rides boda-bodas door-to-door and sits 11 hours daily watching TV after work.",
-                    question = "Which long-term health risk does James's active lifestyle sharply reduce compared to Peter's?",
+                    scenario = "Five years after leaving Senior 4, two former classmates work desk jobs in Kampala: James cycles 25 minutes each way to work and joins evening community basketball twice weekly, whereas Peter takes boda-bodas everywhere, sits eleven hours daily at screens, and snacks regularly on sweet sodas and deep-fried chips.",
+                    question = "Which cluster of health conditions does James's adherence to WHO activity guidelines substantially lower compared with Peter's sedentary pattern?",
                     options = listOf(
-                        "Malaria mosquito attraction",
-                        "Non-communicable diseases (NCDs) such as hypertension, type 2 diabetes, obesity, and cardiovascular disease",
-                        "Fractures from gentle cycling",
-                        "Viral flu"
+                        "Vector-borne malaria parasite transmission",
+                        "Non-communicable lifestyle diseases (NCDs)—specifically hypertension, type 2 diabetes, obesity, osteoporosis, and coronary heart disease",
+                        "Acute viral influenza outbreaks",
+                        "Inherited sickle-cell trait"
                     ),
                     correctIndex = 1,
-                    explanation = "Consistent aerobic and muscle-strengthening activity protects blood vessels, insulin sensitivity, weight, and mood."
+                    explanation = "Consistent aerobic and resistance activity strengthens vessels, improves insulin sensitivity, maintains bone density, and lowers NCD risk."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t2_q5",
-                    scenario = "An athlete trains faithfully only when promised cash bonuses; once her club stops paying allowances during off-season, she stops practicing completely and refuses to jog.",
-                    question = "Which motivational imbalance explains why she quit immediately?",
+                    scenario = "A talented regional 800 m runner trains faithfully only whenever sponsors promise UGX 50,000 weekend cash prizes. When a local tournament switches to small certificates without cash allowances during school holidays, he immediately stops jogging and skips warm-ups.",
+                    question = "Which motivational imbalance explains his sudden abandonment of training?",
                     options = listOf(
-                        "Over-reliance on Extrinsic rewards without deep Intrinsic love of mastery and fitness",
-                        "Excessive intrinsic passion",
-                        "Too much mental imagery",
-                        "Over-hydration"
+                        "Excessive intrinsic love of personal mastery",
+                        "Over-dependence on external Extrinsic rewards without cultivating enduring Intrinsic motivation for fitness and self-improvement",
+                        "Too much diaphragmatic breathing",
+                        "Strict adherence to SMART process goals"
                     ),
-                    correctIndex = 0,
-                    explanation = "Extrinsic prizes spark short-term effort, whereas intrinsic enjoyment of personal growth sustains lifelong commitment."
+                    correctIndex = 1,
+                    explanation = "Extrinsic money motivates briefly when prizes exist, whereas intrinsic pride in health and mastery sustains lifelong adherence."
+                ),
+                QuizQuestion(
+                    id = "pe_s4_t2_q6",
+                    scenario = "Before district athletics trials, a nervous high-jumper tells her sports teacher, 'My goal this season is simply to jump much higher and not embarrass my house!' On trial day she rushes her approach strides unevenly and knocks the bar off three times.",
+                    question = "Using SMARTER/Process vs Outcome goal-setting principles, how should her coach reframe her target before the next meet?",
+                    options = listOf(
+                        "Threaten house expulsion unless she wins a gold medal",
+                        "Replace vague outcome pressure with specific Process & Performance targets—such as hitting an 8-stride curved checkmark smoothly and driving her inside knee high to clear 1.55 m by Week 4",
+                        "Remove the crossbar completely during every practice session",
+                        "Focus solely on beating rival schools' tall jumpers"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Controllable technical process goals reduce anxiety and improve execution far better than vague outcome threats."
+                ),
+                QuizQuestion(
+                    id = "pe_s4_t2_q7",
+                    scenario = "Every evening during UCE mock preparation, a Senior 4 striker spends ten quiet minutes eyes closed picturing himself trapping fast passes cleanly on his instep, hearing the referee's whistle, feeling balanced footwork, and slotting calm low shots past the keeper.",
+                    question = "Which psychological performance tool is he practicing, and why does it enhance real match execution?",
+                    options = listOf(
+                        "Venous pooling relaxation",
+                        "Multi-sensory Mental Imagery (Visualization)—which reinforces neural motor pathways and confidence without adding physical leg fatigue",
+                        "Autocratic hostility",
+                        "Glycogen depletion"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Vivid multi-sensory mental rehearsal primes neuromuscular coordination and builds composed match confidence."
                 )
             )
         ),
@@ -1208,68 +1514,94 @@ object PhysicalEducationData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "pe_s4_t3_q1",
-                    scenario = "Two football players clash heads mid-air during a district quarterfinal; Player B stumbles off looking dazed, complains of blurry vision, then asks the coach to put him back on for the final 15 minutes.",
-                    question = "What mandatory safety decision must the coach and PE medic enforce?",
+                    scenario = "During a tense USSSA district football quarterfinal in Lira, two tall defenders jump simultaneously for a high cross and collide head-to-head. Player B stumbles off clutching his forehead, appears disoriented when asked the score, complains of blurred vision, yet insists he feels better after drinking cold water and begs to re-enter for the final twelve minutes.",
+                    question = "Which mandatory pitch-side safety protocol must the coach and PE medic enforce immediately?",
                     options = listOf(
-                        "Give cold water and send him back immediately",
-                        "Suspect concussion ('If in doubt, sit them out!')—remove him permanently from the match, monitor closely, and refer for medical assessment",
-                        "Test him by heading another ball",
-                        "Apply a tight bandage on his ankle"
+                        "Send him back onto the pitch after testing whether he can head a stationary ball cleanly",
+                        "Apply the concussion rule ('If in doubt, sit them out!')—permanently withdraw him from play, keep him under calm observation, and refer for clinical evaluation",
+                        "Strap a tight crepe bandage around his ankles and let him play as goalkeeper",
+                        "Ask him to sprint two touchline laps to clear his dizziness before resuming"
                     ),
                     correctIndex = 1,
-                    explanation = "Continuing play with a concussion risks catastrophic second-impact brain swelling; immediate removal and medical review are mandatory."
+                    explanation = "Continuing activity after a suspected concussion risks fatal second-impact cerebral swelling; immediate removal and medical screening are mandatory."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t3_q2",
-                    scenario = "During a hot midday 5,000 m race in Tororo, a runner collapses near the 4,000 m mark unconscious, yet when you tilt his chin carefully you feel steady breathing on your cheek and see his chest rising normally.",
-                    question = "Following DRABC, what is your immediate safest action while waiting for clinic transport?",
+                    scenario = "On a hot 33°C afternoon during Tororo inter-school 5,000 m finals, a runner collapses unconscious near the 4,200 m curve. Upon checking DRABC, the student medic confirms the surrounding track is clear, gets no vocal response when tapping the shoulders, opens the airway gently, and detects steady chest rise and breathing on her cheek.",
+                    question = "Given that the collapsed athlete is unconscious yet breathing normally, what is the safest immediate sequence?",
                     options = listOf(
-                        "Pour a litre of water straight into his unconscious mouth",
-                        "Do NOT force fluids orally; place him in the side-lying Recovery Position in shade, cool skin with wet cloths, and summon urgent medical help",
-                        "Start chest compressions on a breathing person",
-                        "Leave him face-down in direct sun"
+                        "Tilt him upright and pour cold glucose water into his mouth to revive blood sugar",
+                        "Keep fluids out of his airway, place him smoothly into the side-lying Recovery Position in shade, cool neck/armpits with damp cloths, and summon urgent medical transport",
+                        "Begin 30 forceful chest compressions immediately despite normal breathing",
+                        "Leave him lying flat on his back under direct sun until the race finishes"
                     ),
                     correctIndex = 1,
-                    explanation = "Never pour liquids into an unconscious casualty (choking risk); a breathing unconscious person goes into the Recovery Position with external cooling."
+                    explanation = "Never pour liquids into an unconscious mouth (aspiration risk); an unconscious breathing casualty belongs in the Recovery Position while cooling external heat and awaiting clinical care."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t3_q3",
-                    scenario = "Before hosting an inter-school Saturday tournament on two grass pitches, the Sports Master spots an unanchored portable metal goalpost wobbling in the wind and broken soda glass near a corner flag.",
-                    question = "Which essential management step must happen BEFORE spectators or players step onto the pitch?",
+                    scenario = "Arriving thirty minutes before an inter-house Saturday sports gala on two murram fields in Masaka, the student Games Captain conducts a safety walk and notices two unanchored portable steel football goalposts swaying slightly in gusty wind alongside jagged shattered bottle glass near the left corner arc.",
+                    question = "What pre-event governance action must precede the opening whistle?",
                     options = listOf(
-                        "Start kickoff early before anyone notices",
-                        "Pre-activity Facility Risk Assessment—clear all glass/debris cleanly and securely anchor/peg the goalposts before play starts",
-                        "Move the corner flag closer to the post",
-                        "Skip the referee briefing"
+                        "Delay inspection until half-time so the tight match timetable stays on schedule",
+                        "Perform a full Facility Risk Assessment—clear every shard of glass from the playing and 3 m runoff area, and firmly peg or sandbag all portable goalposts before kickoff",
+                        "Shift the corner flag three metres inward to avoid touching the glass pile",
+                        "Warn goalkeepers verbally not to swing on crossbars while leaving posts unpegged"
                     ),
                     correctIndex = 1,
-                    explanation = "Unanchored metal goalposts and broken glass are severe preventable hazards; facility inspection must clear them beforehand."
+                    explanation = "Unanchored metal goalposts can tip fatally and broken glass causes deep lacerations; pre-activity hazard elimination is non-negotiable."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t3_q4",
-                    scenario = "A Senior 4 student excels in Biology and Physical Education, loves helping injured athletes regain joint mobility after sprains, and asks which university career pathway fits her passion best.",
-                    question = "Which professional qualification and career directly blend sports science with clinical rehabilitation?",
+                    scenario = "A Senior 4 student excels in Biology and Physical Education, volunteers diligently with the school Red Cross brigade managing ankle sprains, and wants a university career designing structured post-injury mobility programs for Ugandan national football and netball teams.",
+                    question = "Which Ugandan higher-education pathway and profession align most directly with her academic strengths and career vision?",
                     options = listOf(
-                        "Turnstile ticket auditing",
-                        "Bachelor of Sports Science / Physiotherapy (e.g., Kyambogo or Makerere University) leading to Sports Physiotherapy",
-                        "Unlicensed roadside bone-setting",
-                        "Stadium catering only"
+                        "Turnstile revenue auditing for stadium gates",
+                        "Bachelor of Sports Science or Physiotherapy (such as at Kyambogo or Makerere University) leading to Sports Physiotherapy and Athletic Rehabilitation",
+                        "Unlicensed roadside herbal bone manipulation",
+                        "Event catering procurement without clinical anatomy training"
                     ),
                     correctIndex = 1,
-                    explanation = "Sports Science and Physiotherapy combine exercise anatomy, biomechanics, and clinical rehab to guide injured athletes back safely."
+                    explanation = "Sports Science and Physiotherapy unite musculoskeletal anatomy, biomechanics, and clinical rehabilitation to restore injured athletes safely."
                 ),
                 QuizQuestion(
                     id = "pe_s4_t3_q5",
-                    scenario = "At an athletics meet, a sprinter collapses next to a fallen live electric floodlight cable sparking on wet grass.",
-                    question = "Checking the very first step of DRABC, what MUST rescuers do before touching the sprinter?",
+                    scenario = "During evening athletics trials beneath temporary floodlights on damp grass in Jinja, a 400 m sprinter collapses right beside a snapped insulated power cable sparking intermittently across puddles near the finish line.",
+                    question = "Applying the exact order of the DRABC Primary Survey, what critical step comes before touching or moving the fallen sprinter?",
                     options = listOf(
-                        "Grab his wet jersey immediately",
-                        "Check 'D' (Danger)—stay clear until power is switched off or hazard isolated so you do not become a second electrocuted casualty",
-                        "Pour water onto the wire",
-                        "Start rescue breaths beside the live cable"
+                        "Pull the athlete clear immediately by gripping his sweat-soaked vest",
+                        "Check 'D' (Danger)—halt bystanders and isolate or switch off the live electrical source before approaching so rescuers do not suffer electrocution",
+                        "Splash bucket water over the sparking wires to cool the grass",
+                        "Kneel beside the cable to deliver rescue breaths while holding the athlete's wrist"
                     ),
                     correctIndex = 1,
-                    explanation = "DRABC starts with Danger: never touch a casualty near live electricity or unsafe hazards until the scene is safe."
+                    explanation = "Danger always precedes Response and Airway in DRABC; entering an energized wet zone creates multiple casualties."
+                ),
+                QuizQuestion(
+                    id = "pe_s4_t3_q6",
+                    scenario = "During a mid-season Uganda Athletics Federation workshop, a Senior 4 sports captain evaluates an 800 m runner suffering recurrent shin splints, chronic soreness, and afternoon dizziness. Training logs show the athlete sprints 100% flat-out seven days weekly without dynamic warm-ups, skips lunch before 4 PM training, and ignores calf static stretches afterward.",
+                    question = "Which integrated UCE prescription fixes ALL FOUR physiological and training failures simultaneously?",
+                    options = listOf(
+                        "Double daily sprint volume and rub hot chili ointment onto shins before racing",
+                        "Adopt RAMP dynamic warm-ups and walking cool-downs, schedule ≥1–2 weekly rest/recovery days (FITT), eat complex carbs 2.5–3 hrs pre-training, and maintain steady hydration",
+                        "Switch strictly to heavy barbell squats daily without aerobic work",
+                        "Take unlabeled painkillers before each evening sprint session"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Comprehensive sports performance integrates RAMP/cool-down vascular safety, FITT recovery for tissue repair, timely glycogen fueling, and hydration."
+                ),
+                QuizQuestion(
+                    id = "pe_s4_t3_q7",
+                    scenario = "Midway through a humid Saturday netball tournament in Soroti, a Wing Attack stops running, complains of intense calf cramps, looks pale and clammy, sweats profusely, and feels faint; meanwhile, a teammate nearby suddenly turns hot, stops sweating coherently, slurs confused words, and staggers.",
+                    question = "Distinguishing Heat Exhaustion from Heatstroke, how must first aiders handle BOTH emergencies correctly?",
+                    options = listOf(
+                        "Give both players hot tea and wrap them in thick blankets",
+                        "Treat the clammy sweating player (Heat Exhaustion) with shade, loosened kit, damp cloths, and ORS sips; treat the confused staggering player (Heatstroke) as an urgent emergency with rapid ice/water cooling and immediate hospital evacuation",
+                        "Tell both players to walk briskly around the court until cramps disappear",
+                        "Force the confused staggering player to drink two litres of fizzy soda standing up"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Confusion/altered mental state marks life-threatening Heatstroke requiring aggressive external cooling and urgent clinical evacuation, unlike mild Heat Exhaustion."
                 )
             )
         )

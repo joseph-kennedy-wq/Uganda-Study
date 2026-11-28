@@ -49,63 +49,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s1_t1_q1",
-                    scenario = "During a school heritage trip in Sembabule District, S1 learners discover buried iron-smelting slag, decorated potsherds, and earthen trenches inside Bigo bya Mugenyi, while local elders recite praise poems about ancient Bachwezi rulers.",
-                    question = "Why does your History teacher advise combining both the elders' poems and the excavated potsherds to write the site's report?",
+                    scenario = "During a school heritage expedition in Sembabule District, S1 learners examine deep defensive earthen trenches, iron-smelting slag, and decorated roulette pottery inside Bigo bya Mugenyi, while elderly clan storytellers recite royal praise poems crediting the site to mythical Bachwezi rulers.",
+                    question = "Why does a professional Ugandan historian cross-verify BOTH the elders' oral poems and the excavated Carbon-14 pottery evidence rather than trusting either source alone?",
                     options = listOf(
-                        "Because elders' poems never contain any truth",
-                        "Because archaeology provides datable physical evidence that verifies oral accounts and corrects chronological gaps",
-                        "Because potsherds automatically name every king who lived there",
-                        "Because written colonial books already cover all pre-1500 Ugandan clans"
+                        "Because oral poems are entirely fictional and contain zero historical clues",
+                        "Because pottery shards directly reveal the spoken names of every king",
+                        "Because oral traditions preserve indigenous meaning and clan links yet can telescope dates or glorify rulers, whereas archaeology supplies objective datable physical evidence (Carbon-14) to anchor time and material life",
+                        "Because 19th-century European explorer journals already documented 14th-century Bigo bya Mugenyi"
                     ),
-                    correctIndex = 1,
-                    explanation = "Cross-checking oral traditions with archaeology combines human memory/cultural meaning with datable material proof."
+                    correctIndex = 2,
+                    explanation = "Integrating oral traditions with datable archaeological artifacts overcomes bias/chronological telescoping in oral memory while adding human context to silent physical remains."
                 ),
                 QuizQuestion(
                     id = "his_s1_t1_q2",
-                    scenario = "A cultural club in Nebbi and Pakwach is staging a play about two brothers, Gipir and Labongo, whose quarrel over a lost spear and swallowed royal bead caused their people to separate across the Nile.",
-                    question = "Which historical event does this Ugandan oral tradition preserve?",
+                    scenario = "A cultural drama club near Pakwach stages the classic story of brothers Gipir and Labongo—whose dispute over an elephant spear and a swallowed royal bead led them to split across the Nile after marking the separation permanently.",
+                    question = "Which major Ugandan population dispersal does this oral tradition preserve, and which communities trace their ancestry through it?",
                     options = listOf(
-                        "The arrival of Bantu ironworkers from Cameroon",
-                        "The River-Lake Nilotic (Luo) dispersal from Pubungu near Pakwach",
-                        "The 1900 Buganda Land Agreement",
-                        "The migration of Plains Nilotes into Karamoja"
+                        "The early Bantu ironworking wave entering Busoga from Cameroon",
+                        "The River-Lake Nilotic (Luo) dispersal from Pubungu near Pakwach, branching into Alur, Acholi, Langi, Jopadhola, and Bunyoro's Babiito founders",
+                        "The Plains Nilotic migration into Karamoja and Teso",
+                        "The arrival of coastal Swahili traders at Mengo"
                     ),
                     correctIndex = 1,
-                    explanation = "The Gipir–Labongo narrative explains the Luo dispersal at Pubungu (Pakwach), giving rise to Alur, Acholi, and related groups."
+                    explanation = "The Gipir–Labongo narrative anchors the c. 1450–1500 CE Luo dispersal at Pubungu (Albert Nile) into northern, eastern, and western Ugandan communities."
                 ),
                 QuizQuestion(
                     id = "his_s1_t1_q3",
-                    scenario = "A linguist studying Ugandan languages records the word for 'person': 'omuntu' in Runyoro, 'omuntu' in Luganda, 'omundu' in Lumasaba, and 'umuntu' in Kinyarwanda, whereas Acholi uses 'dano' and Ateso uses 'itunganan'.",
-                    question = "What historical conclusion is best supported by this linguistic evidence?",
+                    scenario = "A Makerere historical linguist compares vocabulary tables across Uganda: the word for 'person' is 'omuntu' in Runyoro and Luganda, 'omundu' in Lumasaba, and 'umuntu' in Kinyarwanda—whereas Acholi uses 'dano', Ateso uses 'itunganan', and Lugbara uses 'ba'.",
+                    question = "What dual historical insight does this linguistic comparison prove about Uganda's peopling?",
                     options = listOf(
-                        "Banyoro, Baganda, and Bamasaba share a common Bantu ancestral origin distinct from Nilotic groups",
-                        "All Ugandans arrived in 1900 on the same ship",
-                        "Acholi and Ateso are dialects of Bantu",
-                        "Language has no value in reconstructing history"
+                        "Bantu speakers share a common ancestral language family distinct from River-Lake Nilotic (Acholi), Plains Nilotic (Ateso), and Central Sudanic (Lugbara) migration streams",
+                        "All Ugandans spoke identical dialects before 1894",
+                        "Acholi and Ateso evolved directly from Lumasaba",
+                        "Language comparisons cannot detect pre-colonial migrations"
                     ),
                     correctIndex = 0,
-                    explanation = "Shared root words (cognates) demonstrate common Bantu ancestry, while 'dano' (Luo) and 'itunganan' (Ateker) reflect Nilotic language families."
+                    explanation = "Cognate root words confirm shared Bantu origin among western/central/eastern groups while highlighting distinct Nilotic and Central Sudanic linguistic roots."
                 ),
                 QuizQuestion(
                     id = "his_s1_t1_q4",
-                    scenario = "Farmers in Masaka and Busoga clear fertile land using forged iron hoes (enkumbi) and cultivate perennial matooke bananas alongside yams—practices linked to early migrants from the Congo basin.",
-                    question = "Which major historical contribution of the Bantu migration does this farming scene illustrate?",
+                    scenario = "Across Masaka, Busoga, and Ankole, early farmers replaced stone flakes with forged iron hoes (enkumbi) and axes, planting perennial matooke bananas and yams along cleared forest margins that supported year-round villages.",
+                    question = "How did these technological and agricultural innovations drive state formation in southern Uganda?",
                     options = listOf(
-                        "Nomadic camel herding across desert dunes",
-                        "Spread of iron-smelting technology and settled perennial agriculture",
-                        "Introduction of mechanical combine harvesters",
-                        "Exclusive reliance on hunting and gathering"
+                        "They forced communities to abandon permanent homes for desert nomadism",
+                        "They eliminated all trade between neighboring clans",
+                        "They allowed European explorers to invent iron smelting in 1862",
+                        "Iron tools boosted bush clearing and agricultural food surpluses, supporting denser settled populations, craft specialization, and organized kingdoms"
                     ),
-                    correctIndex = 1,
-                    explanation = "Bantu migrations introduced ironworking tools and settled farming (especially banana and root-crop cultivation) across southern Uganda."
+                    correctIndex = 3,
+                    explanation = "Ironworking plus reliable perennial food crops like matooke generated surpluses and permanent settlements essential for centralized state growth."
                 ),
                 QuizQuestion(
                     id = "his_s1_t1_q5",
-                    scenario = "Your district education officer asks learners in Eastern Uganda to identify a prehistoric rock-shelter site in Kumi District famous for red and white geometric concentric circles left by Late Stone Age hunter-gatherers.",
-                    question = "Which Ugandan heritage site should your team visit and document?",
-                    options = listOf("Kasubi Tombs", "Nyero Rock Paintings", "Mparo Tombs", "Namugongo Shrine"),
+                    scenario = "Tourists visit a sheltered granite overhang in Kumi District covered in faded red-and-white geometric concentric circles, alongside learners visiting Olduvai Gorge materials at the Uganda Museum showing early hominin stone tools.",
+                    question = "Identify the Kumi heritage site and explain why East Africa's Rift Valley sites (such as Olduvai Gorge) hold global significance:",
+                    options = listOf(
+                        "Mparo Tombs; proves iron guns originated in Kumi",
+                        "Nyero Rock Paintings (Late Stone Age art); Rift Valley sites preserve fossils like Zinjanthropus and stone tools proving East Africa is a cradle of humankind",
+                        "Kasubi Tombs; dates exclusively to 1962",
+                        "Ntusi Earthworks; proves medieval European settlement"
+                    ),
                     correctIndex = 1,
-                    explanation = "Nyero Rock Paintings in Kumi District date back to Late Stone Age hunter-gatherer communities and are a prized Ugandan heritage site."
+                    explanation = "Nyero Rock Paintings preserve ancient hunter-gatherer rock art in Eastern Uganda, while Olduvai Gorge's fossil/artifact beds document early human evolution."
+                ),
+                QuizQuestion(
+                    id = "his_s1_t1_q6",
+                    scenario = "Two S1 students read John Hanning Speke's 1862 journal describing Kabaka Muteesa I's palace alongside early coastal Arab writings like the 1st-century Periplus of the Erythraean Sea.",
+                    question = "Which critical precaution MUST historians take before accepting 19th-century European explorer journals as complete fact?",
+                    options = listOf(
+                        "Discard all written documents completely because only oral songs matter",
+                        "Assume European visitors understood every Luganda proverb perfectly on arrival",
+                        "Check for Eurocentric cultural bias, limited time in the region, and reliance on interpreters—cross-checking against local oral accounts and archaeology",
+                        "Trust explorer journals over radiocarbon dates"
+                    ),
+                    correctIndex = 2,
+                    explanation = "While written journals supply exact calendar dates, outsiders frequently misunderstood indigenous customs or projected colonial biases, requiring cross-verification."
+                ),
+                QuizQuestion(
+                    id = "his_s1_t1_q7",
+                    scenario = "Between c. 1500 and 1700 CE, groups migrating from the Ethiopian–Turkana borderland moved into northeastern and eastern Uganda bringing Zebu cattle herding, sorghum cultivation, and age-set social leadership.",
+                    question = "Which ethnolinguistic group does this migration represent, and what lasting cultural interaction occurred with Bantu and Luo neighbors?",
+                    options = listOf(
+                        "Plains Nilotes / Ateker (Karamojong, Iteso, Jie, Kumam), who exchanged cattle, ironware, vocabulary, and intermarriage ties with neighboring Luo and Bantu communities",
+                        "Central Sudanic groups (Madi and Lugbara) arriving from West Africa",
+                        "Bachwezi rulers building Buganda's navy",
+                        "Arab caravan traders settling at Mombasa"
+                    ),
+                    correctIndex = 0,
+                    explanation = "The Ateker (Plains Nilotes) settled Karamoja and Teso, blending pastoralism with sorghum farming while trading and intermarrying with neighbors."
                 )
             )
         ),
@@ -152,63 +183,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s1_t2_q1",
-                    scenario = "A S1 study group in Kabale compares how local Bakiga clans historically settled land disputes without a king against how 19th-century Buganda organized tax collection and military mobilization under Kabaka Mutesa I.",
-                    question = "Which structural feature clearly separated Buganda from Bakiga governance?",
+                    scenario = "An S1 History debate compares pre-colonial Bakiga highlands and Karamojong pastoralists against 19th-century Buganda Kingdom's Saza/Gombolola chiefs, Katikkiro administration, Lukiiko council, and Lake Victoria canoe navy.",
+                    question = "Contrast how law, defence, and leadership authority functioned in centralized Buganda versus decentralized Bakiga/Karamojong communities:",
                     options = listOf(
-                        "Bakiga used a standing naval fleet on Lake Victoria",
-                        "Buganda had a hierarchical monarchy with a Kabaka, Katikkiro, Saza chiefs, and Lukiiko council, whereas Bakiga relied on clan elders",
-                        "Buganda had no chiefs or taxes",
-                        "Bakiga answered to the Sultan of Zanzibar"
+                        "Bakiga ruled through an absolute hereditary emperor while Buganda had no chiefs",
+                        "Buganda concentrated executive, judicial, and military authority in a hereditary Kabaka supported by appointed chiefs (Saza/Gombolola) and tribute, whereas decentralized societies governed through consensus of clan elders, Akiriket assemblies, and age-sets",
+                        "Karamojong maintained a standing canoe navy on Lake Kyoga",
+                        "Neither society had dispute-resolution rules before British rule"
                     ),
                     correctIndex = 1,
-                    explanation = "Buganda operated a centralized administrative hierarchy under the Kabaka, whereas Bakiga societies practiced decentralized clan-elder consensus."
+                    explanation = "Centralized interlacustrine kingdoms relied on hierarchical royal bureaucracy and standing forces, while segmentary societies upheld order through elder consensus and age-grade discipline."
                 ),
                 QuizQuestion(
                     id = "his_s1_t2_q2",
-                    scenario = "During a museum tour in Hoima, learners examine earthen trenches, royal spears, and oral records telling how a northern Luo-linked prince, Isingoma Mpuga Rukidi, assumed power after the mysterious disappearance of King Wamara.",
-                    question = "Which transition in Ugandan history does this account describe?",
+                    scenario = "During a museum tour in Hoima, learners examine long-horned cattle motifs, barkcloth garments, royal drums, and oral records telling how Northern Luo-linked leader Isingoma Mpuga Rukidi assumed power after King Wamara's mysterious departure.",
+                    question = "Identify BOTH dynasties involved in this Bunyoro-Kitara transition and credit one lasting cultural-economic legacy of the departing dynasty:",
                     options = listOf(
-                        "From the Batembuzi to the British Protectorate",
-                        "From the Bachwezi dynasty to the Babiito dynasty in Bunyoro-Kitara",
-                        "From Tooro independence back to Ankole",
-                        "From Buganda's Kabaka to the IBEACo"
+                        "Batembuzi replaced by British Protectorate; railways introduced",
+                        "Babiito replaced by Bachwezi; introduced steamships on Lake Albert",
+                        "Bachwezi dynasty succeeded by Babiito dynasty (c. 1500 CE); the Bachwezi are credited with long-horned Ankole cattle, barkcloth making, earthworks (Bigo bya Mugenyi), and royal regalia",
+                        "Tooro replaced by Buganda; introduced Hut Tax"
                     ),
-                    correctIndex = 1,
-                    explanation = "Isingoma Mpuga Rukidi founded the Babiito dynasty in Bunyoro-Kitara following the decline of the Bachwezi."
+                    correctIndex = 2,
+                    explanation = "Following the decline of the Bachwezi—famous for pastoralism, barkcloth, and earthworks—Isingoma Mpuga Rukidi founded the Babiito dynasty of Bunyoro."
                 ),
                 QuizQuestion(
                     id = "his_s1_t2_q3",
-                    scenario = "In 1830, a young prince named Kaboyo Olimi I refused to return tribute from southern pastures to his father Omukama Nyamutukura Kyebambe III of Bunyoro, establishing an independent kingdom near the Rwenzori foothills.",
-                    question = "Which Ugandan kingdom emerged directly from this breakaway event?",
-                    options = listOf("Busoga", "Tooro Kingdom", "Karagwe", "Buganda"),
-                    correctIndex = 1,
-                    explanation = "Prince Kaboyo founded the Tooro Kingdom around 1830 after breaking away from Bunyoro-Kitara."
+                    scenario = "In 1830, Prince Kaboyo Olimi I declined to forward cattle tribute from the fertile southern province near the Rwenzori Mountains to his aging father Omukama Nyamutukura Kyebambe III of Bunyoro, winning local backing to form an autonomous court.",
+                    question = "Which Ugandan kingdom emerged from Kaboyo's 1830 secession, and what earlier weaknesses in Bunyoro enabled it?",
+                    options = listOf(
+                        "Tooro Kingdom; enabled by Bunyoro's over-extended vast territory, succession disputes, and distant poorly controlled southern provinces",
+                        "Busoga Kyabazingaship; enabled by German railway builders",
+                        "Buganda Kingdom; enabled by Kintu's alliance with Zanzibar",
+                        "Ankole Kingdom; enabled by Bakiga traders"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Distance from the royal capital and internal Bunyoro succession/administrative strains allowed Prince Kaboyo Olimi I to break away and establish Tooro in 1830."
                 ),
                 QuizQuestion(
                     id = "his_s1_t2_q4",
-                    scenario = "Archeological and trader journals from 1844 describe coastal caravan leader Ahmed bin Ibrahim arriving at Kabaka Ssuuna II's capital with merikani cloth, beads, and muskets in exchange for elephant ivory.",
-                    question = "Beyond physical goods, what enduring cultural impact did caravans like Ahmed bin Ibrahim's bring to Buganda?",
+                    scenario = "In 1844, Zanzibari trader Sheikh Ahmed bin Ibrahim reached Kabaka Ssuuna II's palace in Buganda carrying merikani cotton cloth, glass beads, brass wire, and firearms—exchanging them for elephant ivory and captives.",
+                    question = "Evaluate BOTH a positive economic/cultural outcome and a damaging negative consequence of 19th-century Indian Ocean long-distance trade on interior Ugandan kingdoms:",
                     options = listOf(
-                        "Construction of the tarmac Kampala–Entebbe Expressway",
-                        "Introduction of Islam and the spread of Kiswahili at the royal court",
-                        "Abolition of barkcloth wearing",
-                        "Establishment of English common law"
+                        "Positive: Ended all elephant hunting; Negative: Ended Swahili language",
+                        "Positive: Built Jinja steelworks; Negative: Stopped barkcloth wearing permanently",
+                        "Positive: Introduced European parliamentary elections; Negative: Ended Kibiro salt",
+                        "Positive: Introduced Islam, Kiswahili, new crops, and global goods; Negative: Guns intensified inter-kingdom wars, slave raiding destabilized border communities, and elephant herds plummeted"
                     ),
-                    correctIndex = 1,
-                    explanation = "19th-century Arab/Swahili long-distance traders introduced Islam and Kiswahili into Uganda decades before European missionaries arrived."
+                    correctIndex = 3,
+                    explanation = "Long-distance trade linked Uganda to coastal commerce, Islam, and Kiswahili, while flooding the region with firearms and slave-raiding violence."
                 ),
                 QuizQuestion(
                     id = "his_s1_t2_q5",
-                    scenario = "Women along the eastern shore of Lake Albert (Kibiro) scrape saline mud, filter water through perforated pots, and boil brine over firewood to supply mineral salt blocks to traders from Bunyoro, Acholi, and DRC.",
-                    question = "What does the survival of Kibiro's salt trade prove about pre-colonial Uganda's economy?",
+                    scenario = "Along the eastern shore of Lake Albert at Kibiro and inside Lake Katwe crater, specialized communities filtered saline mud and evaporated brine over fires, exchanging wrapped salt blocks for Bunyoro iron hoes, Buganda barkcloth, and Acholi grain.",
+                    question = "What does this pre-1800 exchange network disprove about pre-colonial Ugandan economies?",
                     options = listOf(
-                        "Ugandans never traded until Europeans built railways",
-                        "Pre-colonial Ugandan communities possessed specialized local industries and regional trade networks",
-                        "Salt only came from Zanzibar",
-                        "Only kings were allowed to buy food"
+                        "That African trade only existed where British currency circulated",
+                        "That Ugandan societies lived in isolated self-sufficient pockets with no regional specialization before European arrival",
+                        "That salt could only be imported from Mombasa",
+                        "That iron smelting arrived only after 1900"
                     ),
                     correctIndex = 1,
-                    explanation = "Kibiro and Lake Katwe were thriving pre-colonial industrial centers driving regional interdependence."
+                    explanation = "Kibiro, Lake Katwe, and Bunyoro ironworks anchored vibrant pre-colonial regional trade based on ecological specialization and complementary resources."
+                ),
+                QuizQuestion(
+                    id = "his_s1_t2_q6",
+                    scenario = "In 19th-century Ankole (Nkore), pastoral Bahima herders supplied milk, ghee, hides, and military cattle wealth while agricultural Bairu farmers cultivated millet, bananas, and forged iron spears under the Omugabe and Enganzi.",
+                    question = "How did these two livelihood groups maintain economic interdependence within Ankole?",
+                    options = listOf(
+                        "They lived in completely separate kingdoms that never traded",
+                        "Pastoralists exclusively grew millet while farmers mined salt",
+                        "Specialized exchange of pastoral dairy/livestock products for agricultural grain, beer, and iron tools created complementary prosperity alongside stratified hierarchy",
+                        "Both groups abandoned cattle after 1850"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Ankole combined pastoral Bahima and agricultural/artisan Bairu specializations through regular exchange of livestock products for grain and iron implements."
+                ),
+                QuizQuestion(
+                    id = "his_s1_t2_q7",
+                    scenario = "A community elder compares the authority of a pre-colonial Kabaka or Omukama (who commanded armies, collected taxes, and executed justice) with cultural monarchs recognized today under Uganda's 1995 Constitution.",
+                    question = "Under Article 246 of the 1995 Constitution, what role are restored cultural leaders expected to play?",
+                    options = listOf(
+                        "Non-partisan custodians of heritage, culture, moral values, and community development—barred from joining partisan politics or holding coercive state tax power",
+                        "Commanders of regional standing armies independent of Uganda",
+                        "Exclusive tax collectors replacing URA",
+                        "Mandatory members of Cabinet"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Article 246 honours traditional leaders as cultural symbols promoting heritage and unity while prohibiting partisan political campaigning and state military/tax coercion."
                 )
             )
         ),
@@ -255,68 +317,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s1_t3_q1",
-                    scenario = "A 3-year-old toddler is found abandoned near Mbale Central Market with no identification or known relatives, and a local children's home seeks legal clarity on the child's nationality for school registration.",
-                    question = "Under Article 11 of Uganda's 1995 Constitution, what is the child's citizenship status?",
+                    scenario = "A 3-year-old boy is found abandoned at dawn near Mbale Central Market with no identity papers or known relatives, and a local parish council needs NIRA documentation to enroll him into nursery school and healthcare.",
+                    question = "Under Articles 10 and 11 of Uganda's 1995 Constitution, what is the child's citizenship status, and what happens if he were age 9 instead?",
                     options = listOf(
-                        "Stateless until age 18",
-                        "A Ugandan citizen by birth",
-                        "A refugee requiring UN naturalization",
-                        "Citizen only after paying registration fees"
+                        "Stateless until age 18 regardless of discovery age",
+                        "Any abandoned child under age 5 found in Uganda whose parents are unknown is presumed a citizen by BIRTH (Art. 11); older foundlings require inquiry/registration evidence",
+                        "He must wait 20 years for naturalization",
+                        "Local council elders grant him diplomatic immunity"
                     ),
                     correctIndex = 1,
-                    explanation = "Article 11 presumes any child under 5 years found in Uganda whose parents are unknown to be a citizen of Uganda by birth."
+                    explanation = "Article 11 specifically protects foundlings apparently under 5 years of age by presuming Ugandan citizenship by birth so abandoned infants are not left stateless."
                 ),
                 QuizQuestion(
                     id = "his_s1_t3_q2",
-                    scenario = "During a school debate in Lira, one team argues that during a national security emergency, suspects accused of serious crimes can be detained indefinitely without trial or tortured to extract confessions.",
-                    question = "Why is that team's argument unconstitutional under Article 44 of the 1995 Constitution?",
+                    scenario = "During a national constitutional moot court in Lira, one team argues that during severe armed insecurity, security agencies may suspend ALL Bill of Rights clauses—including torturing robbery suspects to extract quick confessions and holding them indefinitely without court hearings.",
+                    question = "Refute that team's claim by citing Article 44 of the 1995 Constitution:",
                     options = listOf(
-                        "Only Parliament can torture suspects",
-                        "Freedom from torture and the right to a fair hearing/habeas corpus are non-derogable rights that can never be suspended",
-                        "Article 44 only protects tourists",
-                        "Local councils decide fair hearings privately"
+                        "Cabinet ministers can suspend every human right during emergencies",
+                        "Only Parliament can authorize torture during war",
+                        "Article 44 declares four NON-DEROGABLE rights that can NEVER be suspended under any circumstance: freedom from torture/cruel treatment, freedom from slavery, right to a fair hearing, and right to habeas corpus",
+                        "Article 44 protects only elected Members of Parliament"
                     ),
-                    correctIndex = 1,
-                    explanation = "Article 44 strictly prohibits suspending freedom from torture, slavery, fair hearing, and habeas corpus under any circumstances."
+                    correctIndex = 2,
+                    explanation = "Even in a declared State of Emergency, Article 44 strictly forbids derogating from protection against torture, slavery, unfair trials, and unlawful detention without habeas corpus."
                 ),
                 QuizQuestion(
                     id = "his_s1_t3_q3",
-                    scenario = "Twelve-year-old Kato in Wakiso is pulled out of Primary 6 by an uncle and forced to carry heavy bricks at a quarry for 10 hours daily instead of attending school.",
-                    question = "Which constitutional right and reporting channel apply directly to Kato's situation?",
+                    scenario = "Twelve-year-old Kato in Wakiso is withdrawn from Primary 6 by a relative and forced to break granite stones for 10 hours a day at a quarry without pay or schooling.",
+                    question = "Identify the constitutional provision violated AND name the lawful Ugandan child-protection chain that should intervene:",
                     options = listOf(
-                        "Right to vote; report to Electoral Commission",
-                        "Children's right to education and protection from hazardous labor (Art. 34); report to LC1, Probation Officer, Police CFPU, or Sauti 116",
-                        "Right to business licence; report to URSB",
-                        "Right to dual citizenship; report to Immigration"
+                        "Violates Article 34 (right to basic education & protection from hazardous/economic exploitation) and the Children Act; report to LC1, Probation & Social Welfare Officer, Police CFPU, or Sauti 116 helpline",
+                        "Violates Article 13 naturalization; report to Immigration",
+                        "Permitted if the relative feeds Kato once daily; report to URSB",
+                        "Violates traffic regulations; report to Electoral Commission"
                     ),
-                    correctIndex = 1,
-                    explanation = "Article 34 protects children from social/economic exploitation and guarantees basic education; CFPU, Probation Officers, and Sauti 116 intervene."
+                    correctIndex = 0,
+                    explanation = "Article 34 safeguards children from hazardous work interfering with education and development, enforced via Probation Officers, Police CFPU, LC1s, and Sauti 116."
                 ),
                 QuizQuestion(
                     id = "his_s1_t3_q4",
-                    scenario = "A group of prefects campaigns for school office by tearing down a rival's posters, blocking students from different regions from voting, and refusing to accept defeat after secret-ballot counting.",
-                    question = "Which foundational constitutional values are these candidates violating?",
+                    scenario = "During school prefect campaigns, Candidate X spreads fabricated ethnic slurs online claiming classmates from a minority region should be barred from voting, and threatens to beat anyone tearing his posters.",
+                    question = "When Candidate X claims 'Article 29 freedom of expression lets me say anything I want,' how does Article 43 of the 1995 Constitution balance rights and duties?",
                     options = listOf(
-                        "Dual citizenship and naturalization",
-                        "Rule of law, non-discrimination, tolerance, and peaceful democratic participation",
-                        "Indirect rule and Mailo tenure",
-                        "Economic self-reliance"
+                        "Freedom of expression allows ethnic slurs during school campaigns",
+                        "Only teachers enjoy freedom of speech under Article 29",
+                        "Voting rights depend on tribal origin",
+                        "Article 43 prohibits exercising personal freedoms in ways that prejudice the equal rights/dignity of others (Art. 21) or public peace—so hate speech and voter intimidation are unlawful"
                     ),
-                    correctIndex = 1,
-                    explanation = "Equal participation (Art. 21), tolerance, and respecting lawful democratic outcomes embody constitutional rule of law."
+                    correctIndex = 3,
+                    explanation = "Every constitutional right carries an equal duty under Article 43 not to infringe others' rights, equality (Art. 21), or public order."
                 ),
                 QuizQuestion(
                     id = "his_s1_t3_q5",
-                    scenario = "An adult trader born outside East Africa has lived lawfully in Jinja for 22 consecutive years, speaks fluent Lusoga and English, pays taxes faithfully, and now wishes to become a Ugandan citizen.",
-                    question = "Through which constitutional pathway should the trader apply at the Ministry of Internal Affairs?",
+                    scenario = "Two foreign-born residents in Jinja seek Ugandan citizenship: Resident A married a Ugandan citizen 5 years ago and has lived legally in Uganda ever since; Resident B is unmarried, has resided peacefully in Uganda for 22 years, speaks fluent Lusoga/English, and pays URA taxes.",
+                    question = "Match Resident A and Resident B to their exact constitutional pathways under Chapter 3:",
                     options = listOf(
-                        "Citizenship by birth",
-                        "Citizenship by naturalization (Article 13)",
-                        "Foundling presumption",
-                        "Diplomatic immunity"
+                        "Both must wait 30 years for citizenship by birth",
+                        "Resident A applies for citizenship by REGISTRATION (Art. 12 — 3+ years marriage); Resident B applies for citizenship by NATURALIZATION (Art. 13 — 20+ years residence, character, language)",
+                        "Resident A gets naturalization; Resident B uses foundling presumption",
+                        "Neither qualifies because neither parent was born in Uganda"
                     ),
                     correctIndex = 1,
-                    explanation = "Foreign nationals meeting the 20-year residence, character, and language criteria apply for citizenship by naturalization under Article 13."
+                    explanation = "Article 12 covers registration (e.g., 3+ years legal marriage to a citizen), whereas Article 13 sets the 20-year residence, character, and language route for naturalization."
+                ),
+                QuizQuestion(
+                    id = "his_s1_t3_q6",
+                    scenario = "Namukasa, whose parents and grandparents are Baganda born in Mukono, wins an engineering job in Canada and acquires Canadian citizenship. Her cousin claims Namukasa has automatically forfeited her Ugandan citizenship forever.",
+                    question = "Explain the true legal position following Uganda's 2005 constitutional amendment on dual citizenship (Article 15):",
+                    options = listOf(
+                        "Any Ugandan acquiring a second nationality automatically loses Ugandan citizenship",
+                        "Only naturalized foreigners can hold dual citizenship",
+                        "Under Article 15 (2005 amendment), a Ugandan citizen by birth retains the right to hold DUAL citizenship alongside another nationality upon legal declaration/registration",
+                        "Citizenship depends solely on holding land in Kampala"
+                    ),
+                    correctIndex = 2,
+                    explanation = "The 2005 amendment permits Ugandans by birth (and qualifying residents) to hold dual citizenship while restricting certain high state/security offices."
+                ),
+                QuizQuestion(
+                    id = "his_s1_t3_q7",
+                    scenario = "A community youth group complains loudly about poor roads and hospitals in their district, yet members routinely break public streetlights, dump plastic into drains, and forge receipts to evade local market dues.",
+                    question = "Which Chapter 3 constitutional provision reminds citizens that rights cannot thrive without fulfilling reciprocal national duties?",
+                    options = listOf(
+                        "Article 17 (Duties of a Citizen: pay taxes, protect public property, conserve environment, defend Uganda, and combat corruption)",
+                        "Article 11 (Foundlings)",
+                        "Article 246 (Cultural leaders)",
+                        "Article 137 (Constitutional Court)"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Article 17 anchors civic patriotism in active duties—honest tax compliance, safeguarding public assets, and environmental stewardship."
                 )
             )
         ),
@@ -364,68 +452,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s2_t1_q1",
-                    scenario = "A family in Luwero presents a historical land dispute: the title holder claims full ownership under a 1900 square-mile grant, while long-settled farming families claim customary bibanja occupancy rights on the same estate.",
-                    question = "Which colonial treaty directly created this dual Mailo land tenure arrangement?",
+                    scenario = "In Luwero District, a legal dispute erupts over a 2-square-mile estate: a descendant of a 1900 chief holds a registered Mailo title, while third-generation peasant families farm bananas as bibanja tenants claiming customary security. Meanwhile, tax ledgers from 1901 show peasants were fined unless they paid 3 rupees annually.",
+                    question = "Trace BOTH the land-tenure division and the economic purpose of the 3-rupee Hut/Gun Tax imposed by the 1900 Buganda Agreement:",
                     options = listOf(
-                        "The 1884 Berlin Act",
-                        "The 1900 Buganda Agreement between Sir Harry Johnston and Buganda Regents",
-                        "The 1955 Namirembe Agreement",
-                        "The 1967 Republican Constitution"
+                        "It handed 100% of Buganda land to Britain and banned all farming",
+                        "It created a federation of all 4 Ugandan kingdoms under Bunyoro",
+                        "It split ~19,600 sq. miles into Mailo (~9,000 sq. mi to royals/chiefs) and British Crown land (~10,600 sq. mi), while the 3-rupee tax forced peasants into cash-crop cotton growing and wage labour to fund colonial administration",
+                        "It abolished chiefs and introduced universal suffrage in 1900"
                     ),
-                    correctIndex = 1,
-                    explanation = "The 1900 Buganda Agreement carved Buganda into private Mailo estates (~9,000 sq. miles) and British Crown land, creating landlord-bibanja tensions."
+                    correctIndex = 2,
+                    explanation = "Sir Harry Johnston and the Regents created private Mailo landlordism alongside Crown land, and used the 3-rupee tax to monetize peasant labour and make the protectorate self-financing."
                 ),
                 QuizQuestion(
                     id = "his_s2_t1_q2",
-                    scenario = "In 1899, British troops backed by Sudanese and Baganda levies encircled a fortified camp at Kangai in Dokolo, capturing two former rival kings who had joined forces in a final guerrilla stand against foreign conquest.",
-                    question = "Which two Ugandan leaders were captured together at Kangai and exiled to the Seychelles?",
+                    scenario = "In 1899 at Kangai in Dokolo (Lango), British-led Sudanese and Baganda levies surrounded a fortified camp housing two former rivals—one who had built the modernizing rifle-armed Abarusura army and waged scorched-earth resistance from 1893, and another who had fled Mengo after the 1897 rebellion.",
+                    question = "Identify the two Ugandan monarchs captured together at Kangai and explain the strategic significance of their alliance:",
                     options = listOf(
-                        "Apollo Kaggwa and Semei Kakungulu",
-                        "Omukama Kabalega of Bunyoro and Kabaka Mwanga II of Buganda",
-                        "Chief Awich and Nuwa Mbaguta",
-                        "Ignatius Musaazi and Benedicto Kiwanuka"
+                        "Apollo Kaggwa and Semei Kakungulu; signed the 1900 Agreement",
+                        "Omukama Chwa II Kabalega of Bunyoro and Kabaka Mwanga II of Buganda; overcoming historic kingdom rivalry, they united in anti-colonial armed resistance until capture and Seychelles exile",
+                        "Chief Awich and Nuwa Mbaguta; built the Uganda Railway",
+                        "Daudi Chwa II and Kaboyo Olimi I; established Tooro"
                     ),
                     correctIndex = 1,
-                    explanation = "Kabalega and Mwanga II united in Lango against British conquest until their capture on 9 April 1899."
+                    explanation = "Kabalega (commander of Abarusura) and Mwanga II forged a remarkable cross-kingdom alliance in Lango before their 9 April 1899 capture and exile."
                 ),
                 QuizQuestion(
                     id = "his_s2_t1_q3",
-                    scenario = "In 1907, citizens across Masindi and Hoima refused to pay taxes or obey orders from chiefs sent from Mengo, demanding that only indigenous Banyoro officials administer their territory.",
-                    question = "What was the name and root cause of this 1907 uprising?",
+                    scenario = "In 1907 across Hoima and Masindi, Banyoro citizens boycotted colonial courts, drove out chiefs sent from Buganda, and chanted 'Nyangire' ('I refuse') when administrators insisted on conducting Bunyoro official business exclusively in Luganda.",
+                    question = "What specific British colonial policy sparked the 1907 Nyangire Rebellion, and what compromise followed?",
                     options = listOf(
-                        "Lamogi Rebellion against railway construction",
-                        "Nyangire Rebellion protesting Baganda sub-imperialism under British Indirect Rule",
-                        "Bataka Riots against cotton prices",
-                        "Mau Mau uprising against white highland settlers"
+                        "British Indirect Rule used Baganda chiefs as sub-imperial agents inside Bunyoro and privileged Luganda; after suppressing unrest, Britain gradually replaced Baganda agents with local Banyoro chiefs",
+                        "British forced construction of Kilembe copper mines; resolved by lowering Hut Tax to zero",
+                        "German troops invaded Masindi; resolved by the Heligoland Treaty",
+                        "Farmers protested low vanilla prices; resolved by forming UNC"
                     ),
-                    correctIndex = 1,
-                    explanation = "In the 1907 Nyangire ('I refuse') Rebellion, Banyoro resisted imposed Baganda chiefs and Luganda language policy."
+                    correctIndex = 0,
+                    explanation = "Banyoro resented double subordination—to British rule and imposed Baganda agents ('sub-imperialism')—forcing Britain to appoint indigenous Banyoro administrators afterwards."
                 ),
                 QuizQuestion(
                     id = "his_s2_t1_q4",
-                    scenario = "During a History seminar in Gulu, learners read how warriors took refuge inside the rocky Guru Guru caves in 1911–1912 after colonial officers ordered every household to surrender or register its hunting firearms.",
-                    question = "Which Acholi leader and resistance movement is described in this scenario?",
+                    scenario = "Between 1911 and 1912 in Acholi, Chief Awich of Payira rallied fighters inside the fortified rocky Guru Guru caves after colonial officers ordered mandatory gun confiscation/registration and unpaid forced road labour.",
+                    question = "What was this movement called, and how did geography aid the defenders before artillery and dynamite forced surrender?",
                     options = listOf(
-                        "Semei Kakungulu and the Bukedi campaign",
-                        "Chief Awich and the Lamogi Rebellion",
-                        "Omukama Kasagama and the Tooro Agreement",
-                        "Stanislas Mugwanya and the Regency"
+                        "Maji Maji Rebellion; dense coastal mangroves",
+                        "Mau Mau Uprising; Mt. Kenya snowfields",
+                        "Nyangire Uprising; Lake Albert islands",
+                        "Lamogi Rebellion; Guru Guru's elevated caves, narrow rock passages, and natural springs sheltered resistors against initial rifle assaults"
                     ),
-                    correctIndex = 1,
-                    explanation = "Chief Awich led the Lamogi Rebellion (1911–1912) from Guru Guru caves against forced disarmament and colonial labor."
+                    correctIndex = 3,
+                    explanation = "Chief Awich's Lamogi Rebellion leveraged natural cave fortifications in Amuru/Gulu until superior British firepower and siege tactics ended resistance in 1912."
                 ),
                 QuizQuestion(
                     id = "his_s2_t1_q5",
-                    scenario = "British diplomats in London debate whether to abandon Uganda in 1893 due to IBEACo bankruptcy, until strategic advisers warn that losing Lake Victoria could allow France or Germany to dam or control Egypt's water supply.",
-                    question = "Which strategic imperative finally convinced Britain to declare the Uganda Protectorate in 1894?",
+                    scenario = "In 1893, Britain's Treasury balked at funding IBEACo's expensive administration in Uganda until Captain Lugard and Sir Gerald Portal warned Parliament that withdrawing would allow France or Germany to enter the Upper Nile valley.",
+                    question = "Why was Uganda's Nile geography considered vital to Britain's global empire?",
                     options = listOf(
-                        "Mining gold in Karamoja",
-                        "Controlling the headwaters of the River Nile to safeguard Egypt and the Suez Canal route to India",
-                        "Establishing white settler ranches on Buganda swamps",
-                        "Preventing Portuguese conquest from Angola"
+                        "Uganda held Europe's richest coal reserves",
+                        "Controlling Lake Victoria's Nile headwaters safeguarded Egypt's agricultural lifeline and Britain's strategic Suez Canal sea route to India",
+                        "Britain needed empty desert for naval shipyards",
+                        "Karamoja gold funded the entire British Navy"
                     ),
                     correctIndex = 1,
-                    explanation = "Britain prioritized controlling the Nile basin so rival European powers could not threaten Egypt or the Suez Canal."
+                    explanation = "Under the 1890 Anglo-German (Heligoland) Treaty and 1894 Protectorate, Britain secured the Nile source to protect Egypt and the Suez Canal corridor."
+                ),
+                QuizQuestion(
+                    id = "his_s2_t1_q6",
+                    scenario = "History students compare Muganda general Semei Kakungulu (who extended colonial roads, county courts, and planted mvule trees across Bukedi, Teso, and Bugisu) and Ankole Enganzi Nuwa Mbaguta with Omukama Kabalega.",
+                    question = "Evaluate the motives and mixed legacy of African collaborators during Uganda's colonial conquest:",
+                    options = listOf(
+                        "Collaborators opposed all European roads, hospitals, and schools",
+                        "Collaborators aimed solely to unite with Germany",
+                        "Collaborators partnered with Britain to gain regional power, protect rival kingdoms (like Tooro/Ankole) from Bunyoro/Baganda rivals, and introduce Buganda-style county admin—though ultimately subordinating Uganda to foreign rule",
+                        "Kabalega collaborated peacefully from 1894 while Kakungulu fled to Seychelles"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Collaborators sought tactical advantage, autonomy from rivals, or modernization, inadvertently helping Britain conquer resistant regions cheaply."
+                ),
+                QuizQuestion(
+                    id = "his_s2_t1_q7",
+                    scenario = "Despite heroic guerrilla resistance by Kabalega's Abarusura, Mwanga II's loyalists, and Chief Awich's Lamogi warriors, all primary armed uprisings in Uganda had been suppressed by 1912.",
+                    question = "Identify the decisive structural factor explaining why early military resistance failed across Uganda:",
+                    options = listOf(
+                        "Lack of unified cross-kingdom coordination (some rivals actively fought on Britain's side), combined with superior British Maxim machine guns/artillery and rinderpest/sleeping sickness devastation",
+                        "Ugandans possessed zero iron weapons or military organization",
+                        "All resistors surrendered without firing a shot",
+                        "World War II had already ended colonialism"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Internal rivalries exploited by divide-and-rule tactics, modern Maxim machine guns, and catastrophic 1890s livestock/human epidemics tipped the military balance to Britain."
                 )
             )
         ),
@@ -472,63 +586,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s2_t2_q1",
-                    scenario = "In 1905, transporting a ton of cotton from Kampala to Mombasa by head-porters took months and cost more than the crop's market value, whereas by 1931 steam trains carried tons of bales straight from Jinja and Kampala to the coast in days.",
-                    question = "How did extending the Uganda Railway transform Uganda's colonial economy?",
+                    scenario = "Before 1901, moving a single tonne of Ugandan ivory or cotton to Mombasa by human head-porterage took over 3 months and cost more than £150/tonne. Once the Uganda Railway reached Kisumu (1901), crossed Lake Victoria via steamer, and later connected to Jinja/Kampala (1931), freight time fell to days and Uganda balanced its budget by 1914.",
+                    question = "Evaluate TWO transformative socio-economic impacts of the Uganda Railway alongside ONE unintended colonial consequence:",
                     options = listOf(
-                        "It ended all peasant cotton and coffee growing",
-                        "It drastically lowered bulk transport costs, replaced porterage, and integrated Uganda into global export markets",
-                        "It turned Uganda into a white-settler wheat colony",
-                        "It stopped trade with Mombasa"
+                        "It ended cotton exports and forced Buganda to import cassava",
+                        "Impacts: slashed bulk export costs and killed off slave-caravan porterage; Consequence: imported ~32,000 Indian workers (shaping East Africa's urban trade class) while bypassing Northern Uganda, deepening regional inequality",
+                        "It immediately trained African locomotive engineers to run national mines",
+                        "It turned Kenya into a peasant-only economy while Uganda became a white settler colony"
                     ),
                     correctIndex = 1,
-                    explanation = "Rail linkage slashed transport costs, boosted cotton and coffee exports, and phased out expensive human caravan porterage."
+                    explanation = "The railway unlocked peasant cotton/coffee exports and crushed caravan slavery, while anchoring Asian commercial towns along the southern rail belt."
                 ),
                 QuizQuestion(
                     id = "his_s2_t2_q2",
-                    scenario = "In 1949, cotton growers in Buganda withheld their harvest from private ginneries and petitioned the colonial Governor because middlemen fixed low farm-gate prices while blocking Africans from owning ginneries.",
-                    question = "What institutional development grew out of these 1940s farmer protests?",
+                    scenario = "In 1945 and 1949, angry Ugandan farmers led by Ignatius Musaazi and the Bataka Party staged cotton boycotts in Buganda—refusing to sell raw seed cotton to Asian/European-owned ginneries that fixed low prices and barred Africans from ginning their own crop.",
+                    question = "How did colonial authorities respond to the 1945–1949 unrest, and how did it feed into independence politics?",
                     options = listOf(
-                        "Abolition of cash crops in Uganda",
-                        "Strengthening of African cooperative unions and legalization of African-owned ginneries",
-                        "Creation of the 1900 Mailo estates",
-                        "Return to cowrie-shell currency"
+                        "Britain banned cotton farming nationwide until 1962",
+                        "Britain deported all farmers to Tanganyika",
+                        "Colonial reforms legalized African-owned ginneries and empowered cooperative unions (like Bugisu & Uganda Growers), while organizing rural peasants directly into nationalist parties like UNC (1952)",
+                        "Governor Cohen restored the 1900 Hut Tax"
                     ),
-                    correctIndex = 1,
-                    explanation = "Farmer boycotts (1945, 1949) forced colonial reforms allowing African cooperatives like Bugisu and Uganda Growers to gin and market crops."
+                    correctIndex = 2,
+                    explanation = "The 1949 grievances broke the non-African ginnery monopoly, catalyzed strong farmer cooperatives, and forged the grassroots base for Ignatius Musaazi's 1952 UNC."
                 ),
                 QuizQuestion(
                     id = "his_s2_t2_q3",
-                    scenario = "Governor Hesketh Bell opposes plans by European settlers to seize huge tracts of Ugandan farmland like in Kenya's White Highlands, instead encouraging smallholders using seeds distributed in 1903.",
-                    question = "Which crop became Uganda's earliest nationwide peasant export under this policy?",
-                    options = listOf("Wheat", "Cotton (promoted by Kenneth Borup)", "Pyrethrum", "Sisal"),
-                    correctIndex = 1,
-                    explanation = "Cotton (1903) turned Uganda into a peasant-based cash-crop economy rather than a European settler-plantation colony."
+                    scenario = "Around 1908–1915, white planters lobbied hard for Uganda to confiscate African land for vast European rubber and coffee estates like Kenya's White Highlands—yet Governor Sir Hesketh Bell and Chief Justice William Morris Carter favored smallholder cotton distributed by Kenneth Borup in 1903.",
+                    question = "Why did Uganda develop primarily as a peasant cash-crop economy rather than a white settler plantation colony?",
+                    options = listOf(
+                        "Strong centralized Buganda/Mailo land agreements, malaria risks to Europeans, and phenomenal peasant cotton output made peasant agriculture cheaper and more stable for Britain than settler land seizures",
+                        "Uganda had zero fertile soils for agriculture",
+                        "Kenneth Borup banned all coffee and tea growing",
+                        "The Uganda Railway bypassed Nairobi"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Buganda's entrenched Mailo tenure, rapid peasant cotton adoption (exceeding estate profitability), and climate kept Uganda a peasant-driven export economy."
                 ),
                 QuizQuestion(
                     id = "his_s2_t2_q4",
-                    scenario = "While reviewing colonial development maps from 1950, S2 students notice that nearly all major railways, paved roads, secondary boarding schools, and factories lay along the Jinja–Kampala–Entebbe belt.",
-                    question = "What long-term national challenge did this colonial investment pattern leave behind?",
+                    scenario = "Comparing 1950 Protectorate expenditure maps, S2 students observe paved roads, railways, hydroelectric works (Owen Falls 1954), cash-crop processing, and elite boarding schools clustered along the Kampala–Jinja–Mbale arc, while Acholi, Lango, and West Nile served primarily as recruitment pools for army/police and southern sugar estates.",
+                    question = "What structural post-independence challenge did this colonial 'North–South division of labour' leave behind?",
                     options = listOf(
-                        "Over-industrialization of Karamoja",
-                        "Regional socio-economic imbalance between southern Uganda and marginalized northern/northeastern districts",
-                        "Too many engineering universities in West Nile",
-                        "Shortage of agricultural soils in Buganda"
+                        "Excess industrial pollution in Moroto",
+                        "Too many university hospitals in Karamoja",
+                        "Complete equality in secondary school enrollment across every district",
+                        "Sharp regional socio-economic disparity in infrastructure, commercial capital, and education that fuelled post-1962 political tensions"
                     ),
-                    correctIndex = 1,
-                    explanation = "Concentrating roads, schools, and cash-crop buying centers in the south created enduring regional inequalities."
+                    correctIndex = 3,
+                    explanation = "Directing capital investment south while extracting administrative/military labour from the north entrenched regional grievances after 1962."
                 ),
                 QuizQuestion(
                     id = "his_s2_t2_q5",
-                    scenario = "During a medical history project, learners inspect 1902 patient ledgers written by hand on Namirembe Hill recording early sleeping-sickness cases and Uganda's first formal midwifery training.",
-                    question = "Which pioneer doctor and hospital are documented in these archives?",
+                    scenario = "In 1897, Dr. Sir Albert Cook and Nurse Katharine Timpson opened Mengo Hospital—treating devastating sleeping sickness along Lake Victoria shores, training Uganda's first certified midwives, and keeping detailed medical registers.",
+                    question = "Alongside missionary healthcare's achievements, what key limitation characterized missionary-run schools and services between 1900 and 1945?",
                     options = listOf(
-                        "Dr. Sir Albert Cook at Mengo Hospital (1897)",
-                        "Captain Frederick Lugard at Fort Edward",
-                        "Sir Harry Johnston at Entebbe Botanical Gardens",
-                        "Carl Peters at Old Kampala"
+                        "Missionaries refused to teach reading and writing",
+                        "Denominational rivalry (Protestant vs Catholic) fragmented communities, technical/industrial skills were neglected for clerical 3Rs, and Muslim education lagged until Prince Badru Kakungulu's UMEA reforms",
+                        "Mengo Hospital rejected all African patients",
+                        "Makerere taught only agriculture in Luganda"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Mission schools pioneered literacy and healthcare yet reinforced religious divisions, favoured white-collar clerical training, and under-served Muslims until UMEA mobilized."
+                ),
+                QuizQuestion(
+                    id = "his_s2_t2_q6",
+                    scenario = "Between 1902 and 1922, Namilyango (1902), Mengo (1903), Gayaza (1905), King's College Budo (1906), St. Mary's Kisubi (1906), and Makerere Technical College (1922) educated the children of chiefs and emerging professionals.",
+                    question = "How did these institutions unintentionally accelerate Uganda's anti-colonial movement by the 1950s?",
+                    options = listOf(
+                        "They forced graduates to work solely as railway porters",
+                        "They taught exclusively Latin and banned English",
+                        "They trained an educated African elite (lawyers, doctors, teachers, journalists) equipped with English fluency, constitutional knowledge, and cross-regional networks to challenge colonial rule",
+                        "They closed down before 1940"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Elite schools and Makerere forged an articulate cross-ethnic African intelligentsia that later led UNC, DP, and UPC."
+                ),
+                QuizQuestion(
+                    id = "his_s2_t2_q7",
+                    scenario = "An S2 essay states: 'Ugandan peasants grew cotton in 1910 solely because they loved fashion.' A teacher notes the student missed the decisive fiscal lever introduced in the 1900 Agreements.",
+                    question = "Explain how colonial taxation transformed subsistence homesteads into cash-crop growers:",
+                    options = listOf(
+                        "Because Hut and Poll taxes had to be paid strictly in colonial cash (rupees/shillings) under penalty of imprisonment or forced labour, households were compelled to grow export cotton/coffee or seek paid wages",
+                        "Tax collectors accepted only banana leaves and clay pots",
+                        "Cotton seeds were illegal unless peasants refused to pay taxes",
+                        "Peasants received free shillings from London every Christmas"
                     ),
                     correctIndex = 0,
-                    explanation = "Dr. Sir Albert Cook founded Mengo Hospital in 1897 and kept pioneering clinical records of Ugandan diseases."
+                    explanation = "Cash taxation forced self-sufficient farmers into the colonial cash economy—either cultivating cash crops like cotton or migrating for wage labour."
                 )
             )
         ),
@@ -575,68 +720,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s2_t3_q1",
-                    scenario = "Parliament passes an amendment restricting certain public meetings, and a coalition of Ugandan civil-society citizens believes the new law violates Article 29 of the 1995 Constitution.",
-                    question = "Which judicial body has constitutional authority to hear their petition and annul the law if found inconsistent with the Constitution?",
+                    scenario = "Parliament passes a Bill restricting peaceful public rallies, the President signs it into law, and Uganda's Law Society petitions the court arguing the Act violates Article 29 of the 1995 Constitution.",
+                    question = "Which judicial body exercises constitutional power under Article 137 to review and annul that Act, and how does this protect citizens?",
                     options = listOf(
-                        "The LC1 Village Court",
-                        "The Constitutional Court (sitting as Court of Appeal)",
-                        "The Cabinet Secretariat",
-                        "The Sub-county LC3 Council"
+                        "The LC1 Village Court; imposes local market fines",
+                        "The Constitutional Court (panel of Court of Appeal Justices); prevents legislative/executive majorities from overriding fundamental constitutional rights",
+                        "The Cabinet Secretariat; rewrites the Bill privately",
+                        "The Speaker's Office; arrests petitioners"
                     ),
                     correctIndex = 1,
-                    explanation = "Under Article 137, the Constitutional Court interprets the Constitution and can declare unconstitutional laws null and void."
+                    explanation = "Under Separation of Powers (Ch. 8, Art. 137), an independent Constitutional Court can strike down any Act of Parliament inconsistent with the Constitution."
                 ),
                 QuizQuestion(
                     id = "his_s2_t3_q2",
-                    scenario = "Residents of a sub-county in Kabarole report that a borehole repair grant sent from Kampala was diverted, and the District Council summons the official legally responsible for district funds and civil-service accounting.",
-                    question = "Which district official serves as the technical head and chief accounting officer summoned by the council?",
+                    scenario = "In Kabarole District, funds earmarked for Health Centre III medicines go missing. When councillors investigate, they distinguish between the elected LC5 Chairperson (who chairs council policy) and the appointed civil servant legally responsible as the district's chief accounting officer.",
+                    question = "Identify this chief accounting officer AND state who represents the central President on district security matters:",
                     options = listOf(
-                        "The Speaker of Parliament",
-                        "The Chief Administrative Officer (CAO)",
-                        "The Chief Justice",
-                        "The LC1 Defence Secretary"
+                        "Chief Justice is accounting officer; Speaker chairs security",
+                        "LC3 Mayor is accounting officer; MP chairs security",
+                        "Chief Administrative Officer (CAO) is technical head & accounting officer; Resident District Commissioner (RDC) represents the President and chairs the District Security Committee",
+                        "Parish Chief (LC2) audits Parliament"
                     ),
-                    correctIndex = 1,
-                    explanation = "The CAO is the appointed technical head and accounting officer overseeing district budgets and civil servants."
+                    correctIndex = 2,
+                    explanation = "Local Governments Act Cap 243 separates elected policy leadership (LC5 Chairperson), technical financial accountability (CAO), and central oversight/security (RDC)."
                 ),
                 QuizQuestion(
                     id = "his_s2_t3_q3",
-                    scenario = "During a civic workshop in Mbale City, citizens confuse the roles of the elected LC5/City Mayor, the CAO, and the Resident District/City Commissioner (RDC/RCC).",
-                    question = "Which option accurately states the distinct constitutional role of the RDC/RCC?",
+                    scenario = "During a civic education session in Mbale City, youths debate whether the Resident City Commissioner (RCC) can personally fire an elected City Mayor or pass municipal tax bylaws alone.",
+                    question = "Clarify the constitutional boundary separating the RCC from the elected Mayor and City Council:",
                     options = listOf(
-                        "Writing Supreme Court judgments",
-                        "Representing the President in the district, monitoring government programs, and chairing district security",
-                        "Serving as elected chairperson of every LC1 village",
-                        "Auditing private bank accounts"
+                        "The RCC monitors central government programs and chairs security without legislative ordinance power or authority to overturn elected council votes; the elected Council passes city ordinances/budgets",
+                        "The RCC doubles as Speaker of Parliament",
+                        "The Mayor commands national UPDF battalions",
+                        "Neither office has any statutory duties"
                     ),
-                    correctIndex = 1,
-                    explanation = "The RDC represents the President at district level, oversees implementation of central government programs, and chairs the District Security Committee."
+                    correctIndex = 0,
+                    explanation = "Councils legislate local ordinances and approve district/city budgets, whereas RDCs/RCCs oversee central program delivery and security without replacing elected councils."
                 ),
                 QuizQuestion(
                     id = "his_s2_t3_q4",
-                    scenario = "A community in Tororo needs a new local bylaw banning open grazing near town markets, while an individual family needs a residency recommendation letter for a student's NIRA registration.",
-                    question = "Which pair of Local Council levels handles the bylaw and the residency letter respectively?",
+                    scenario = "A rural community in Tororo handles three civic needs simultaneously: (1) a student needs a residency verification letter for a NIRA National ID; (2) villagers want to settle a minor chicken-damage dispute quickly; (3) the sub-county wants a legally binding bylaw banning stray goats from crop fields.",
+                    question = "Assign each task accurately across Uganda's LC1–LC5 tiers:",
                     options = listOf(
-                        "LC1 makes national Acts; Supreme Court issues letters",
-                        "LC3/LC5 Council passes local bylaws/ordinances; LC1 Village Committee issues residency verification",
-                        "LC2 passes national taxes; Parliament stamps residency letters",
-                        "LC4 runs UPE schools; Cabinet signs ID forms"
+                        "LC5 issues ID letters; Supreme Court handles stray goats",
+                        "LC2 passes national Acts of Parliament",
+                        "LC4 runs UPE schools and prints passports",
+                        "LC1 Executive issues residency verification; LC1/LC2 Village Courts mediate minor civil claims; LC3/LC5 Corporate Councils enact enforceable local bylaws/ordinances"
                     ),
-                    correctIndex = 1,
-                    explanation = "LC3/LC5 are corporate local governments empowered to pass bylaws/ordinances, while LC1 village councils verify local residents."
+                    correctIndex = 3,
+                    explanation = "Under Cap 243, LC1/LC2 are administrative units (handling verification and minor LC courts), whereas LC3 and LC5 are corporate local governments with legislative and budgeting authority."
                 ),
                 QuizQuestion(
                     id = "his_s2_t3_q5",
-                    scenario = "After Parliament's Public Accounts Committee (PAC) exposes misappropriation of road funds by a ministry, MPs collect signatures to question and remove the responsible Cabinet Minister.",
-                    question = "Which democratic principle is demonstrated by Parliament holding the Executive accountable?",
+                    scenario = "After the Auditor General flags inflated borehole contracts in a ministry, Parliament's Public Accounts Committee (PAC) grills the Permanent Secretary and MPs gather signatures to censure the responsible Cabinet Minister.",
+                    question = "Which core democratic principle is illustrated here, and why must MPs exercise oversight independently?",
                     options = listOf(
-                        "Indirect Rule",
-                        "Checks and balances under Separation of Powers",
-                        "Unitary dictatorship",
-                        "Customary arbitration"
+                        "Executive supremacy over courts",
+                        "Checks and balances under Separation of Powers—ensuring the Executive answers to elected representatives for public tax money",
+                        "Indirect Rule through Buganda Regents",
+                        "Single-party decree governance"
                     ),
                     correctIndex = 1,
-                    explanation = "Parliamentary oversight and ministerial censure demonstrate legislative checks on executive authority."
+                    explanation = "Legislative oversight (PAC audits, ministerial vetting, censure) checks executive corruption and enforces accountability for public funds."
+                ),
+                QuizQuestion(
+                    id = "his_s2_t3_q6",
+                    scenario = "A District Chairperson in Eastern Uganda complains that 85% of the district's budget arrives from Kampala as 'conditional grants' strictly pre-assigned to salaries and UPE capitation, leaving almost zero flexible cash to fix a broken village bridge.",
+                    question = "Which recurring structural challenge of Uganda's decentralization does this budget crisis highlight?",
+                    options = listOf(
+                        "Excessive local tax surpluses sitting unused in LC1 accounts",
+                        "Complete abolition of central ministries",
+                        "Weak local revenue bases causing heavy fiscal dependence on central government conditional grants, limiting genuine local priority autonomy",
+                        "Judges refusing to pass local budgets"
+                    ),
+                    correctIndex = 2,
+                    explanation = "While decentralization brings services closer to citizens, heavy reliance on earmarked central grants restricts districts' discretionary local problem-solving."
+                ),
+                QuizQuestion(
+                    id = "his_s2_t3_q7",
+                    scenario = "A landowner unhappy with a High Court judgment on a commercial contract in Mbarara wants to appeal first, and if still dissatisfied, take the case to Uganda's final court of appeal.",
+                    question = "Trace the exact appellate ladder in Chapter 8 of Uganda's Constitution:",
+                    options = listOf(
+                        "High Court -> Court of Appeal -> Supreme Court (headed by the Chief Justice, whose decisions are final)",
+                        "High Court -> LC3 Court -> Parliament",
+                        "Magistrate Court -> RDC -> Cabinet",
+                        "High Court -> Constitutional Commission -> UHRC"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Uganda's formal judicial appeal ladder runs from Magistrates/High Court up through the Court of Appeal to the Supreme Court as highest final court."
                 )
             )
         ),
@@ -684,63 +855,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s3_t1_q1",
-                    scenario = "In November 1953, Buganda's Lukiiko rejects plans to merge Uganda into an East African Federation, prompting Governor Sir Andrew Cohen to put Kabaka Muteesa II on a plane to exile in London.",
-                    question = "How did this crisis unintentionally strengthen Uganda's broader independence movement?",
+                    scenario = "In November 1953, Buganda's Lukiiko refuses to nominate representatives for a proposed British-backed East African Federation, fearing loss of Buganda's 1900 treaty autonomy. Governor Sir Andrew Cohen abruptly withdraws recognition and flies Kabaka Muteesa II to exile in London.",
+                    question = "How did Cohen's deportation decision unintentionally transform Ugandan nationalism and constitutional politics?",
                     options = listOf(
-                        "It dissolved all Ugandan political parties permanently",
-                        "It aroused intense anti-colonial solidarity across Uganda and forced Britain into the 1955 Namirembe constitutional reforms",
-                        "It convinced Ugandans to join Kenya as one colony",
-                        "It ended cotton farming across Buganda"
+                        "It ended all Ugandan political parties permanently",
+                        "It sparked nationwide anti-colonial solidarity, forged demands for democratic representative rule, and led to the 1955 Namirembe Agreement making the Kabaka a constitutional monarch",
+                        "It merged Uganda permanently with Tanganyika",
+                        "It halted cotton and coffee growing across Uganda"
                     ),
                     correctIndex = 1,
-                    explanation = "Deporting the Kabaka alienated moderates, united nationalist sentiment, and led to the 1955 Namirembe Agreement accelerating self-rule."
+                    explanation = "Exiling Muteesa II turned a Baganda grievance into a unifying anti-colonial cause, producing the 1955 Namirembe reforms and accelerating self-government."
                 ),
                 QuizQuestion(
                     id = "his_s3_t1_q2",
-                    scenario = "While organizing a 'Heroes of Independence' exhibition at your school, one group prepares a profile of a lawyer who led the Democratic Party to victory in March 1961 and served as Uganda's first Chief Minister before full independence.",
-                    question = "Which Ugandan nationalist belongs on that poster?",
-                    options = listOf("Ignatius Musaazi", "Benedicto Kiwanuka", "Grace Ibingira", "Apollo Kaggwa"),
+                    scenario = "While designing a Kampala Independence Museum gallery, S3 students compare two pioneer 1950s–1960s nationalist leaders: Leader A co-founded the Uganda National Congress (UNC) in 1952 as Uganda's first mass nationwide party; Leader B led the Democratic Party to victory in March 1961 to become Uganda's first Chief Minister.",
+                    question = "Which pair of historical leaders accurately matches Leader A and Leader B?",
+                    options = listOf(
+                        "Leader A = Apollo Kaggwa; Leader B = Semei Kakungulu",
+                        "Leader A = Ignatius Kangave Musaazi; Leader B = Benedicto Kiwanuka",
+                        "Leader A = Milton Obote; Leader B = Sir Andrew Cohen",
+                        "Leader A = Kabaka Mwanga; Leader B = Nuwa Mbaguta"
+                    ),
                     correctIndex = 1,
-                    explanation = "Benedicto Kiwanuka led DP to win the March 1961 elections and became Uganda's first Chief Minister (internal self-government March 1962)."
+                    explanation = "Ignatius Musaazi pioneered UNC in 1952, while Benedicto Kiwanuka led DP to win the 1961 Legislative Council elections and became first Chief Minister."
                 ),
                 QuizQuestion(
                     id = "his_s3_t1_q3",
-                    scenario = "A retired Ugandan soldier recalls serving with the King's African Rifles in Burma during WWII, watching British soldiers bleed and suffer alongside Indians organizing for independence.",
-                    question = "How did WWII service change veterans' political outlook upon returning to Uganda?",
+                    scenario = "In 1945, Ugandan King's African Rifles (KAR) veterans returning from WWII campaigns in Burma, Egypt, and Madagascar sit under mango trees in Soroti and Masaka recounting how they fought side-by-side with Indian nationalists and witnessed British colonial weaknesses.",
+                    question = "How did WWII veteran experiences and post-war marketing-board price grievances fuel the 1945 and 1949 Uganda protests?",
                     options = listOf(
-                        "They demanded permanent colonial rule",
-                        "It shattered the myth of European invincibility and inspired them to demand freedom and equality at home",
-                        "They refused to join cooperatives",
-                        "They migrated permanently to Europe"
+                        "Veterans demanded longer colonial taxation without elections",
+                        "War exposure shattered the myth of European invincibility while returning farmers protested Asian/colonial ginning monopolies and low fixed cotton prices",
+                        "Veterans banned cooperative societies across Uganda",
+                        "Britain immediately granted Uganda independence in 1945"
                     ),
                     correctIndex = 1,
-                    explanation = "WWII veterans realized colonial powers were neither invincible nor infallible, energizing post-1945 nationalist movements."
+                    explanation = "Politicized veterans allied with frustrated farmers (Bataka/African Farmers Union) in the 1945 and 1949 uprisings demanding ginnery ownership and fair representation."
                 ),
                 QuizQuestion(
                     id = "his_s3_t1_q4",
-                    scenario = "Delegates in London in 1961–1962 face a major dilemma: Buganda demands full federal powers, kingdoms like Bunyoro demand return of Buyaga and Bugangaizi ('Lost Counties'), and nationalists want a united sovereign state.",
-                    question = "Which compromise enabled Independence on 9 October 1962?",
+                    scenario = "At the 1961–1962 Lancaster House Constitutional Conferences in London, negotiators face three colliding demands: Buganda insists on federal autonomy, Bunyoro demands immediate return of Buyaga and Bugangaizi ('Lost Counties'), and national delegates demand a unified sovereign republic-ready state.",
+                    question = "Which constitutional compromise resolved these deadlocks so Independence could proceed on 9 October 1962?",
                     options = listOf(
-                        "Abolishing all kingdoms before 1962",
-                        "The Lancaster House Constitution granting federal/semi-federal statuses and scheduling a post-independence referendum on the Lost Counties",
-                        "Dividing Uganda into four separate countries",
-                        "Postponing independence until 1995"
+                        "Abolishing all Ugandan kingdoms prior to October 1962",
+                        "Granting Buganda federal status (with indirect Lukiiko MPs), Ankole/Bunyoro/Tooro/Busoga semi-federal safeguards, and scheduling a post-independence referendum on the Lost Counties",
+                        "Splitting Uganda into two separate states at Karuma",
+                        "Postponing Ugandan independence until 1975"
                     ),
                     correctIndex = 1,
-                    explanation = "The Lancaster House conferences balanced Buganda's federal status, semi-federal kingdom safeguards, and a future Lost Counties referendum."
+                    explanation = "Lancaster House balanced federal/semi-federal kingdom safeguards with a central Westminster parliament and a binding future referendum over the Lost Counties."
                 ),
                 QuizQuestion(
                     id = "his_s3_t1_q5",
-                    scenario = "In April 1962, DP wins 24 parliamentary seats, UPC wins 37, and Buganda's Lukiiko selects 21 Kabaka Yekka representatives.",
-                    question = "Which political outcome resulted from this seat distribution?",
+                    scenario = "In the decisive April 1962 National Assembly elections, Benedicto Kiwanuka's DP wins 24 seats, Apollo Milton Obote's UPC wins 37 directly elected seats, and Buganda's Lukiiko selects 21 Kabaka Yekka (KY) MPs.",
+                    question = "Which parliamentary coalition formed Uganda's Independence Government on 9 October 1962, and why was that alliance fragile?",
                     options = listOf(
-                        "DP formed a solo majority government",
-                        "UPC and KY formed a coalition government with Apollo Milton Obote as Prime Minister at Independence",
-                        "Sir Andrew Cohen became Prime Minister",
-                        "Uganda delayed elections until 1966"
+                        "DP formed a solo majority government under Kiwanuka",
+                        "UPC and KY formed a 58-seat coalition with Obote as Prime Minister (and Muteesa II later ceremonial President in 1963)—fragile because socialist-republican UPC clashed with royalist federalist KY",
+                        "KY ruled alone with Sir Walter Coutts",
+                        "Elections were cancelled indefinitely until 1967"
                     ),
                     correctIndex = 1,
-                    explanation = "The UPC–KY coalition held 58 seats, making Milton Obote Prime Minister when Uganda gained independence on 9 October 1962."
+                    explanation = "Though ideologically mismatched, the tactical UPC–KY coalition secured parliamentary majority at Independence, later fracturing over the 1964 Lost Counties referendum."
+                ),
+                QuizQuestion(
+                    id = "his_s3_t1_q6",
+                    scenario = "Following the 1949 farmer protests against colonial price controls and Asian-only cotton ginnery monopolies, Ugandan growers formed the Uganda Growers' Cooperative Union and Busoga/Bugisu cooperative societies.",
+                    question = "How did African agricultural cooperatives serve as training grounds for political independence?",
+                    options = listOf(
+                        "They banned Ugandans from growing Arabica coffee",
+                        "They won ginnery ownership reforms under Governor Cohen, pooled rural African economic power, and trained grassroots leaders who entered UNC and UPC/DP",
+                        "They imported cotton lint from Liverpool",
+                        "They collected poll tax exclusively for chiefs"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Cooperatives broke colonial processing monopolies, educated rural farmers in democratic governance, and funded early nationalist mobilization."
+                ),
+                QuizQuestion(
+                    id = "his_s3_t1_q7",
+                    scenario = "Unlike Kenya's Mau Mau armed forest uprising, Uganda achieved sovereign independence in October 1962 largely through constitutional conferences, party mobilization, and boycotts (such as the 1959 Uganda National Movement trade boycott).",
+                    question = "Why did Uganda experience less armed anti-colonial settler war than Kenya, yet still face tough regional negotiations?",
+                    options = listOf(
+                        "Uganda had zero cash crops or taxes",
+                        "Uganda had very few permanent European settlers seizing peasant highlands (remaining a Protectorate with indigenous African smallholder farming), making internal kingdom/federal balance—not white settler land—the main hurdle",
+                        "Britain fought a 10-year guerrilla war across Teso",
+                        "Uganda never joined British rule until 1950"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Without a dominant white settler highland lobby like Kenya's White Highlands, Uganda's decolonization pivoted on constitutional talks balancing Buganda, other kingdoms, and unitary nationalists."
                 )
             )
         ),
@@ -787,68 +989,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s3_t2_q1",
-                    scenario = "Elderly traders in Jinja recall how in 1972 sugar, soap, paraffin, and cooking oil vanished from shelves, factories broke down for lack of spare parts, and people bought basic items secretly at inflated 'magendo' prices.",
-                    question = "Which government policy directly triggered this 1970s economic breakdown?",
+                    scenario = "Elderly factory workers in Jinja remember how after August 1972 sugar, soap, salt, and hoe blades vanished from shelves, textile mills halted without spare parts, and desperate citizens paid tenfold 'magendo' black-market prices.",
+                    question = "Which government decree directly triggered this 1970s industrial and supply-chain collapse?",
                     options = listOf(
-                        "The 1997 Universal Primary Education program",
-                        "Idi Amin's 1972 Economic War expelling skilled Asian industrialists and traders without experienced replacements",
+                        "The 1997 Universal Primary Education reform",
+                        "Idi Amin's 1972 'Economic War' expelling ~60,000–80,000 Asian industrialists and traders and allocating firms to untrained managers",
                         "The 1955 Namirembe Agreement",
-                        "The creation of the East African e-Passport"
+                        "Creation of the East African e-Passport"
                     ),
                     correctIndex = 1,
-                    explanation = "Abruptly expelling ~60,000–80,000 Asians and handing factories to untrained cronies crippled manufacturing, tax revenues, and supply chains."
+                    explanation = "Expelling skilled entrepreneurs, technicians, and taxpayers crippled factories, agriculture processing, and tax revenues, fueling inflation and magendo."
                 ),
                 QuizQuestion(
                     id = "his_s3_t2_q2",
-                    scenario = "During a parliamentary simulation, S3 students compare Uganda's April 1966 'Pigeonhole Constitution'—which MPs were told to accept before even reading it—with the process used between 1989 and 1995.",
-                    question = "Why is the 1995 Constitution regarded as far more participatory and legitimate?",
+                    scenario = "In a History class debate, S3 learners compare the April 1966 'Pigeonhole Constitution'—dropped into MPs' mail boxes to vote on unread under armed guard—with the 1989–1995 constitutional process.",
+                    question = "Why is the 1995 Constitution regarded as far more democratic and enduring than the 1966/1967 documents?",
                     options = listOf(
-                        "It was written secretly by foreign diplomats in London",
-                        "The Odoki Commission gathered views across Uganda's districts and an elected Constituent Assembly publicly debated every article",
+                        "It was drafted privately by colonial governors",
+                        "Justice Benjamin Odoki's Commission collected 25,000+ citizen memoranda across Uganda before a directly elected Constituent Assembly publicly debated and adopted it",
                         "Only army officers were allowed to vote on it",
-                        "It banned all local councils"
+                        "It abolished all local councils and courts"
                     ),
                     correctIndex = 1,
-                    explanation = "Nationwide consultations by the Odoki Commission and debate by an elected Constituent Assembly grounded the 1995 Constitution in popular participation."
+                    explanation = "Broad public consultation under the Odoki Commission and open Constituent Assembly debate anchored the 1995 Constitution in citizen ownership."
                 ),
                 QuizQuestion(
                     id = "his_s3_t2_q3",
-                    scenario = "A cultural minister from a restored Ugandan kingdom asks whether the traditional monarch may endorse a parliamentary candidate and campaign on a political party platform during general elections.",
-                    question = "How does Article 246 of the 1995 Constitution govern this situation?",
+                    scenario = "After Parliament enacted the 1993 Cultural Leaders Statute and Article 246 of the 1995 Constitution restoring Buganda, Bunyoro, Tooro, and Busoga kingdoms, a kingdom minister asks whether the monarch may endorse a political party candidate during national elections.",
+                    question = "How does Article 246 of the 1995 Constitution restrict cultural/traditional leaders?",
                     options = listOf(
-                        "It makes cultural leaders automatic Prime Ministers",
-                        "It prohibits traditional or cultural leaders from joining or participating in partisan politics",
-                        "It abolishes cultural institutions again",
-                        "It orders cultural leaders to run the Electoral Commission"
+                        "It appoints monarchs as regional governors",
+                        "It restores cultural institutions solely for heritage and non-partisan community development while strictly barring them from joining or participating in partisan politics",
+                        "It bans all cultural dances and languages",
+                        "It obliges kings to chair the Electoral Commission"
                     ),
                     correctIndex = 1,
-                    explanation = "Article 246 restored cultural institutions to promote heritage and development while strictly forbidding partisan political activity."
+                    explanation = "Article 246 shields cultural unity by banning traditional leaders from partisan political campaigns or exercising coercive state power."
                 ),
                 QuizQuestion(
                     id = "his_s3_t2_q4",
-                    scenario = "In 1964, voters in Buyaga and Bugangaizi voted overwhelmingly in a constitutional referendum to leave Buganda and rejoin Bunyoro, triggering fierce political tension inside the ruling coalition.",
-                    question = "What political chain reaction followed the 1964 Lost Counties referendum and the 1966 crisis?",
+                    scenario = "In November 1964, voters in Buyaga and Bugangaizi overwhelmingly chose in a referendum to return from Buganda to Bunyoro. Soon afterward, Gold Scandal allegations rocked Parliament, five cabinet ministers were arrested in 1966, and federal troops stormed Mengo Lubiri.",
+                    question = "What constitutional transformation resulted directly from this 1964–1967 escalation?",
                     options = listOf(
-                        "Buganda and Bunyoro merged into one federal state",
-                        "The UPC–KY alliance collapsed, troops stormed Mengo in 1966, and the 1967 Republican Constitution abolished kingdoms",
-                        "Uganda returned to British rule",
-                        "Idi Amin restored Buganda's monarchy in 1966"
+                        "Uganda formed a loose five-kingdom confederation",
+                        "The UPC–KY alliance fractured, the 1962 Constitution was abrogated, and the 1967 Republican Constitution abolished all kingdoms and centralized presidential power",
+                        "Britain re-colonized Uganda peacefully",
+                        "Milton Obote resigned in favor of Kabaka Muteesa II"
                     ),
                     correctIndex = 1,
-                    explanation = "The referendum fractured UPC–KY trust, culminating in the 1966 Mengo Crisis and the 1967 abolition of Uganda's kingdoms."
+                    explanation = "The Lost Counties rift destroyed the UPC–KY coalition, culminating in the 1966 Mengo Crisis and the unitary 1967 Republican Constitution."
                 ),
                 QuizQuestion(
                     id = "his_s3_t2_q5",
-                    scenario = "A young female graduate with a visual impairment wants to compete for a leadership seat representing marginalized groups under Uganda's post-1995 parliamentary framework.",
-                    question = "Which constitutional principle explicitly secures seats in Uganda's Parliament for women, youth, workers, and PWDs?",
+                    scenario = "A university graduate who uses a wheelchair wants to advocate in Uganda's Parliament for accessible school ramps and assistive technology alongside women and youth representatives.",
+                    question = "Which specific constitutional mechanism introduced in 1995 guarantees parliamentary voice for historically marginalized groups?",
                     options = listOf(
-                        "Indirect Rule",
-                        "Affirmative Action representation",
-                        "Tied Foreign Aid",
-                        "Single-party military decree"
+                        "Colonial Indirect Rule",
+                        "Affirmative Action representation reserving special parliamentary and LC seats for Women, Youth, Workers, and Persons with Disabilities",
+                        "Property-based voting restrictions",
+                        "Military decrees"
                     ),
                     correctIndex = 1,
-                    explanation = "The 1995 Constitution embeds affirmative action seats for Women, Youth, Workers, Persons with Disabilities, and Older Persons."
+                    explanation = "Uganda's 1995 Constitution embedded affirmative action quotas to guarantee representation for women, youth, workers, and PWDs."
+                ),
+                QuizQuestion(
+                    id = "his_s3_t2_q6",
+                    scenario = "Between April 1979 (after UNLF and Tanzanian TPDF forces toppled Amin) and January 1986, Uganda cycled rapidly through Yusuf Lule (68 days), Godfrey Binaisa, the Military Commission, Obote II (1980–85), and Tito Okello—while civil war raged in the Luwero Triangle.",
+                    question = "What underlying institutional failure caused such destructive political instability across 1979–1986?",
+                    options = listOf(
+                        "Excessive independence of the judiciary and Electoral Commission",
+                        "Politicization of the military, disputed 1980 electoral processes, and absence of respected constitutional mechanisms for peaceful power transfer",
+                        "Too many secondary schools in Luwero",
+                        "Returning expropriated Asian properties too early"
+                    ),
+                    correctIndex = 1,
+                    explanation = "When factions lacked trust in impartial elections and neutral security institutions, political disputes repeatedly turned into coups and armed insurgency."
+                ),
+                QuizQuestion(
+                    id = "his_s3_t2_q7",
+                    scenario = "In the 1990s, Uganda's government returned confiscated properties to returning Asian families, abolished fixed crop price controls, privatized loss-making parastatals, and launched Universal Primary Education (UPE, 1997).",
+                    question = "What combined economic and social effects did these post-1986 recovery reforms achieve?",
+                    options = listOf(
+                        "Hyperinflation tripled and primary enrollment fell by half",
+                        "Investor confidence and tax revenues rebounded, consumer goods returned to open shops, and primary school enrollment surged dramatically under UPE",
+                        "Coffee and tea factories were shut permanently",
+                        "Uganda abandoned all international trade"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Returning expropriated properties and liberalizing trade revived production and revenue, funding expanded public education (UPE 1997 / USE 2007)."
                 )
             )
         ),
@@ -895,68 +1123,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s3_t3_q1",
-                    scenario = "A Ugandan dairy processor in Mbarara exports packed milk across Kenya's border free of import duties, yet Kenyan county inspectors hold the trucks for six days demanding duplicate lab certificates already issued by UNBS.",
-                    question = "How do EAC trade economists classify the extra inspection delay hurting this Ugandan exporter?",
+                    scenario = "A Mbarara dairy cooperative ships UHT milk into Kenya at 0% customs duty under the EAC Customs Union, yet border county inspectors hold its refrigerated trucks for six days demanding duplicate lab fees despite valid UNBS certificates.",
+                    question = "How do regional economists classify this regulatory obstacle, and which EAC institution resolves such trade disputes?",
                     options = listOf(
-                        "A Monetary Union benefit",
-                        "A Non-Tariff Barrier (NTB) undermining the EAC Common Market",
-                        "An AfCFTA tariff reduction",
+                        "A Monetary Union benefit handled by UNESCO",
+                        "A Non-Tariff Barrier (NTB) violating the EAC Common Market/Customs Union—appealable through EAC ministerial committees and the East African Court of Justice",
+                        "An AfCFTA tariff increase imposed by UNRA",
                         "A One-Stop Border Post improvement"
                     ),
                     correctIndex = 1,
-                    explanation = "Non-tariff barriers—such as duplicate standards tests, sudden bans, or roadblocks—restrict trade even when customs tariffs are 0%."
+                    explanation = "Duplicate testing, sudden import bans, and extra roadblocks act as Non-Tariff Barriers eroding zero-tariff EAC trade integration."
                 ),
                 QuizQuestion(
                     id = "his_s3_t3_q2",
-                    scenario = "In 1977, East African Airways planes are grounded, shared railway operations split, and border gates between Kenya and Tanzania shut amid accusations that Nairobi hosted most regional factories while Kampala and Dar es Salaam leaders clashed.",
-                    question = "Which combination of factors best explains the collapse of the 1967 East African Community?",
+                    scenario = "In 1977, East African Airways grounds its fleet, shared railway assets split bitterly, and Kenya closes its border with Tanzania after years of tension over where regional factories locate and sharp personal rivalry between Kampala and Dar es Salaam.",
+                    question = "Which combined factors caused the collapse of the original 1967 East African Community?",
                     options = listOf(
-                        "Adoption of the East African e-Passport",
-                        "Perceived unequal sharing of industrial benefits, ideological divergence (capitalism vs Ujamaa), and Idi Amin–Julius Nyerere hostility",
-                        "Joining of Somalia and DRC",
-                        "Over-funding of the East African Legislative Assembly"
+                        "Introduction of the East African e-Passport",
+                        "Perceived unequal industrial gains favoring Kenya, capitalist vs Ujamaa socialist ideological rivalry, and Idi Amin–Julius Nyerere political hostility",
+                        "Admission of DRC and Somalia in 1976",
+                        "Excessive funding of the East African Legislative Assembly"
                     ),
                     correctIndex = 1,
-                    explanation = "Uneven industrial gains, ideological clashes, and Amin–Nyerere political tensions fractured the original EAC in 1977."
+                    explanation = "Asymmetric industrial concentration, Cold War ideological differences, and Amin–Nyerere antagonism fractured the first EAC in 1977."
                 ),
                 QuizQuestion(
                     id = "his_s3_t3_q3",
-                    scenario = "While reviewing why the OAU was replaced in 2002, S3 learners read case studies showing the OAU stood helpless during brutal civil conflicts in the 1970s–1990s because its Charter banned intervening inside sovereign states.",
-                    question = "Which crucial reform did the African Union (AU) Constitutive Act introduce to address this weakness?",
+                    scenario = "Evaluating why Africa dissolved the Organization of African Unity (OAU, 1963) in 2002, S3 students note that while the OAU Liberation Committee helped end colonialism and apartheid, its Charter forbade interfering in internal crises like the 1994 Rwandan Genocide.",
+                    question = "Which decisive shift in Article 4(h) of the African Union (AU) Constitutive Act fixed that OAU weakness?",
                     options = listOf(
-                        "Banning peacekeeping forces across Africa",
-                        "The right of the AU to intervene in a member state in grave circumstances such as genocide and war crimes ('non-indifference')",
-                        "Moving AU headquarters to London",
-                        "Ending all diplomatic talks with Europe"
+                        "Banning all African peacekeeping missions",
+                        "Replacing strict non-interference with 'non-indifference'—granting the AU authority to intervene in a member state during genocide, war crimes, and crimes against humanity",
+                        "Moving AU headquarters out of Addis Ababa to London",
+                        "Disbanding the African Peace and Security Council"
                     ),
                     correctIndex = 1,
-                    explanation = "Article 4(h) of the AU Constitutive Act shifted Africa from OAU's non-interference to 'non-indifference' regarding genocide and crimes against humanity."
+                    explanation = "While honoring OAU's decolonization legacy, the AU added Peace & Security intervention powers to prevent mass atrocities."
                 ),
                 QuizQuestion(
                     id = "his_s3_t3_q4",
-                    scenario = "Before 2016, maize traders crossing from Tororo into Kenya queued twice—first for Ugandan customs and immigration, then kilometers away for Kenyan clearance—often taking three days.",
-                    question = "Which EAC infrastructure reform at Malaba and Busia cut clearance times to hours?",
+                    scenario = "Previously, maize trucks crossing from Tororo into Kenya queued twice at separate national customs compounds miles apart—losing 2–3 days and spoiling perishable cargo; today officers from both states sit side-by-side in one terminal.",
+                    question = "What EAC trade-facilitation facility cut Malaba, Busia, and Mutukula border delays so sharply?",
                     options = listOf(
-                        "Closure of rural feeder roads",
-                        "Establishment of joint One-Stop Border Posts (OSBPs)",
-                        "Replacing shillings with gold bars",
-                        "Banning cross-border trucking"
+                        "Abolishing all cross-border roads",
+                        "Joint One-Stop Border Posts (OSBPs) integrated with the Single Customs Territory",
+                        "Replacing bank transfers with barter trade",
+                        "Mandatory 30-day truck quarantine"
                     ),
                     correctIndex = 1,
-                    explanation = "OSBPs house Ugandan and Kenyan customs, immigration, and standards teams under one roof for single-stop clearance."
+                    explanation = "OSBPs house Uganda and neighboring customs, immigration, and standards agencies in one shared complex for single-stop clearance."
                 ),
                 QuizQuestion(
                     id = "his_s3_t3_q5",
-                    scenario = "A Ugandan software engineer is hired by a firm in Kigali and enters Rwanda using her blue East African e-Passport without paying for a work visa under regional labor protocols.",
-                    question = "Which pillar of the revived EAC integration framework makes this cross-border employment legal?",
+                    scenario = "A Ugandan software engineer hired by a fintech firm in Kigali travels through Gatuna using her blue East African e-Passport and receives a zero-fee partner-state work permit, while Uganda and Rwanda also debate a future single currency.",
+                    question = "Which EAC integration pillar currently enables her free labor mobility, and which step still lies ahead on the C-C-M-P ladder?",
                     options = listOf(
-                        "The EAC Common Market Protocol (2010)",
-                        "The 1945 Manchester Declaration",
-                        "The 1900 Buganda Agreement",
-                        "The League of Nations Mandate"
+                        "She is using Political Federation; Customs Union lies ahead",
+                        "She is exercising the 2010 Common Market Protocol; the single currency Monetary Union and Political Federation still lie ahead",
+                        "She relies on the 1945 Manchester Congress",
+                        "She relies on the 1900 Buganda Agreement"
                     ),
-                    correctIndex = 0,
-                    explanation = "The EAC Common Market Protocol guarantees free movement of labor, persons, services, and capital across partner states."
+                    correctIndex = 1,
+                    explanation = "EAC's four stages run Customs Union (2005) -> Common Market (2010, labor/goods mobility) -> Monetary Union -> Political Federation."
+                ),
+                QuizQuestion(
+                    id = "his_s3_t3_q6",
+                    scenario = "At the 1945 Fifth Pan-African Congress in Manchester, delegates including Kwame Nkrumah (Ghana) and Jomo Kenyatta (Kenya) shifted away from polite petitions for mild colonial reforms toward mass strikes, boycotts, and immediate independence.",
+                    question = "How did the 1945 Manchester Congress differ from earlier 1900–1927 Pan-African gatherings led by diaspora intellectuals?",
+                    options = listOf(
+                        "It asked European empires to rule Africa for another century",
+                        "Continental African leaders took charge, uniting trade unions, farmers, and students behind uncompromising immediate decolonization",
+                        "It opposed universal adult suffrage",
+                        "It excluded West and East African delegates"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Manchester 1945 localized Pan-Africanism inside Africa, mobilizing grassroots workers and youth for direct independence struggles."
+                ),
+                QuizQuestion(
+                    id = "his_s3_t3_q7",
+                    scenario = "Currently, African countries conduct only ~15% of their total trade with one another compared to >60% inside Europe, partly because colonial railways ran strictly from mines to seaports rather than linking neighboring African cities.",
+                    question = "How does the African Continental Free Trade Area (AfCFTA) aim to fix this post-colonial trade bottleneck?",
+                    options = listOf(
+                        "By raising tariffs to 50% between neighboring African capitals",
+                        "By progressively eliminating intra-African tariffs across 50+ states while investing in cross-border corridors, digital payments, and regional value chains",
+                        "By exporting only raw unprocessed minerals to Europe",
+                        "By dissolving the East African Community"
+                    ),
+                    correctIndex = 1,
+                    explanation = "AfCFTA creates the world's largest free-trade area by country count, incentivizing cross-border infrastructure and intra-African manufacturing."
                 )
             )
         ),
@@ -1004,63 +1258,89 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s4_t1_q1",
-                    scenario = "In 1919, delegates in Paris strip defeated Germany of its overseas territories. Tanganyika is placed under British oversight with annual reporting duties to an international body in Geneva, while Ruanda-Urundi goes to Belgium.",
-                    question = "Under which international legal arrangement was Tanganyika administered after WWI?",
+                    scenario = "Following the 1919 Treaty of Versailles, defeated Germany forfeits all African colonies. Former German East Africa is divided: Tanganyika passes to British oversight with mandatory annual reports to Geneva, while Ruanda-Urundi goes to Belgium.",
+                    question = "Under which specific international legal arrangement did Britain govern Tanganyika between the two World Wars?",
                     options = listOf(
                         "An EAC Common Market Protocol",
-                        "A League of Nations Mandate",
+                        "A League of Nations Mandate (Class B Mandate)",
                         "The 1900 Buganda Agreement",
-                        "The Non-Aligned Movement"
+                        "The Non-Aligned Movement Charter"
                     ),
                     correctIndex = 1,
-                    explanation = "Under the 1919 Treaty of Versailles, former German East Africa became Tanganyika under a League of Nations Mandate entrusted to Britain."
+                    explanation = "Under Versailles (1919), German colonies became League of Nations Mandates requiring administering powers to report on welfare and non-fortification."
                 ),
                 QuizQuestion(
                     id = "his_s4_t1_q2",
-                    scenario = "In the 1970s, rival superpowers ship weapons to opposing regimes in the Horn of Africa and Southern Africa, pressuring newly independent African presidents to host foreign military bases in return for loans.",
-                    question = "Which Cold War strategy did African leaders adopt following the 1955 Bandung and 1961 Belgrade meetings to safeguard independence?",
+                    scenario = "During the 1970s Cold War, both Washington and Moscow rush weapons and conditional loans into the Horn of Africa and Southern Africa, pressuring young African presidents to sign exclusive military-base pacts against the rival superpower.",
+                    question = "Which collective foreign-policy doctrine traced to 1955 Bandung and 1961 Belgrade allowed African states to resist bloc domination?",
                     options = listOf(
                         "Joining the Warsaw Pact permanently",
-                        "Non-Alignment (joining the Non-Aligned Movement)",
-                        "Re-joining the British Empire",
-                        "Abolishing the Organization of African Unity"
+                        "Positive Non-Alignment through the Non-Aligned Movement (NAM)",
+                        "Requesting immediate return to British colonial rule",
+                        "Dissolving the Organization of African Unity"
                     ),
                     correctIndex = 1,
-                    explanation = "The Non-Aligned Movement allowed African states to cooperate economically with both blocs while guarding political sovereignty."
+                    explanation = "NAM protected post-colonial sovereignty by engaging both capitalist and socialist nations without joining military alliances."
                 ),
                 QuizQuestion(
                     id = "his_s4_t1_q3",
-                    scenario = "Following sudden fire damage at Kampala's historic Kasubi Royal Tombs, Ugandan heritage officials collaborate with an international agency specializing in safeguarding World Heritage sites, science, and education.",
-                    question = "Which United Nations specialized agency leads this cultural heritage restoration partnership?",
-                    options = listOf("WHO", "UNESCO", "IMF", "NATO"),
+                    scenario = "After fire damages Kampala's historic Kasubi Royal Tombs, Ugandan heritage architects partner with an international UN body to restore traditional barkcloth-and-reed architecture and preserve World Heritage conservation records.",
+                    question = "Which UN specialized agency coordinates global World Heritage Sites, science, and education partnerships?",
+                    options = listOf("WHO", "UNESCO", "IMF", "WTO"),
                     correctIndex = 1,
-                    explanation = "UNESCO (UN Educational, Scientific and Cultural Organization) safeguards listed World Heritage Sites such as Kasubi Tombs."
+                    explanation = "UNESCO safeguards designated World Heritage monuments globally, including Kasubi Tombs, Bwindi, and Rwenzori Mountains National Park."
                 ),
                 QuizQuestion(
                     id = "his_s4_t1_q4",
-                    scenario = "A delegation of foreign diplomats visits Bidi Bidi Settlement in Yumbe District and marvels that refugees from South Sudan receive small farming plots, freedom of movement, and shared Ugandan primary schools rather than closed detention camps.",
-                    question = "Which national law and UN partner underpin Uganda's progressive refugee-hosting model?",
+                    scenario = "A European delegation touring Bidi Bidi (Yumbe) and Nakivale (Isingiro) notes that refugees from South Sudan and DRC receive arable land plots, free movement, right to work, and integration into local Ugandan public schools.",
+                    question = "Which Ugandan statute and pair of UN agencies anchor this progressive self-reliance refugee response?",
                     options = listOf(
                         "The 1900 Crown Land Ordinance and IBEACo",
-                        "Uganda's Refugee Act (2006) implemented with UNHCR and WFP",
+                        "Uganda's Refugee Act (2006) partnered with UNHCR and the World Food Programme (WFP)",
                         "The 1967 Constitution and League of Nations",
-                        "The Berlin Conference Act"
+                        "The 1884 Berlin Act"
                     ),
                     correctIndex = 1,
-                    explanation = "Uganda's 2006 Refugee Act and Settlement Transformative Agenda partner with UNHCR and WFP to promote refugee self-reliance."
+                    explanation = "Uganda's 2006 Refugee Act grants movement and livelihood rights, operationalized alongside UNHCR shelter/protection and WFP food support."
                 ),
                 QuizQuestion(
                     id = "his_s4_t1_q5",
-                    scenario = "Even when fourteen of fifteen UN Security Council members vote for an urgent resolution to halt a brutal foreign invasion, a single permanent member casts a 'No' vote and stops the resolution from taking legal effect.",
-                    question = "Which structural criticism of the United Nations does this scenario expose?",
+                    scenario = "During an emergency UN crisis session over an armed cross-border invasion, fourteen of fifteen Security Council members vote for decisive intervention—yet one permanent member casts a single 'No' vote, instantly blocking the binding resolution.",
+                    question = "Which structural flaw of the 1945 UN Charter explains this deadlock, and why do African leaders demand Security Council reform?",
                     options = listOf(
-                        "African countries hold too many permanent seats",
-                        "The veto power held by the five permanent Security Council members (USA, UK, France, Russia, China) can paralyze collective action",
-                        "The General Assembly controls all armies",
-                        "WHO refuses to cooperate with UNICEF"
+                        "African countries hold too many permanent veto seats",
+                        "The P5 veto power (USA, UK, France, Russia, China) lets any one permanent member paralyze enforcement, while Africa lacks a permanent seat despite hosting most peacekeeping missions",
+                        "The General Assembly forbids peace resolutions",
+                        "WHO refuses to cooperate with the Secretary-General"
                     ),
                     correctIndex = 1,
-                    explanation = "P5 veto power in the UN Security Council often blocks decisive intervention whenever major powers' interests clash."
+                    explanation = "P5 veto power stalls action whenever major powers clash, fueling Africa's Ezulwini Consensus demand for permanent Security Council seats."
+                ),
+                QuizQuestion(
+                    id = "his_s4_t1_q6",
+                    scenario = "In 1941, British Prime Minister Winston Churchill and U.S. President Franklin Roosevelt sign the Atlantic Charter declaring 'the right of all peoples to choose the form of government under which they will live'—only for Churchill to claim later it applied to Nazi-occupied Europe, not colonies.",
+                    question = "How did African nationalist leaders in Uganda and across the continent turn the 1941 Atlantic Charter against colonialism?",
+                    options = listOf(
+                        "They agreed Africans were excluded from Clause 3",
+                        "They cited the Charter's universal anti-tyranny language alongside WWII KAR sacrifices to prove British hypocrisy and mobilize UN/global support for independence",
+                        "They burned all copies of the Charter",
+                        "They asked Axis powers to colonize East Africa"
+                    ),
+                    correctIndex = 1,
+                    explanation = "African intellectuals seized upon the Atlantic Charter's self-determination promise to challenge colonial legitimacy globally after 1945."
+                ),
+                QuizQuestion(
+                    id = "his_s4_t1_q7",
+                    scenario = "During WWI (1914–1918), over 150,000 East Africans—including thousands of Ugandan Carrier Corps porters—hauling heavy ammunition on foot across swampy Tanganyika suffered higher death rates from dysentery, malaria, and exhaustion than from bullets.",
+                    question = "What profound socio-economic consequences did WWI Carrier Corps mobilization inflict on rural Uganda?",
+                    options = listOf(
+                        "Rural homesteads instantly gained motorized tractors",
+                        "Severe loss of able-bodied young male farm labor caused food shortages, family hardship, and spread epidemic diseases (like the 1918 influenza) along returning routes",
+                        "Britain canceled all poll taxes in 1918",
+                        "Buganda gained coastal ports on the Indian Ocean"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Forced wartime conscription disrupted peasant farming, left high mortality from disease, and strained colonial societies even far from European trenches."
                 )
             )
         ),
@@ -1107,63 +1387,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s4_t2_q1",
-                    scenario = "Two clans in Kitgum have avoided each other for years following an accidental death during a land quarrel. Both clan elders wish to rebuild long-term neighborly trust through truth-telling and agreed compensation rather than lifelong prison hostility.",
-                    question = "Which traditional Ugandan reconciliation process fits their community goal?",
+                    scenario = "Two neighboring clans in Kitgum have shunned each other for years after an accidental death during a land dispute. Rather than prolonged prison hostility that leaves families bitter, elders convene both sides to confess full truth, agree cattle compensation ('culu kwor'), and share a cup together.",
+                    question = "Which traditional Acholi restorative justice mechanism restores social harmony here, and how does it differ from purely punitive jail?",
                     options = listOf(
                         "Passing a new District Tax Ordinance",
-                        "Mato Oput restorative justice (truth, compensation, and sharing the bitter herb)",
+                        "Mato Oput restorative justice—centering on truth-telling, symbolic compensation, and drinking bitter oput root to heal clan relationships rather than retributive isolation alone",
                         "Unilateral military siege",
-                        "Private commercial arbitration"
+                        "Secret commercial arbitration"
                     ),
                     correctIndex = 1,
-                    explanation = "Mato Oput centers on truth acknowledgment, compensation ('culu kwor'), and ceremonial reconciliation to heal broken community ties."
+                    explanation = "Mato Oput prioritizes community healing, restitution, and reconciliation so broken neighborly ties mend durably."
                 ),
                 QuizQuestion(
                     id = "his_s4_t2_q2",
-                    scenario = "A school supplier and the Board of Governors fail to agree on a delayed classroom roof contract. Both sign an agreement inviting a retired construction engineer to examine invoices and issue a final decision that both MUST obey.",
-                    question = "Which dispute-resolution method have the school and supplier chosen?",
-                    options = listOf("Direct Negotiation", "Mediation", "Arbitration", "Vigilantism"),
-                    correctIndex = 2,
-                    explanation = "Unlike a mediator, an arbitrator listens to evidence and delivers a binding ruling that both sides agreed in advance to accept."
+                    scenario = "After a classroom construction firm delays roofing by four months, the School Board and contractor fail to reach a voluntary compromise. Both sign a formal clause inviting a neutral retired structural engineer to hear invoices and issue a decision that both are legally bound to obey.",
+                    question = "How does this third-party process (Arbitration) differ from Mediation?",
+                    options = listOf(
+                        "Arbitration has no third party",
+                        "Unlike a mediator who facilitates voluntary compromise, an arbitrator hears evidence and delivers a binding award enforceable against both parties",
+                        "Mediation always sends contractors to prison",
+                        "Arbitration forbids looking at contracts"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Mediation empowers disputants to craft a voluntary deal; arbitration empowers an agreed third party to hand down a binding ruling."
                 ),
                 QuizQuestion(
                     id = "his_s4_t2_q3",
-                    scenario = "A sub-county accountant quietly adds twelve non-existent 'ghost teachers' to the monthly payroll and pockets their salaries while genuine classrooms lack chalk and textbooks.",
-                    question = "Which Ugandan constitutional institution should receive the whistleblower's report to prosecute this abuse of public office?",
+                    scenario = "An audit reveals a sub-county official secretly inserted 12 non-existent 'ghost teachers' onto the payroll and split procurement kickbacks ('10%') with a road contractor whose culverts collapsed after two rains.",
+                    question = "Which constitutional accountability bodies in Uganda investigate abuse of office, audit public funds, and prosecute procurement theft?",
                     options = listOf(
-                        "Uganda National Examinations Board (UNEB)",
-                        "Inspectorate of Government (IGG) / Anti-Corruption Division",
-                        "National Environment Management Authority (NEMA)",
-                        "Uganda Registration Services Bureau (URSB)"
+                        "UNEB and URSB",
+                        "Inspectorate of Government (IGG), Office of the Auditor General, PPDA, and the Anti-Corruption Division of the High Court",
+                        "NEMA and Uganda Wildlife Authority",
+                        "Civil Aviation Authority"
                     ),
                     correctIndex = 1,
-                    explanation = "The Inspectorate of Government (IGG) investigates and prosecutes corruption, ghost workers, and Leadership Code breaches."
+                    explanation = "Uganda's Constitution and Leadership Code empower the IGG, Auditor General, PPDA, and Anti-Corruption Court to expose and prosecute graft."
                 ),
                 QuizQuestion(
                     id = "his_s4_t2_q4",
-                    scenario = "During a national assembly, a primary school choir asks why the Crested Crane at the center of Uganda's flag stands on one leg with the other raised.",
-                    question = "What official national meaning does the raised leg communicate?",
+                    scenario = "Preparing for Uganda's 9 October Independence Day parade, S4 learners examine the national symbols: the Crested Crane standing on one leg on the Flag's black-yellow-red stripes, and the Coffee, Cotton, Kob, Sun, and Nile on the Coat of Arms.",
+                    question = "What do the raised crane leg, black-yellow-red bands, and agricultural border symbols collectively signify?",
                     options = listOf(
-                        "Uganda depends on military conquest",
-                        "Uganda is not stationary—it is a gentle, peaceful nation moving steadily forward in progress",
-                        "Uganda has six major rivers",
-                        "Uganda experiences six months of winter"
+                        "Conquest and endless winter",
+                        "A gentle peaceful nation moving forward (raised crane leg), African people/abundant sunshine/African brotherhood (flag colours), and agricultural wealth watered by Nile/Victoria (Coat of Arms)",
+                        "Six political parties and foreign aid",
+                        "Banning all export farming"
                     ),
                     correctIndex = 1,
-                    explanation = "The Crested Crane's raised leg symbolizes a gentle nation moving forward steadily in development."
+                    explanation = "Uganda's Flag and Coat of Arms celebrate African identity, sunshine, brotherhood, peaceful progress, rich wildlife, and agrarian strength."
                 ),
                 QuizQuestion(
                     id = "his_s4_t2_q5",
-                    scenario = "After cattle raids flare up between neighboring communities in Karamoja, elders convene under sacred trees in an Akiriket assembly alongside local LC leaders to identify perpetrators, return stolen animals, and negotiate grazing corridors.",
-                    question = "Why is pairing traditional elder assemblies with local government security more effective than force alone?",
+                    scenario = "After cattle rustling erupts between neighboring grazing corridors in Karamoja, local officials pair Akiriket elder assemblies under sacred trees with LC peace committees and UPDF community-policing patrols.",
+                    question = "Why does combining traditional Akiriket elder mediation with state policing build deeper peace than force alone?",
                     options = listOf(
-                        "Because traditional assemblies ignore stolen cattle",
-                        "It combines local moral legitimacy and root-cause grazing agreements with state law enforcement",
-                        "It bans all livestock keeping",
-                        "It removes the need for water points"
+                        "Elders encourage midnight raids",
+                        "Elder assemblies wield local moral authority to name raiders, return stolen cattle, and negotiate dry-season grazing access backed by lawful state security",
+                        "It abolishes all livestock keeping",
+                        "It removes boreholes from pastures"
                     ),
                     correctIndex = 1,
-                    explanation = "Sustainable peacebuilding pairs elder legitimacy and resource-sharing agreements with lawful state protection and livelihoods."
+                    explanation = "Pairing traditional legitimacy and resource-sharing diplomacy with fair law enforcement tackles both immediate theft and root drought pressures."
+                ),
+                QuizQuestion(
+                    id = "his_s4_t2_q6",
+                    scenario = "Two secondary schools argue fiercely over an inter-school football replay: captains sit down face-to-face over soda with zero outsiders, listen calmly to match logs, and agree on a neutral replay date.",
+                    question = "Which peaceful conflict-resolution method did the two school captains use, and why did it preserve friendship?",
+                    options = listOf(
+                        "Adjudication in the Supreme Court",
+                        "Direct Negotiation—saving cost, time, and pride because both parties owned the win-win solution voluntarily",
+                        "Hostile boycotts",
+                        "Mob intimidation"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Negotiation relies on direct respectful communication between parties to craft mutually acceptable terms quickly."
+                ),
+                QuizQuestion(
+                    id = "his_s4_t2_q7",
+                    scenario = "While a student club celebrates Independence Day wearing national colors, one prefect regularly dumps plastic bottles into school storm drains, steals library pages, and whispers ethnic slurs against new S1 students.",
+                    question = "Why does true Ugandan patriotism reject that prefect's behavior?",
+                    options = listOf(
+                        "Patriotism applies only to soldiers",
+                        "Genuine patriotism means ethical citizenship—protecting shared public infrastructure, guarding nature, upholding integrity, and treating every Ugandan across ethnicities with dignity",
+                        "Wearing flag badges excuses vandalism",
+                        "Patriotism forbids planting trees"
+                    ),
+                    correctIndex = 1,
+                    explanation = "True patriotism translates national pride into daily honesty, environmental care, tax integrity, and inter-ethnic solidarity."
                 )
             )
         ),
@@ -1210,68 +1521,94 @@ object HistoryData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "his_s4_t3_q1",
-                    scenario = "A donor country offers Uganda a $100 million water-project loan at market interest, on strict condition that all pipes, pumps, and senior engineers must be imported from the donor's own companies.",
-                    question = "Which concept and economic risk best describe this loan condition?",
+                    scenario = "A foreign lender offers Uganda a $120 million highway loan at commercial interest on strict condition that all asphalt, bulldozers, steel bridges, and lead engineers must be procured exclusively from companies based in the donor country.",
+                    question = "What economic trap does this 'Tied Aid' condition create for a developing nation?",
                     options = listOf(
-                        "Value addition creating local factory jobs",
-                        "Tied aid, which recycles loan funds back to donor firms while leaving Uganda with full debt-repayment obligations",
-                        "Non-Aligned grant support",
-                        "Common External Tariff protection"
+                        "It transfers maximum factory technology to local SMEs",
+                        "Most borrowed capital flows immediately back to donor-country suppliers rather than building Ugandan industrial jobs, while Uganda still repays full principal and interest",
+                        "It converts loans automatically into non-repayable grants",
+                        "It eliminates Uganda's external debt service ratio"
                     ),
                     correctIndex = 1,
-                    explanation = "Tied aid restricts local procurement, transferring much of the loan capital back to donor industries while the borrower repays principal plus interest."
+                    explanation = "Tied aid inflates procurement costs and denies local contractors contracts, reducing domestic multiplier gains while leaving full debt obligations."
                 ),
                 QuizQuestion(
                     id = "his_s4_t3_q2",
-                    scenario = "A youth cooperative in Mbale stops selling raw unprocessed Arabica parchment to middlemen at UGX 7,500/kg; instead, they hull, roast, grind, and pack certified branded coffee sold regionally at UGX 35,000/kg.",
-                    question = "How does this cooperative's shift support Uganda Vision 2040?",
+                    scenario = "Previously, a cooperative in Mbale sold raw green Arabica beans abroad at $3/kg while European buyers roasted and sold packaged bags for $20/kg. After installing solar dryers, roasters, and UNBS-certified packaging, the cooperative exports finished branded Ugandan coffee across East Africa at $11/kg.",
+                    question = "How does this cooperative's strategy advance Uganda Vision 2040?",
                     options = listOf(
-                        "It promotes brain drain",
-                        "It applies agro-industrial value addition to raise export earnings and create local non-farm jobs",
-                        "It relies on tied humanitarian relief",
-                        "It abandons quality standards"
+                        "It promotes medical brain drain",
+                        "It executes agro-industrial value addition—capturing higher foreign exchange, industrial jobs, and peasant-to-modern transformation",
+                        "It depends on emergency food relief",
+                        "It abandons regional EAC markets"
                     ),
                     correctIndex = 1,
-                    explanation = "Processing raw crops locally captures industrial profit margins, builds technical skills, and drives Vision 2040 agro-industrialization."
+                    explanation = "Agro-processing retains processing profits and factory employment inside Uganda, directly fulfilling Vision 2040 transformation goals."
                 ),
                 QuizQuestion(
                     id = "his_s4_t3_q3",
-                    scenario = "Out of 150 medical doctors trained at Ugandan public universities over two years, nearly half relocate to hospitals in Europe and North America seeking higher salaries and better lab equipment.",
-                    question = "Which challenge of globalization is Uganda experiencing here, and how can government best respond?",
+                    scenario = "Over three years, nearly half of a Ugandan public university's newly graduated specialist nurses and doctors emigrate to hospitals in Europe and the Middle East seeking higher wages and modern diagnostic equipment.",
+                    question = "Which globalization challenge does this trend illustrate, and what balanced domestic policy best slows it?",
                     options = listOf(
-                        "Tied aid; respond by closing medical schools",
-                        "Brain drain; respond by improving local pay, hospital equipment, and specialist career paths",
-                        "Tariff barriers; respond by banning passports",
-                        "Decentralization; respond by cutting health budgets"
+                        "Tied aid; respond by closing nursing schools",
+                        "Brain Drain; respond by improving domestic health-worker pay, upgrading regional hospital equipment, and offering career/research incentives",
+                        "Cultural imperialism; ban foreign languages",
+                        "Tariff walls; confiscate citizens' passports"
                     ),
                     correctIndex = 1,
-                    explanation = "Brain drain drains public investment in training; retaining specialists requires better working conditions, fair pay, and research facilities."
+                    explanation = "Brain drain exports publicly subsidized human capital; retaining professionals requires competitive conditions, equipment, and career growth at home."
                 ),
                 QuizQuestion(
                     id = "his_s4_t3_q4",
-                    scenario = "Local tailors and shoe makers in Kampala complain that cheap imported second-hand clothes and low-cost imports undercut their workshops, even though Uganda's 'Buy Uganda Build Uganda' (BUBU) policy encourages buying local.",
-                    question = "Which practical combination helps Ugandan infant industries compete sustainably under globalization?",
+                    scenario = "Kampala garment cooperatives struggle against ultra-cheap subsidized foreign imports despite Uganda's 'Buy Uganda Build Uganda' (BUBU) policy, citing costly electricity tariffs and inconsistent seam finishing.",
+                    question = "Which comprehensive industrial strategy equips Ugandan manufacturers to win buyers under globalization?",
                     options = listOf(
-                        "Lowering product quality and raising power tariffs",
-                        "Cheaper industrial electricity, vocational design training, UNBS quality standards, and public procurement preference under BUBU",
-                        "Stopping internet access nationwide",
-                        "Eliminating EAC trade routes"
+                        "Lowering product quality and raising factory power rates",
+                        "Reliable affordable hydro/industrial-park power, vocational skilling, strict UNBS quality certification, and BUBU public procurement preference",
+                        "Shutting down Uganda's internet gateways",
+                        "Closing border posts to all raw spare parts"
                     ),
                     correctIndex = 1,
-                    explanation = "Affordable power/transport, skilled artisans, certified UNBS quality, and BUBU procurement make Ugandan goods genuinely competitive."
+                    explanation = "Competitiveness demands lower energy/transport costs, skilled artisans, consistent UNBS standards, and supportive local procurement."
                 ),
                 QuizQuestion(
                     id = "his_s4_t3_q5",
-                    scenario = "A national budget briefing shows 32% of Uganda's annual tax revenue now goes solely to paying interest and principal on past loans, leaving less money for rural health centers and school science labs.",
-                    question = "What strategic lesson does this briefing teach about national self-reliance?",
+                    scenario = "In a national treasury review, analysts warn that 32% of Uganda's domestic tax collections now go purely to paying debt interest and principal, squeezing budgets for rural health centres and science laboratories.",
+                    question = "What strategic fiscal lesson does this debt-service crunch highlight for national self-reliance?",
                     options = listOf(
-                        "Loans never need to be repaid",
-                        "Heavy debt servicing crowds out social services, making domestic revenue mobilization, export value addition, and disciplined borrowing essential",
-                        "Uganda should stop collecting domestic taxes",
-                        "Only foreign relief can run primary schools"
+                        "Sovereign debts never require repayment",
+                        "Excessive non-concessional borrowing crowds out social services—requiring domestic URA tax expansion, zero corruption, and borrowing strictly for high-return infrastructure",
+                        "Uganda should abolish domestic revenue collection",
+                        "Foreign grants should fund 100% of civil-servant salaries"
                     ),
                     correctIndex = 1,
-                    explanation = "Sustainable development demands disciplined borrowing for high-return infrastructure, broader domestic taxation, and zero corruption."
+                    explanation = "Disciplined borrowing paired with broad fair domestic taxation and export earnings protects social investments from debt distress."
+                ),
+                QuizQuestion(
+                    id = "his_s4_t3_q6",
+                    scenario = "Sitting in Soroti, a young software developer builds mobile accounting apps for Kenyan pharmacies and earns foreign currency via digital transfers, while simultaneously her elderly neighbors worry youths abandon indigenous songs and languages for foreign social-media trends.",
+                    question = "What balanced assessment of Globalization does this pair of observations reveal?",
+                    options = listOf(
+                        "Globalization is 100% harmful with zero benefits",
+                        "Globalization unlocks borderless remote work, technology transfer, and e-commerce alongside cultural homogenization risks requiring intentional preservation of local heritage",
+                        "Digital apps work only inside Kampala",
+                        "Indigenous languages cannot exist alongside ICT"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Globalization brings both economic/ICT opportunity and cultural pressure, calling nations to harness digital markets while safeguarding heritage."
+                ),
+                QuizQuestion(
+                    id = "his_s4_t3_q7",
+                    scenario = "Under Uganda Vision 2040 and the Parish Development Model (PDM), planners seek to lift 39% of households stuck in subsistence farming ('working only for the stomach') into commercial production, industrial parks, and ICT services.",
+                    question = "Which core Vision 2040 drivers must work together so rural households graduate sustainably into the money economy?",
+                    options = listOf(
+                        "Unpaved seasonal tracks and raw maize exports",
+                        "Parish enterprise capital (PDM) + reliable energy/transport corridors + agro-processing/industrial parks + vocational STEM/entrepreneurship education",
+                        "Subsidized imported snacks and betting kiosks",
+                        "Abolishing cooperatives and rural banking"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Combining accessible parish finance, infrastructure (power/rail/roads), value-adding markets, and skilled human capital transforms subsistence livelihoods."
                 )
             )
         )

@@ -47,63 +47,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s1_t1_q1",
-                    scenario = "Two Senior 1 friends receive UGX 80,000 each from holiday garden work. Musa stakes all UGX 80,000 on an online football accumulator hoping to double it overnight; Grace surveys 30 boarding students, tests raw-material prices, and invests UGX 60,000 making labeled peanut-butter sachets while keeping UGX 20,000 reserve.",
-                    question = "Which entrepreneurial trait distinguishes Grace's financial decision from Musa's?",
+                    scenario = "Two Senior 1 friends receive UGX 80,000 each from holiday weeding work in Wakiso. Musa places his entire UGX 80,000 on an online football accumulator hoping to win UGX 500,000 by nightfall; Grace interviews 30 boarding students, compares jar and groundnut wholesale prices, and invests UGX 60,000 launching labeled peanut-butter sachets while holding UGX 20,000 reserve.",
+                    question = "Which specific entrepreneurial trait distinguishes Grace's approach from Musa's?",
                     options = listOf(
-                        "Reckless speculation",
-                        "Calculated risk-taking backed by market research and a safety reserve",
-                        "Avoiding customers completely",
-                        "Refusing to invest money"
+                        "Blind chance gambling",
+                        "Calculated risk-taking grounded in customer demand research, cost checking, and contingency reserve",
+                        "Total avoidance of business investment",
+                        "Ignoring student feedback"
                     ),
                     correctIndex = 1,
-                    explanation = "Entrepreneurs gather demand data, estimate costs, and hold contingency reserves rather than leaving outcomes to blind luck."
+                    explanation = "Entrepreneurs lower failure odds through systematic market checking and reserve budgeting rather than reckless betting."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t1_q2",
-                    scenario = "In Kabale, heavy tomato harvests rot unsold every June at UGX 500 per basket because every stall sells raw fresh tomatoes simultaneously.",
-                    question = "Which innovative agribusiness solution applies entrepreneurship to turn this surplus problem into steady profit?",
+                    scenario = "Every June in Kabale District, heavy bumper harvests force farmers to sell whole baskets of ripe tomatoes for just UGX 500—leaving tonnes rotting unsold beside rural roads because every stall competes selling identical fresh tomatoes.",
+                    question = "Which value-adding innovation turns this seasonal glut into year-round entrepreneurial profit?",
                     options = listOf(
-                        "Dumping ripe tomatoes into the swamp",
-                        "Processing surplus tomatoes into sun-dried flakes or bottled tomato sauce with extended shelf life",
-                        "Stopping tomato growing permanently",
-                        "Hiding the tomatoes until they spoil"
+                        "Dumping unsold ripe tomatoes into hillside swamps",
+                        "Agro-processing surplus tomatoes into hygienic bottled tomato sauce, paste, or solar-dried flakes with long shelf life",
+                        "Stopping all vegetable cultivation permanently",
+                        "Hoarding unrefrigerated raw tomatoes until September"
                     ),
                     correctIndex = 1,
-                    explanation = "Agro-processing converts seasonal gluts into shelf-stable value-added products sold year-round."
+                    explanation = "Processing converts perishable seasonal surpluses into shelf-stable value-added products earning higher off-season margins."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t1_q3",
-                    scenario = "A school club brainstorms ideas for Parents' Visitation Day. One member suggests buying an expensive UGX 4,000,000 industrial espresso machine; another proposes a UGX 50,000 spiced-tea and mandazi stall near the visitors' shade.",
-                    question = "Using the Entrepreneurship Idea Screening Checklist, why is the spiced-tea & mandazi stall better?",
+                    scenario = "Preparing for Parents' Visitation Day at a Jinja boarding school, the Entrepreneurship Club evaluates three stall concepts: buying a UGX 4.5 million commercial espresso coffee machine versus spending UGX 65,000 setting up a spiced ginger-tea and hot mandazi stall beside the shaded visitor benches.",
+                    question = "Applying the 4-Filter Idea Screening Checklist, why does the ginger-tea & mandazi stall score vastly higher?",
                     options = listOf(
-                        "Nobody drinks tea in Uganda",
-                        "Affordable startup capital, accessible local ingredients, simple preparation skills, and proven visitor demand",
-                        "Espresso machines need no electricity",
-                        "Mandazi earns zero profit"
+                        "Ugandan parents refuse to drink tea during school visits",
+                        "It passes all four filters: strong visitor demand, easily sourced raw ingredients, achievable cooking skill, and affordable UGX 65,000 startup capital",
+                        "Espresso machines operate without electricity or maintenance",
+                        "Mandazi requires imported factory licenses"
                     ),
                     correctIndex = 1,
-                    explanation = "Screening checks customer demand, capital affordability, available inputs, and practical execution capability."
+                    explanation = "Rigorous screening tests local demand, accessible inputs, operator skill, and affordable capital before committing funds."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t1_q4",
-                    scenario = "An artisan who weaves plain reed mats modifies her design by lining the edges with colorful Kitenge fabric straps so students can roll and carry them neatly onto buses.",
-                    question = "Which specific creativity tool from the NCDC curriculum did this artisan apply?",
-                    options = listOf("Double-entry bookkeeping", "SCAMPER (Combine & Modify)", "Presumptive taxation", "Indemnity"),
+                    scenario = "A Mukono craftswoman weaving plain traditional reed mats notices traveling students struggle to carry bulky rolls on buses. She stitches bright Kitenge fabric handles and edge bindings around each mat so buyers fold and sling them neatly over a shoulder.",
+                    question = "Which structured creativity framework from NCDC S1 Entrepreneurship did she use?",
+                    options = listOf(
+                        "Double-entry ledger posting",
+                        "SCAMPER (specifically Combine with Kitenge straps & Modify portability)",
+                        "Presumptive URA tax calculation",
+                        "Insurance subrogation"
+                    ),
                     correctIndex = 1,
-                    explanation = "Combining Kitenge fabric straps and modifying functionality exemplifies the SCAMPER product-improvement method."
+                    explanation = "Combining new materials and modifying usability exemplifies SCAMPER product innovation."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t1_q5",
-                    scenario = "During the first week of selling homemade banana crisps at break time, students complain the crisps taste overly salty and get soggy inside unsealed paper twists.",
-                    question = "Which entrepreneurial trait enables the student founder to turn this setback into growth?",
+                    scenario = "During Week 1 of selling homemade banana crisps at break time, buyers complain the crisps taste overly salty and soften quickly inside loose newspaper cones.",
+                    question = "Which entrepreneurial mindset enables the student founder to survive and grow after early mistakes?",
                     options = listOf(
-                        "Quitting immediately and blaming buyers",
-                        "Persistence and openness to feedback—reducing salt and sealing crisps in moisture-proof polythene packs",
-                        "Doubling the price of soggy crisps",
-                        "Hiding inside the dormitory"
+                        "Shutting down immediately and blaming buyers' taste buds",
+                        "Persistence paired with Information Seeking—retesting salt ratios and switching to heat-sealed moisture-proof polythene sachets",
+                        "Doubling the price of soft crisps",
+                        "Hiding inside the dormitory until term ends"
                     ),
                     correctIndex = 1,
-                    explanation = "Successful entrepreneurs treat early complaints as free product-improvement feedback and persist systematically."
+                    explanation = "Resilient entrepreneurs treat complaints as free product-improvement research and iterate systematically."
+                ),
+                QuizQuestion(
+                    id = "ent_s1_t1_q6",
+                    scenario = "Comparing career paths after school, a Senior 1 class contrasts salaried employment as a town bank teller earning a fixed UGX 650,000 monthly wage with launching an independent poultry and egg delivery venture.",
+                    question = "Which accurate trade-off separates Self-Employment from Paid Salaried Employment?",
+                    options = listOf(
+                        "Paid employment guarantees unlimited profit upside; self-employment guarantees zero risk",
+                        "Self-employment offers independence, uncapped income potential, and job creation alongside early risk/irregular hours; paid employment offers predictable pay within a fixed ceiling",
+                        "Self-employed owners never work long hours",
+                        "Paid employees automatically own the company's land"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Entrepreneurs trade salary predictability for autonomy, unlimited growth potential, and societal job creation while bearing risk."
+                ),
+                QuizQuestion(
+                    id = "ent_s1_t1_q7",
+                    scenario = "Noticing piles of discarded banana peelings and charcoal dust choking Gulu market lanes alongside soaring firewood costs in local homes, two youths compress dried banana-peel dust into clean-burning smokeless cooking briquettes.",
+                    question = "Distinguish correctly between Creativity and Innovation in their venture.",
+                    options = listOf(
+                        "Creativity was buying market scales; Innovation was throwing waste into drains",
+                        "Creativity was imagining waste peels as fuel; Innovation was engineering and selling clean usable briquettes to paying households",
+                        "Creativity and Innovation mean only copying foreign imports",
+                        "Innovation means writing ideas secretly without ever making a product"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Creativity conceives fresh ideas, whereas Innovation turns those ideas into practical, marketable products solving real problems."
                 )
             )
         ),
@@ -150,68 +181,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s1_t2_q1",
-                    scenario = "A dairy kiosk owner in Mbarara withdraws cash straight from the milk-sales till whenever friends visit, hands free milk bottles to relatives without recording them, and complains six weeks later that he has no money left to pay the milk farmer.",
-                    question = "Which fundamental financial rule did the kiosk owner violate?",
+                    scenario = "A dairy kiosk proprietor in Mbarara withdraws cash directly from the milk-sales drawer whenever friends visit, gives free milk packs to cousins without logging any record, and complains six weeks later that his kiosk has collapsed with zero funds left to pay the dairy farmer.",
+                    question = "Which foundational accounting rule did the owner break, and how should an ethical owner draw income instead?",
                     options = listOf(
                         "The Product Life Cycle",
-                        "The Business Entity Principle—failing to separate business funds from personal/household withdrawals",
-                        "VAT registration threshold",
-                        "Indemnity"
+                        "The Business Entity Principle—failing to separate household finances from enterprise cash; instead pay a fixed modest salary or record formal Drawings",
+                        "The VAT threshold rule",
+                        "Average Clause insurance"
                     ),
                     correctIndex = 1,
-                    explanation = "Unrecorded personal drawings drain working capital needed to restock goods and pay suppliers."
+                    explanation = "Unrecorded personal spending drains enterprise working capital; separating personal and business records keeps solvency transparent."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t2_q2",
-                    scenario = "A grain wholesaler in Lira District deliberately places a small magnet underneath his digital weighing scale so farmers selling 100 kg of beans get paid for only 94 kg.",
-                    question = "How does this unethical practice hurt both the community and the business long-term?",
+                    scenario = "During harvest season in Lira District, an unscrupulous grain buyer hides a strong magnet beneath his mechanical weighing pan so smallholder farmers delivering 100 kg sacks of beans get paid for only 94 kg.",
+                    question = "How does this dishonest practice damage both community welfare and the enterprise's own long-term future?",
                     options = listOf(
-                        "It builds permanent farmer loyalty",
-                        "It cheats farmers unfairly, risks UNBS/police penalties, and destroys trust once discovered—driving suppliers to rivals",
-                        "It qualifies for a SACCO award",
-                        "It classifies as manufacturing innovation"
+                        "It builds lifelong wholesale trust",
+                        "It defrauds farmers unfairly, risks UNBS/police prosecution, and drives suppliers permanently to honest competitors once exposed",
+                        "It qualifies as a manufacturing innovation award",
+                        "It increases SACCO dividends"
                     ),
                     correctIndex = 1,
-                    explanation = "Dishonest weights violate business ethics and law, wrecking reputation and long-term supplier relationships."
+                    explanation = "Cheating weights breaches Ugandan weights-and-measures law and wrecks supplier loyalty permanently."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t2_q3",
-                    scenario = "In Soroti, a bakery buys flour, yeast, and sugar to bake 400 loaves daily, while next door a technician repairs cracked smartphone screens and installs software.",
-                    question = "Into which respective business sectors are the bakery and the phone-repair shop classified?",
+                    scenario = "Along Soroti Main Street, Business X purchases wheat flour, yeast, and sugar to bake 450 fresh loaves every morning, while next door Business Y repairs cracked phone screens and flashes operating systems for clients.",
+                    question = "Classify Business X and Business Y accurately among Uganda's core economic sectors.",
                     options = listOf(
-                        "Both are trading",
-                        "Bakery = Manufacturing (value addition); Phone repair = Service business",
-                        "Bakery = Mining; Phone repair = Agribusiness",
-                        "Both are agribusiness"
+                        "Both belong solely to Wholesale Trading",
+                        "Business X = Manufacturing (converting raw materials into bread); Business Y = Services (skilled repair without selling manufactured goods)",
+                        "Business X = Mining; Business Y = Agribusiness",
+                        "Both are primary Agribusiness"
                     ),
                     correctIndex = 1,
-                    explanation = "Manufacturing converts raw inputs into new physical products (bread), while repair shops sell skilled intangible services."
+                    explanation = "Manufacturing transforms raw inputs into physical finished items, whereas repair workshops deliver skilled intangible services."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t2_q4",
-                    scenario = "A young tailor in Masaka wants to buy a UGX 600,000 overlock sewing machine without losing her shop land to an aggressive informal money-lender charging 30% monthly interest.",
-                    question = "Which safe financial institution should she join to accumulate savings and borrow affordably?",
+                    scenario = "A talented tailor in Masaka needs UGX 700,000 to buy an electric overlock sewing machine, yet refuses an informal neighborhood money-lender demanding her mother's plot title plus 30% monthly interest.",
+                    question = "Which regulated community financial institutions help her save steadily and borrow safely at fair rates?",
                     options = listOf(
-                        "An unregistered loan shark",
+                        "Unlicensed informal loan sharks",
                         "A registered local SACCO or Village Savings and Loan Association (VSLA)",
-                        "A sports-betting shop",
-                        "Keeping cash buried under a tree"
+                        "Daily sports-betting kiosks",
+                        "Storing banknotes buried underground"
                     ),
                     correctIndex = 1,
-                    explanation = "Registered SACCOs and VSLAs protect member deposits and offer reasonable, transparent loan interest."
+                    explanation = "Registered SACCOs and VSLAs build member-owned savings discipline and extend transparent, affordable enterprise loans."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t2_q5",
-                    scenario = "A restaurant owner saves UGX 1,500 per crate by pouring dirty burnt cooking oil straight into the roadside drainage channel outside a primary school.",
-                    question = "Why is this cost-cutting unethical despite boosting short-term cash?",
+                    scenario = "To save UGX 2,000 per drum on disposal fees, a busy roadside restaurant in Wakiso dumps blackened waste cooking oil and plastic wrappers nightly straight into an open rainwater culvert beside a primary school borehole.",
+                    question = "Why is this practice ethically unacceptable despite trimming short-term cash expenses?",
                     options = listOf(
-                        "Used oil improves drainage",
-                        "It clogs public storm drains, pollutes groundwater, and harms community health—violating environmental business ethics",
-                        "Only factories must obey waste rules",
-                        "It increases customer care"
+                        "Waste cooking oil sanitizes storm channels",
+                        "It clogs public drainage, contaminates local community drinking water, and violates environmental business ethics",
+                        "Only registered public companies must follow waste laws",
+                        "Pollution improves restaurant customer care"
                     ),
                     correctIndex = 1,
-                    explanation = "Ethical businesses never dump hazardous or polluting waste onto shared community infrastructure."
+                    explanation = "Ethical businesses never offload toxic/polluting cleanup burdens onto shared community water and neighbors."
+                ),
+                QuizQuestion(
+                    id = "ent_s1_t2_q6",
+                    scenario = "A Senior 1 boarding student's weekend snack-box venture earns UGX 150,000 net monthly profit. Excited by his cash box, he buys expensive designer sneakers and sodas immediately every Friday, leaving nothing when sugar prices rise the following Monday.",
+                    question = "Applying the 'Pay Yourself First' and Needs-vs-Wants saving discipline, how should he allocate monthly surplus wisely?",
+                    options = listOf(
+                        "Spend 100% on weekend status wants before Monday restocking",
+                        "Save 10–20% first in a Youth SACCO/bank, reinvest majority working capital into business stock/reserves, and limit personal allowances to planned modest wants",
+                        "Borrow from friends every Monday to restock sugar",
+                        "Close the venture after one month"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Prioritizing Needs and saving/reinvesting first protects working capital while building long-term asset wealth."
+                ),
+                QuizQuestion(
+                    id = "ent_s1_t2_q7",
+                    scenario = "Checking UIA MSME size benchmarks during a Senior 1 class audit: Enterprise A employs 3 family staff with UGX 6,000,000 annual turnover, whereas Enterprise B employs 28 garment workers producing school uniforms.",
+                    question = "How does Uganda's MSME classification categorize Enterprise A vs Enterprise B?",
+                    options = listOf(
+                        "Enterprise A = Medium; Enterprise B = Multinational",
+                        "Enterprise A = Micro enterprise (<5 workers, ≤UGX 10M turnover); Enterprise B = Small enterprise (5–49 workers)",
+                        "Both are Medium enterprises",
+                        "Enterprise A = Public PLC; Enterprise B = Micro"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Under Uganda's MSME policy, Micro firms have under 5 workers (≤UGX 10M), while Small firms employ 5–49 workers."
                 )
             )
         ),
@@ -257,58 +314,84 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s1_t3_q1",
-                    scenario = "Four Entrepreneurship Club members write holiday targets on the board. Member A writes: 'Become rich soon.' Member B writes: 'Make good soap.' Member C writes: 'Produce and sell 80 one-litre jerrycans of liquid soap at UGX 3,500 each between 1 Dec and 15 Jan to net UGX 100,000 profit.' Member D writes: 'Never work too hard.'",
-                    question = "Which member formulated a complete SMART entrepreneurial goal?",
+                    scenario = "At a Senior 1 Entrepreneurship Club planning meeting in Mbale, four learners draft holiday targets. Member A writes: 'Become very wealthy soon.' Member B writes: 'Make sweet soap.' Member C writes: 'Produce and sell 80 one-litre jerrycans of liquid soap at UGX 3,500 each between 1 Dec and 15 Jan to net UGX 100,000 profit.' Member D writes: 'Work whenever free.'",
+                    question = "Which club member formulated a genuinely complete SMART entrepreneurial goal?",
                     options = listOf("Member A", "Member B", "Member C", "Member D"),
                     correctIndex = 2,
-                    explanation = "Member C states exact product/quantity (80 jerrycans), price/profit measure (UGX 100,000), realistic scope, and clear dates."
+                    explanation = "Member C defines Specific output (80 one-litre jerrycans), Measurable revenue/profit (UGX 100,000), Achievable/Realistic resources, and a strict Time-bound deadline."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t3_q2",
-                    scenario = "During a 3-day school sports gala, Amina buys 100 samosas wholesale at UGX 400 each, buys polythene serviettes for UGX 3,000, pays UGX 5,000 stall cleaning fee, and sells all 100 samosas at UGX 700 each.",
-                    question = "What are Amina's Gross Profit and Net Profit respectively?",
+                    scenario = "During a three-day school sports gala in Jinja, Amina buys 120 beef samosas wholesale at UGX 450 each, spends UGX 4,000 on disposable serviettes, pays UGX 6,000 stall cleaning fee, and sells all 120 samosas to spectators at UGX 800 each.",
+                    question = "Compute Amina's Total Sales Revenue, Gross Profit, and Net Profit accurately.",
                     options = listOf(
-                        "Gross Profit UGX 30,000; Net Profit UGX 22,000",
-                        "Gross Profit UGX 70,000; Net Profit UGX 40,000",
-                        "Gross Profit UGX 27,000; Net Profit UGX 22,000",
-                        "Gross Profit UGX 30,000; Net Profit UGX 30,000"
+                        "Sales UGX 96,000; Gross Profit UGX 42,000; Net Profit UGX 32,000",
+                        "Sales UGX 96,000; Gross Profit UGX 38,000; Net Profit UGX 32,000",
+                        "Sales UGX 96,000; Gross Profit UGX 54,000; Net Profit UGX 44,000",
+                        "Sales UGX 84,000; Gross Profit UGX 30,000; Net Profit UGX 20,000"
                     ),
                     correctIndex = 0,
-                    explanation = "Sales = 100 × 700 = 70,000. COGS = 100 × 400 = 40,000 → Gross Profit = 30,000. Less expenses (3,000 + 5,000 = 8,000) → Net Profit = UGX 22,000."
+                    explanation = "Sales = 120 × 800 = 96,000. COGS = 120 × 450 = 54,000 → Gross Profit = 96,000 − 54,000 = 42,000. Less operating expenses (4,000 + 6,000 = 10,000) → Net Profit = UGX 32,000."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t3_q3",
-                    scenario = "A tuck-shop starts Monday morning with UGX 25,000 cash in the box. During the day it receives UGX 95,000 from bread/milk sales and pays UGX 60,000 cash to the bakery supplier plus UGX 10,000 for electricity tokens.",
-                    question = "What closing Cash Balance should appear in the Cashbook Monday evening?",
-                    options = listOf("UGX 25,000", "UGX 50,000", "UGX 60,000", "UGX 120,000"),
+                    scenario = "A school canteen kiosk opens Monday morning with UGX 35,000 petty cash in the till. During the day it receives UGX 115,000 from bread and milk sales and pays UGX 72,000 cash to the bakery van plus UGX 13,000 for prepaid electricity tokens.",
+                    question = "What Closing Cash Balance must reconcile inside the Cashbook Monday evening?",
+                    options = listOf("UGX 35,000", "UGX 65,000", "UGX 78,000", "UGX 150,000"),
                     correctIndex = 1,
-                    explanation = "Closing Cash = Opening (25,000) + Receipts (95,000) − Payments (60,000 + 10,000) = 120,000 − 70,000 = UGX 50,000."
+                    explanation = "Closing Cash = Opening (35,000) + Receipts (115,000) − Payments (72,000 + 13,000 = 85,000) = 150,000 − 85,000 = UGX 65,000."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t3_q4",
-                    scenario = "A school canteen treasurer complains that crates of soda keep disappearing each week even though cash receipts look tidy, because nobody counts bottles going into or leaving the store.",
-                    question = "Which simple book of record would immediately expose missing inventory?",
+                    scenario = "A school tuck-shop treasurer notices crates of soda keep vanishing weekly even though daily cash receipts appear orderly, because nobody records bottle quantities received from trucks or issued to evening shift helpers.",
+                    question = "Which physical inventory source book would expose missing crates immediately upon shelf count?",
                     options = listOf(
-                        "A birthday calendar",
-                        "A daily Stock Card (Bin Card) recording Opening Stock, Purchases, Sales/Issues, and Closing Balance",
-                        "An advertising poster",
+                        "A wall decoration poster",
+                        "A daily Stock Card (Bin Card) logging Opening Balance, Stock Received, Quantities Issued/Sold, and Expected Closing Stock",
+                        "A wedding invitation card",
                         "A partnership deed"
                     ),
                     correctIndex = 1,
-                    explanation = "Comparing physical shelf count against Stock Card balance immediately detects shrinkage, spoilage, or theft."
+                    explanation = "Comparing physical shelf bottles against the Stock Card expected balance pinpoints pilferage, breakage, or unrecorded consumption."
                 ),
                 QuizQuestion(
                     id = "ent_s1_t3_q5",
-                    scenario = "Three weeks before UCE exams, John spends 3 hours every evening scrolling memes and chatting, postponing Entrepreneurship calculations until midnight before tests.",
-                    question = "Which Eisenhower time-management quadrant is John neglecting?",
+                    scenario = "Three weeks before UCE mocks, John spends three hours nightly chatting and watching viral reels while postponing Entrepreneurship cashbook exercises until 1:00 AM on exam morning.",
+                    question = "Applying the Eisenhower Time-Management Matrix, which critical quadrant is John neglecting?",
                     options = listOf(
-                        "Quadrant 4 (Trivial distractions)",
-                        "Quadrant 2 (Important, Not-Yet-Urgent steady planning & revision)",
-                        "Panic cramming only",
-                        "Unplanned interruptions"
+                        "Quadrant 4 (Unimportant trivial distractions)",
+                        "Quadrant 2 (Important, Not-Yet-Urgent steady planning, saving, and early revision)",
+                        "Quadrant 3 (Constant urgent phone interruptions)",
+                        "Abandoning goals completely"
                     ),
                     correctIndex = 1,
-                    explanation = "Disciplined focus on Important–Non-Urgent tasks (Q2: steady revision, preventive maintenance, savings) prevents last-minute crises."
+                    explanation = "High-performing learners and entrepreneurs invest daily hours in Quadrant 2 (important steady preparation) before deadlines turn into emergencies."
+                ),
+                QuizQuestion(
+                    id = "ent_s1_t3_q6",
+                    scenario = "Delivering ten crates of mineral water on 30-day credit to a conference organizer in Lira, a wholesale clerk forgets to issue any signed credit paperwork—leaving zero proof of quantity delivered or total amount owed when payment falls due.",
+                    question = "Which paired source documents should the clerk issue upon delivery and credit billing to safeguard legal proof?",
+                    options = listOf(
+                        "A blank scrap notebook page",
+                        "A Delivery Note (signed on arrival verifying intact crates) and a formal Sales Invoice (stating credit amount and due date)",
+                        "A Cash Receipt before payment arrives",
+                        "An unsigned oral handshake"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Delivery Notes prove goods reached the buyer safely, while Invoices establish the formal credit debt and payment terms."
+                ),
+                QuizQuestion(
+                    id = "ent_s1_t3_q7",
+                    scenario = "Checking a poultry student's weekend Cashbook, the club patron notices the student started with UGX 20,000, spent UGX 32,000 on maize bran, sold 10 trays of eggs at UGX 11,000 each, and wrote down 'Closing Balance = UGX 78,000' instead of reconciling properly.",
+                    question = "What error did the student commit, and what is the true Closing Cash Balance?",
+                    options = listOf(
+                        "The book is correct at UGX 78,000",
+                        "Arithmetic understatement; true Closing Cash = 20,000 + (10 × 11,000 = 110,000) − 32,000 = UGX 98,000 (UGX 20,000 missing/unaccounted!)",
+                        "True Closing Cash = UGX 130,000",
+                        "Egg sales do not enter Cashbooks"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Opening (20,000) + Receipts (110,000) − Payments (32,000) = UGX 98,000; reporting UGX 78,000 leaves UGX 20,000 cash unaccounted for."
                 )
             )
         ),
@@ -356,63 +439,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s2_t1_q1",
-                    scenario = "Mr. Okello runs an unregistered hardware shop alone. When a supplier sues over UGX 35 million of unpaid cement, court bailiffs attach not only shop shelves worth UGX 15 million, but also auction Mr. Okello's private family motorcycle and residential plot.",
-                    question = "Which legal feature of Mr. Okello's business structure exposed his private family property?",
+                    scenario = "Mr. Okello operates a fast-growing cement and iron-sheets hardware shop in Lira as an unregistered sole trader. When a wholesale supplier wins a court judgment over UGX 38 million in unpaid invoices, court bailiffs seize not only UGX 16 million of shop stock, but also attach his private residential land title and family car.",
+                    question = "Which legal characteristic of Mr. Okello's business form exposed his household property to business creditors?",
                     options = listOf(
                         "Perpetual succession",
-                        "Unlimited liability of a Sole Proprietorship",
-                        "Limited liability protection",
-                        "Democratic cooperative voting"
+                        "Unlimited liability—since a Sole Proprietorship shares no legal wall between the owner and the enterprise",
+                        "Limited liability share cap",
+                        "Democratic cooperative patronage"
                     ),
                     correctIndex = 1,
-                    explanation = "A sole proprietorship has no separate legal personality from its owner, exposing personal assets to settle business debts."
+                    explanation = "Sole proprietors bear unlimited personal liability; personal homes and vehicles can be seized to settle business debts."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t1_q2",
-                    scenario = "Sarah and Brian contribute UGX 4M and UGX 6M to open a veterinary pharmacy together without signing any paper. Six months later, Sarah claims 50% of profits because she works daily, while Brian insists on 60% because he invested more capital.",
-                    question = "What legal document should they have drafted before starting to prevent this dispute?",
+                    scenario = "Sarah contributes UGX 4,000,000 while Brian contributes UGX 8,000,000 to launch a veterinary clinic in Mbarara without signing any written agreement. Six months later, Sarah demands 50% of UGX 3,000,000 profit citing full-time clinic duty, whereas Brian demands two-thirds matching his capital.",
+                    question = "What binding instrument would have settled capital shares, partner salaries, and profit ratios clearly before opening?",
                     options = listOf(
-                        "A Delivery Note",
-                        "A signed Partnership Deed specifying capital shares, salaries, profit ratios, and dispute rules",
-                        "A UNBS Q-Mark certificate",
-                        "A Balance Sheet"
+                        "A Cash Delivery Note",
+                        "A signed Partnership Deed drafted prior to starting operations",
+                        "A UNBS Q-Mark seal",
+                        "A retail Trading License"
                     ),
                     correctIndex = 1,
-                    explanation = "A Partnership Deed sets clear binding rules on profit-sharing, duties, and exit terms; without it, Partnership Act defaults to 50/50 split."
+                    explanation = "A Partnership Deed removes ambiguity over profit splits, partner salaries, capital interest, and exit terms."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t1_q3",
-                    scenario = "A youth cooperative in Mukono successfully bottles organic pineapple-ginger juice and applies to stock shelves in major Kampala supermarkets, which demand proof that the drink is safe and meets national food standards.",
-                    question = "Which Ugandan regulatory body must inspect their factory hygiene and award certification?",
-                    options = listOf("URSB", "UNBS (Uganda National Bureau of Standards)", "Capital Markets Authority", "UNEB"),
+                    scenario = "A Mukono youth enterprise bottles pasteurized pineapple-ginger beverage and secures interest from large Kampala supermarket chains—who insist on seeing official food safety and national standards clearance before placing shelves open.",
+                    question = "Which Ugandan regulatory agency inspects manufacturing hygiene and issues S-Mark / Q-Mark product certification?",
+                    options = listOf(
+                        "Uganda Registration Services Bureau (URSB)",
+                        "Uganda National Bureau of Standards (UNBS)",
+                        "Capital Markets Authority (CMA)",
+                        "Uganda National Examinations Board (UNEB)"
+                    ),
                     correctIndex = 1,
-                    explanation = "UNBS tests food/manufactured goods for safety and issues mandatory S-Mark / quality Q-Mark permits."
+                    explanation = "UNBS enforces mandatory product safety standards (S-Mark) and quality certification (Q-Mark) required by formal supermarkets."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t1_q4",
-                    scenario = "Four graduates wish to register an engineering company where investors' risk stays limited to their paid shares, and the company keeps operating smoothly even if one shareholder relocates abroad or passes away.",
-                    question = "Which business form and government registration office satisfy both goals?",
+                    scenario = "Four S4 engineering and business graduates plan to launch a Kampala solar-installation firm bidding for NGO school contracts worth UGX 120 million. They want owners' personal houses shielded from corporate debt AND the business to survive smoothly if one co-founder leaves.",
+                    question = "Which business structure and national registration office meet BOTH Limited Liability and Perpetual Succession goals?",
                     options = listOf(
-                        "Sole Proprietorship registered at LC1",
-                        "Private Limited Company (Ltd) incorporated at URSB (Uganda Registration Services Bureau)",
-                        "Unregistered partnership at a SACCO",
-                        "Informal roadside kiosk"
+                        "Unregistered family partnership approved by the village LC1",
+                        "Private Limited Company (Ltd) incorporated at URSB via Memorandum and Articles of Association",
+                        "Informal roadside sole proprietorship",
+                        "Unlicensed student savings group"
                     ),
                     correctIndex = 1,
-                    explanation = "Incorporating a Private Limited Company at URSB grants separate legal identity, limited liability, and perpetual succession."
+                    explanation = "Incorporating a Private Limited Company at URSB establishes a separate legal entity with limited shareholder liability and perpetual continuity."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t1_q5",
-                    scenario = "After reserving her bakery name at URSB, Juliet needs two more routine registrations before hanging her signpost and issuing formal invoices legally in Jinja City.",
-                    question = "Which two remaining registrations must Juliet obtain?",
+                    scenario = "After obtaining a URSB Certificate of Registration for her Jinja bakery name, Juliet prepares to lease a shopfront, open a commercial bank account, and issue formal invoices legally.",
+                    question = "Which two essential statutory registrations must Juliet obtain next from central tax and local government authorities?",
                     options = listOf(
-                        "A passport and driver's permit",
-                        "A URA Tax Identification Number (TIN) and a Jinja City Trading License",
-                        "An EAC Certificate of Origin only",
-                        "A CMA stockbroker license"
+                        "An international passport and driving permit",
+                        "A free URA Tax Identification Number (TIN) and an annual Municipal/City Trading License",
+                        "An EAC Certificate of Origin exclusively",
+                        "A stockbroker license from USE"
                     ),
                     correctIndex = 1,
-                    explanation = "Every formal Ugandan enterprise registers for a URA TIN and pays an annual Trading License to its municipal/city/district authority."
+                    explanation = "Formal operation in Uganda requires a URA TIN for tax compliance plus an annual Trading License from the city/municipal/district council."
+                ),
+                QuizQuestion(
+                    id = "ent_s2_t1_q6",
+                    scenario = "Two hundred smallholder dairy farmers in Kiruhura pool capital to buy a shared milk-chilling plant. Unlike a limited company where the richest shareholder dominates voting, every farmer casts one equal vote at the Annual General Meeting regardless of milk cans delivered, and surpluses return via patronage bonuses.",
+                    question = "Which distinct legal enterprise form are the Kiruhura farmers operating?",
+                    options = listOf(
+                        "Public Limited Company (PLC)",
+                        "Registered Agricultural Cooperative Society",
+                        "Silent Partnership",
+                        "Franchise Sole Proprietorship"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Cooperatives are governed democratically on 'one member, one vote' and distribute surpluses fairly based on member patronage."
+                ),
+                QuizQuestion(
+                    id = "ent_s2_t1_q7",
+                    scenario = "An innovative Kampala spice processor designs an eye-catching brand name and logo ('Rwenzori Gold') for packaged curry powder, only for an unscrupulous imitator three streets away to print identical packaging labels stealing her regular buyers.",
+                    question = "Which legal intellectual-property registration at URSB gives her exclusive court-enforceable rights over that brand name and logo?",
+                    options = listOf(
+                        "Applying for a local parish trading receipt",
+                        "Registering her brand name and logo as a formal Trademark at URSB",
+                        "Posting screenshots on social media only",
+                        "Changing business form to Unlimited Liability"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Registering a Trademark at URSB legally protects distinct brand names, symbols, and packaging designs against counterfeiters."
                 )
             )
         ),
@@ -458,58 +572,89 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s2_t2_q1",
-                    scenario = "Before investing UGX 1.2 million into an automated popcorn machine near a Wakiso secondary school, Kato spends three afternoons watching student snack spending, tasting rivals' packs, and surveying 40 students on preferred pack prices (UGX 500 vs UGX 1,000).",
-                    question = "Which essential entrepreneurial step is Kato performing to reduce risk?",
+                    scenario = "Before sinking UGX 1.4 million into a commercial popcorn machine near a Wakiso day school, Kato spends three afternoons counting student foot traffic after 4 PM, tasting rival vendors' packs, and surveying 45 learners on preferred sachet prices (UGX 500 vs UGX 1,000) and flavors.",
+                    question = "Which essential pre-launch marketing step is Kato executing to protect his capital?",
                     options = listOf(
-                        "Auditing a Balance Sheet",
-                        "Conducting primary market research (observation and customer survey)",
-                        "Filing URA income tax",
-                        "Registering a trademark"
+                        "Auditing a year-end Balance Sheet",
+                        "Conducting primary market research (competitor observation and target customer survey) to align Product and Price with real demand",
+                        "Remitting quarterly corporate income tax",
+                        "Drafting a Partnership Deed"
                     ),
                     correctIndex = 1,
-                    explanation = "Surveying target buyers and observing rivals before spending capital ensures product, pack size, and price fit real demand."
+                    explanation = "Direct market surveys and competitor checks ensure pack size, flavor, and price reflect verified local demand."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t2_q2",
-                    scenario = "A carpenter spends UGX 160,000 on timber, nails, varnish, and workshop labor to build one study desk, and sets a 25% markup above total production cost to determine his selling price.",
-                    question = "What pricing strategy is this, and what selling price will he charge?",
+                    scenario = "A furniture maker in Entebbe incurs UGX 180,000 in mahogany timber, nails, sandpaper, varnish, and workshop labor to build one study desk, then applies a 25% markup above total unit cost to set his retail price.",
+                    question = "Identify his pricing strategy and calculate the resulting selling price per desk.",
                     options = listOf(
-                        "Penetration pricing; UGX 185,000",
-                        "Cost-plus pricing; UGX 200,000",
-                        "Predatory dumping; UGX 120,000",
-                        "Psychological pricing; UGX 160,000"
+                        "Penetration pricing; UGX 205,000",
+                        "Cost-plus pricing; UGX 225,000",
+                        "Psychological pricing; UGX 180,000",
+                        "Loss-leader discounting; UGX 135,000"
                     ),
                     correctIndex = 1,
-                    explanation = "Cost-plus pricing adds a percentage profit margin to unit cost: 160,000 + (25% × 160,000 = 40,000) = UGX 200,000."
+                    explanation = "Cost-plus pricing adds desired markup to unit cost: 180,000 + (25% × 180,000 = 45,000) = UGX 225,000."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t2_q3",
-                    scenario = "A student's organic honey brand tastes delicious and is priced fairly, yet sales stall because she sells only inside her remote home compound while busy office buyers shop at town supermarkets and WhatsApp delivery groups.",
-                    question = "Which element of the 4Ps Marketing Mix needs immediate adjustment?",
-                    options = listOf("Price", "Place (Distribution channels)", "Production raw materials", "Presumptive tax"),
+                    scenario = "A student's pure ginger-honey blend wins glowing taste reviews and matches rival jar prices, yet monthly sales stall because jars are sold strictly from her gated home compound three kilometres off-road while office workers buy snacks at town supermarkets and via WhatsApp boda delivery.",
+                    question = "Which element of the 4Ps Marketing Mix requires urgent overhaul to unlock sales?",
+                    options = listOf(
+                        "Production raw ingredients",
+                        "Place (Distribution channels—moving stock into busy urban retail outlets and convenient delivery routes)",
+                        "Presumptive URA tax rate",
+                        "Logo typography only"
+                    ),
                     correctIndex = 1,
-                    explanation = "'Place' ensures goods are stocked conveniently where target customers actually shop and order."
+                    explanation = "Even an excellent, fairly priced Product stalls if 'Place' fails to position it conveniently where buyers shop."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t2_q4",
-                    scenario = "An angry wedding guest returns a custom shirt whose button ripped off on delivery morning, shouting loudly at the reception desk in front of waiting buyers.",
-                    question = "What is the most effective customer-care response by the tailoring manager?",
+                    scenario = "Minutes before a friend's Kwanjula ceremony in Kampala, a furious groom-party guest storms into a tailoring studio holding a custom tunic whose top button snapped clean off, shouting loudly in front of five waiting bridal clients.",
+                    question = "Applying the LAST Service Recovery framework, what response best salvages both this client and waiting onlookers?",
                     options = listOf(
-                        "Shout back louder to defend workshop honor",
-                        "Stay calm, invite the client aside, apologize sincerely, sew the button/fix it within 10 minutes free, and offer polite thanks",
-                        "Blame the fabric seller and refuse repairs",
-                        "Close the shop and hide"
+                        "Argue loudly back that buttons pull off only if clients dress carelessly",
+                        "Listen calmly aside without interrupting, Apologize sincerely, Solve/sew reinforced spare buttons free within 10 minutes, and Thank him for bringing it promptly",
+                        "Blame the fabric market vendor and refuse alterations",
+                        "Lock the reception door until the customer leaves"
                     ),
                     correctIndex = 1,
-                    explanation = "Calm listening, genuine apology, and rapid resolution protect both the client relationship and watching shoppers' impression."
+                    explanation = "Calm listening, genuine apology, and rapid complimentary repair turn complaints into strong word-of-mouth goodwill."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t2_q5",
-                    scenario = "A small bakery in Hoima launches a new spiced loaf by handing out free bite-sized sample slices outside busy taxi stages alongside flyers showing mobile-order numbers and a launch discount.",
-                    question = "Which 'P' of the Marketing Mix do free samples and flyers represent?",
-                    options = listOf("Product", "Place", "Promotion", "Profit"),
+                    scenario = "Launching an enriched millet-soya bread loaf near Hoima taxi park, a bakery hands out free bite-sized warm slices to commuters alongside colorful flyers listing a Merchant Code and a 10% first-week launch discount.",
+                    question = "Which component of the 4Ps Marketing Mix do free product tasting, flyers, and introductory discounts represent?",
+                    options = listOf("Product", "Place", "Promotion", "Production overhead"),
                     correctIndex = 2,
-                    explanation = "Promotion covers advertising, sampling, personal selling, and incentives that inform and persuade buyers to try the product."
+                    explanation = "Promotion encompasses sampling, sales incentives, signage, and persuasive messaging to stimulate trial and awareness."
+                ),
+                QuizQuestion(
+                    id = "ent_s2_t2_q6",
+                    scenario = "Two neighboring mobile-money and fruit-juice stalls in Mbarara charge identical UGX 2,000 prices per cup. Stall A's attendant greets buyers warmly while chewing nothing, hands clean change promptly with a receipt, and cleans sticky counters hourly; Stall B's attendant ignores buyers while scrolling videos and leaves flies near the blender.",
+                    question = "In the extended 7Ps for service businesses, which THREE extra 'Ps' explain why Stall A retains loyal repeat clients?",
+                    options = listOf(
+                        "Patents, Profits, and Tariffs",
+                        "People (courteous staff), Process (prompt reliable service), and Physical Evidence (clean, inviting hygienic counter)",
+                        "Presumptive Tax, Payroll, and Place",
+                        "Packaging, Polythene, and Pricing"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Services depend heavily on People (staff attitude), Process (speed/accuracy), and Physical Evidence (visible hygiene and ambiance)."
+                ),
+                QuizQuestion(
+                    id = "ent_s2_t2_q7",
+                    scenario = "Entering a crowded Jinja detergent market dominated by three big brands, a new youth cooperative prices its 500 mL liquid soap slightly lower at UGX 2,200 (against UGX 2,800 rivals) for the first three months solely to persuade skeptical shops to stock and test it.",
+                    question = "Which deliberate pricing strategy is the cooperative executing during launch?",
+                    options = listOf(
+                        "Skimming pricing",
+                        "Penetration pricing—setting a low introductory entry price to win early buyers and retail shelf space rapidly",
+                        "Unethical dumping below variable cost forever",
+                        "Psychological prestige pricing"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Penetration pricing temporarily accepts modest margins to overcome buyer hesitation and build rapid market share."
                 )
             )
         ),
@@ -555,68 +700,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s2_t3_q1",
-                    scenario = "During a school Entrepreneurship practical producing bar soap, a learner prepares to dissolve caustic soda (NaOH) pellets in water inside the kitchen wearing open sandals, bare hands, and no eye protection.",
-                    question = "Which immediate OSH safety intervention must the group leader enforce before mixing begins?",
+                    scenario = "During a school Entrepreneurship practical producing liquid and bar soap in Masaka, one student prepares to pour caustic soda (NaOH) pellets straight into water inside an enclosed kitchen while wearing open plastic sandals, bare hands, and no eye shield.",
+                    question = "Under Uganda's Occupational Safety and Health (OSH) Act, which mandatory Personal Protective Equipment (PPE) and safety steps must the team enforce before mixing starts?",
                     options = listOf(
-                        "Pour boiling water fast while leaning directly over the bucket",
-                        "Require heavy rubber gloves, protective eye goggles, apron, closed shoes, and good ventilation before handling corrosive NaOH",
-                        "Use bare hands to feel if NaOH dissolved",
-                        "Store dissolved NaOH inside drinking-water cups"
+                        "Stir quickly with a bare metal rod while leaning directly over steam",
+                        "Wear heavy rubber chemical gloves, safety goggles, protective apron, closed shoes, and ensure clear cross-ventilation (never store NaOH in food cups)",
+                        "Test water neutralization by dipping bare fingertips into the bucket",
+                        "Seal all windows shut so moisture stays inside"
                     ),
                     correctIndex = 1,
-                    explanation = "Sodium hydroxide reacts exothermically and causes severe skin/eye chemical burns; PPE and ventilation are mandatory."
+                    explanation = "NaOH dissolves exothermically and causes severe chemical skin/eye burns; heavy gloves, goggles, closed footwear, and ventilation are mandatory."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t3_q2",
-                    scenario = "A supermarket manager rejects a delivery of homemade passion-fruit juice from a local startup even though the juice tastes fresh, pointing solely at the plain bottles bearing only a hand-written price sticker.",
-                    question = "Which mandatory UNBS labeling details are missing from those bottles?",
+                    scenario = "A modern Kampala supermarket buyer refuses to stock a youth cooperative's fresh passion-fruit juice—even after tasting and praising its flavor—pointing exclusively to plain bottles carrying only a hand-written 'UGX 3,000' price tag.",
+                    question = "Which mandatory UNBS packaging and labeling particulars are absent from those juice bottles?",
                     options = listOf(
-                        "The founder's school grades",
-                        "Product name, ingredients list, net volume, producer address, batch number, and manufacture/expiry dates",
-                        "A QR code to music videos",
-                        "The price of glass factories"
+                        "Photocopies of the founders' UCE certificates",
+                        "Product & brand name, full ingredients list, exact net volume (mL), manufacturer address/contact, batch number, and Manufacture + Best Before dates",
+                        "Links to social media entertainment pages",
+                        "Details of glass-bottle supplier taxes"
                     ),
                     correctIndex = 1,
-                    explanation = "UNBS standards require full ingredient disclosure, net quantity, producer traceability, and manufacture/expiry dates."
+                    explanation = "UNBS labeling rules enforce consumer traceability, net content accuracy, ingredient safety, and clear expiry dates."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t3_q3",
-                    scenario = "A rural maize mill buys 50 bags of cheap damp maize straight off wet mud floors without testing moisture; two weeks later, stored flour turns bitter and fails food safety checks due to fungal aflatoxins.",
-                    question = "Which stage of Quality Control and storage failed at this mill?",
+                    scenario = "Seeking wider profit margins, a rural maize miller in Kiryandongo buys fifty sacks of cheap freshly harvested grain piled directly on damp bare mud floors without moisture checking; three weeks later, milled posho fails UNBS testing for toxic fungal aflatoxins.",
+                    question = "Which critical stage of Quality Control and post-harvest storage broke down at the mill?",
                     options = listOf(
-                        "Final advertising promotion",
-                        "Input quality inspection (moisture testing) and proper dry pallet storage",
-                        "Customer service recovery",
-                        "Dividend calculation"
+                        "Final customer loyalty cards",
+                        "Input quality inspection (verifying grain moisture <13.5%) and storing bags on dry raised wooden pallets off damp floors",
+                        "Staff annual leave scheduling",
+                        "Logo trademark registration"
                     ),
                     correctIndex = 1,
-                    explanation = "Testing raw grain dryness (<13.5%) upon arrival and storing sacks on dry raised wooden pallets prevents mould and aflatoxins."
+                    explanation = "Rejecting damp incoming grain (<13.5% moisture) and keeping sacks on dry raised pallets stops mould growth and liver-damaging aflatoxins."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t3_q4",
-                    scenario = "In a busy school bakery storeroom, assistants keep stacking fresh new flour bags right in front of older flour bags from January, leaving January bags untouched at the back until weevils hatch inside them.",
-                    question = "Which inventory management rule would immediately fix this costly waste?",
+                    scenario = "In a busy school bakery storeroom, assistants repeatedly stack fresh incoming wheat-flour sacks right in front of older February bags—leaving the older February flour undisturbed behind until weevils infest ten bags.",
+                    question = "Which simple inventory-rotation discipline eliminates that preventable spoilage immediately?",
                     options = listOf(
                         "LIFO (Last-In, First-Out)",
-                        "FIFO (First-In, First-Out)—placing older January stock at the front to use before new deliveries",
-                        "Throwing away new deliveries",
-                        "Never keeping stock cards"
+                        "FIFO (First-In, First-Out)—moving older February bags to the front so earliest deliveries are baked first",
+                        "Removing stock cards so losses go uncounted",
+                        "Storing flour uncovered beside damp sink pipes"
                     ),
                     correctIndex = 1,
-                    explanation = "FIFO guarantees older perishable stock is baked first before freshness expires."
+                    explanation = "FIFO rotates perishable raw materials cleanly so older stock never expires untouched behind newer deliveries."
                 ),
                 QuizQuestion(
                     id = "ent_s2_t3_q5",
-                    scenario = "An agro-processor in Masindi must choose between a UGX 25 million imported machine needing rare foreign spare parts and 3-phase power (which her village lacks) versus a UGX 2.8 million locally fabricated solar/diesel press serviced by town welders.",
-                    question = "Which principle guides selecting the locally fabricated press?",
+                    scenario = "An oil-seed cooperative in Lira compares two sunflower presses: Machine A (UGX 30 million imported 3-phase unit requiring rare European parts, while Lira suffers frequent outages) versus Machine B (UGX 3.2 million locally fabricated diesel/solar press repairable by town welders).",
+                    question = "Applying Appropriate Technology criteria, why does Machine B deliver stronger long-term viability?",
                     options = listOf(
-                        "Always buy the costliest machine",
-                        "Appropriate technology matching local energy availability, repair skills, capital budget, and production scale",
-                        "Avoiding machinery forever",
-                        "Ignoring maintenance costs"
+                        "Because higher-priced foreign machines never break down",
+                        "Appropriate technology aligns with local reliable energy sources, accessible spare parts/mechanics, affordable capital, and local production scale",
+                        "Because imported technology violates EAC customs laws",
+                        "Because diesel presses require zero quality inspection"
                     ),
                     correctIndex = 1,
-                    explanation = "Appropriate technology fits local infrastructure, repairability, and realistic startup capital."
+                    explanation = "Appropriate technology prevents costly downtime by matching local technical skills, power infrastructure, and capital budgets."
+                ),
+                QuizQuestion(
+                    id = "ent_s2_t3_q6",
+                    scenario = "A school liquid-soap team mixes chemicals correctly during Process Stage 2, yet skips testing finished liquid pH before bottling 100 one-litre jerrycans—leading three boarding students to complain of burning red hands while washing uniforms.",
+                    question = "Which specific Stage-2 / Stage-3 Quality Control check was omitted, and how should it be corrected?",
+                    options = listOf(
+                        "Check bottle label font color",
+                        "Perform pH-strip/litmus testing during mixing to neutralize excess caustic soda cleanly toward pH ~7 before filling sealed bottles",
+                        "Dilute finished soap with muddy pond water",
+                        "Double the caustic soda concentration next batch"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Testing pH during Process Control catches corrosive alkaline excess before dangerous defective soap reaches buyers."
+                ),
+                QuizQuestion(
+                    id = "ent_s2_t3_q7",
+                    scenario = "A small carpentry and furniture workshop in Mbale piles resin-soaked wood shavings beside an unguarded circular saw belt while its sole fire bucket stands empty and filled with trash wrappers.",
+                    question = "Which THREE OSH workplace safety corrections reduce catastrophic workshop injury and fire risks immediately?",
+                    options = listOf(
+                        "Lock emergency doors tightly during working hours",
+                        "Install fixed blade/belt guards on saws, keep dry sand buckets/serviced fire extinguishers unobstructed, and repurpose clean sawdust/shavings daily (e.g., briquettes)",
+                        "Encourage apprentices to saw wearing loose unbuttoned sleeves",
+                        "Turn off workshop lighting to save power"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Machine guarding, accessible fire-fighting gear, and prompt sawdust housekeeping protect workers while turning offcuts into briquette value."
                 )
             )
         ),
@@ -663,63 +834,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s3_t1_q1",
-                    scenario = "A youth fruit-drying workshop in Jinja pays Fixed Costs (workshop rent, manager salary, license) of UGX 600,000 per month. Each dried-pineapple pack sells at UGX 5,000 and costs UGX 3,000 in pineapples, solar bags, and labels.",
-                    question = "How many packs must they sell monthly to break even, and how many packs are needed to earn a UGX 400,000 profit?",
+                    scenario = "A youth fruit-drying workshop in Jinja incurs Fixed Costs (rent, manager salary, annual license) of UGX 750,000 per month. Each 200 g pack of dried pineapple sells at UGX 6,000 and incurs Variable Costs (fresh fruit, solar pouches, labels) of UGX 3,500.",
+                    question = "How many packs must the workshop sell monthly to Break Even, and how many packs must it sell to reach a UGX 500,000 target profit?",
                     options = listOf(
-                        "200 packs break-even; 300 packs for target profit",
-                        "300 packs break-even; 500 packs for UGX 400,000 target profit",
-                        "120 packs break-even; 200 packs for target profit",
-                        "600 packs break-even; 1,000 packs for target profit"
+                        "200 packs break-even; 400 packs target profit",
+                        "300 packs break-even; 500 packs for UGX 500,000 target profit",
+                        "125 packs break-even; 208 packs target profit",
+                        "500 packs break-even; 750 packs target profit"
                     ),
                     correctIndex = 1,
-                    explanation = "Contribution/pack = 5,000 − 3,000 = 2,000. BEQ = 600,000 ÷ 2,000 = 300 packs. Target output = (600,000 + 400,000) ÷ 2,000 = 500 packs."
+                    explanation = "Contribution/pack = 6,000 − 3,500 = UGX 2,500. BEQ = 750,000 ÷ 2,500 = 300 packs. Target output = (750,000 + 500,000) ÷ 2,500 = 500 packs."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t1_q2",
-                    scenario = "A bank credit officer opens a young entrepreneur's 25-page business plan and wants to decide within two minutes whether the project merits full reading: she checks what problem is solved, capital requested, and expected payback.",
-                    question = "Which section placed at the front of the business plan gives the banker this rapid overview?",
-                    options = listOf("The Appendix", "The Executive Summary", "The Daily Stock Card", "The Factory Floor Layout"),
+                    scenario = "Opening a young entrepreneur's 28-page bakery financing proposal, a busy Stanbic/SACCO loan officer wants to verify within ninety seconds what unmet customer problem is solved, capital requested, and projected payback period before reading detailed tables.",
+                    question = "Which section placed at the front of the Business Plan delivers that rapid decision-making brief?",
+                    options = listOf(
+                        "The Supporting Appendices",
+                        "The Executive Summary (drafted last once numbers balance, placed first)",
+                        "The Weekly Stock Card",
+                        "The Kitchen Floor Plan"
+                    ),
                     correctIndex = 1,
-                    explanation = "Although written last after figures are finalized, the Executive Summary opens the plan to win busy investors' attention."
+                    explanation = "Written last after financial tables are verified yet positioned first, the Executive Summary hooks busy financiers rapidly."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t1_q3",
-                    scenario = "An entrepreneur has UGX 3,000,000 cash. He spends all UGX 3,000,000 on machines, shop renovations, and URSB registration on Day 1, leaving UGX 0 for raw flour, power tokens, or first-month salaries.",
-                    question = "Which critical component of Startup Capital did he dangerously omit?",
+                    scenario = "With UGX 4,000,000 startup savings, a graduate spends all UGX 4,000,000 on bakery ovens, glass counters, and URSB/KCCA registrations on opening week, leaving UGX 0 set aside for wheat flour, yeast, power tokens, or first-month bakers' wages.",
+                    question = "Which indispensable component of Startup Capital did he overlook, risking instant shutdown despite brand-new equipment?",
                     options = listOf(
-                        "Fixed Assets",
-                        "Initial Working Capital buffer",
-                        "Pre-operating costs",
-                        "Shareholder dividends"
+                        "Fixed Assets investment",
+                        "Initial Working Capital buffer to sustain operations before steady customer receipts arrive",
+                        "Pre-operating registration costs",
+                        "Annual shareholder dividends"
                     ),
                     correctIndex = 1,
-                    explanation = "Without initial Working Capital for raw inputs, utilities, and early wages, shiny machines sit idle and fail."
+                    explanation = "Startup Capital must budget Fixed Assets, Pre-operating fees, AND an adequate Working Capital reserve for initial inputs and salaries."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t1_q4",
-                    scenario = "Looking at a Cash-Flow Budget for January–March: January Closing Cash is +UGX 400,000; February receipts are UGX 900,000 while supplier/rent payments jump to UGX 1,500,000.",
-                    question = "What Closing Cash balance appears for February, and what planning advantage did the cash-flow forecast provide?",
+                    scenario = "Reviewing a Q1 Cash-Flow Budget for a dairy kiosk: January closes with +UGX 450,000 cash. In February, expected inflows total UGX 1,100,000 while supplier restocking, school-term rent, and fridge repairs require UGX 1,850,000 in cash outflows.",
+                    question = "What Closing Cash balance appears for February, and how does preparing the forecast help management act ahead of time?",
                     options = listOf(
-                        "+UGX 200,000 surplus",
-                        "−UGX 200,000 deficit—warning the owner weeks ahead to arrange an overdraft, delay non-urgent buys, or chase credit debtors",
-                        "+UGX 1,300,000 surplus",
-                        "Zero cash change"
+                        "+UGX 300,000 surplus; requires zero action",
+                        "−UGX 300,000 cash deficit; alerts the owner weeks early to chase overdue debtors, defer non-urgent buys, or arrange a short-term SACCO bridge loan",
+                        "+UGX 1,550,000 surplus",
+                        "Zero cash movement"
                     ),
                     correctIndex = 1,
-                    explanation = "Opening (400,000) + Inflows (900,000) − Outflows (1,500,000) = −UGX 200,000; forecasting alerts management before cash runs out."
+                    explanation = "Closing Cash = 450,000 + 1,100,000 − 1,850,000 = −UGX 300,000; forecasting spots deficits early enough to stabilize liquidity."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t1_q5",
-                    scenario = "When preparing a business plan for a Kampala bridal salon, the owner conducts a SWOT analysis: notes skilled stylists (S), high rent on Kampala Road (W), growing weekend wedding market (O), and fierce nearby competition (T).",
-                    question = "Where inside a SWOT table does 'growing weekend wedding market' belong, and why?",
+                    scenario = "While compiling a Business Plan for a Kampala bridal and tailoring studio, the founder maps four observations: (1) highly skilled seamstresses, (2) steep city-centre shop rent, (3) surging demand for weekend traditional Kwanjula gowns, and (4) aggressive nearby discount tailors.",
+                    question = "In a SWOT matrix, how are observations (1), (2), (3), and (4) classified accurately?",
                     options = listOf(
-                        "Strength (internal)",
-                        "Opportunity (positive external market trend the salon can capture)",
-                        "Weakness (internal)",
-                        "Threat (external hazard)"
+                        "All four are external market threats",
+                        "(1) Internal Strength, (2) Internal Weakness, (3) External Opportunity, (4) External Threat",
+                        "(1) External Opportunity, (2) External Threat, (3) Internal Strength, (4) Internal Weakness",
+                        "(1) and (2) are external forces; (3) and (4) are internal"
                     ),
                     correctIndex = 1,
-                    explanation = "Strengths and Weaknesses are internal to the firm; Opportunities and Threats are external market forces."
+                    explanation = "SWOT separates controllable internal traits (Strengths, Weaknesses) from external environment factors (Opportunities, Threats)."
+                ),
+                QuizQuestion(
+                    id = "ent_s3_t1_q6",
+                    scenario = "A Mukono poultry feed mixer's Break-Even Sales volume is calculated at 150 sacks per month. In a normal month the firm actually sells 210 sacks at UGX 80,000 per sack.",
+                    question = "What is the business's monthly Margin of Safety in both sacks and UGX revenue?",
+                    options = listOf(
+                        "150 sacks; UGX 12,000,000",
+                        "60 sacks (210 − 150); UGX 4,800,000 revenue cushion before losses start",
+                        "210 sacks; UGX 16,800,000",
+                        "360 sacks; UGX 28,800,000"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Margin of Safety = Actual/Expected Sales − Break-Even Sales = 210 − 150 = 60 sacks (60 × 80,000 = UGX 4,800,000)."
+                ),
+                QuizQuestion(
+                    id = "ent_s3_t1_q7",
+                    scenario = "During a UCE business-plan review, a club classifies monthly shop rent (UGX 350,000), trading license fee (UGX 120,000/yr), plastic packaging bottles per unit (UGX 300), and honey raw material per jar (UGX 2,200) indiscriminately as 'Fixed Costs'.",
+                    question = "How must the club reclassify these costs accurately before running Break-Even calculations?",
+                    options = listOf(
+                        "Classify packaging and honey as Fixed Costs because prices rarely shift weekly",
+                        "Keep rent and license as Fixed Costs (constant regardless of output), and classify bottles + honey as Variable Costs (rising strictly per unit produced)",
+                        "Combine all four into Startup Fixed Assets",
+                        "Exclude Fixed Costs from Break-Even formulas"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Break-even accuracy depends on separating period Fixed Costs from per-unit Variable Costs that scale directly with output."
                 )
             )
         ),
@@ -766,63 +968,89 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s3_t2_q1",
-                    scenario = "A bookshop in Entebbe reports for 2025: Sales UGX 20,000,000; Opening Stock UGX 3,000,000; Purchases UGX 11,500,000; Purchase Returns UGX 500,000; Closing Stock UGX 2,000,000; Rent & Wages UGX 4,500,000.",
-                    question = "What are the bookshop's Cost of Goods Sold (COGS) and Net Profit?",
+                    scenario = "An Entebbe textbook shop records for the year ended 31 December 2025: Gross Sales UGX 24,000,000; Sales Returns UGX 1,000,000; Opening Stock UGX 3,200,000; Purchases UGX 13,500,000; Carriage Inwards UGX 500,000; Purchase Returns UGX 700,000; Closing Stock UGX 2,500,000; Rent & Wages UGX 4,800,000.",
+                    question = "Calculate the shop's Net Sales, Cost of Goods Sold (COGS), and final Net Profit accurately.",
                     options = listOf(
-                        "COGS UGX 14,000,000; Net Profit UGX 1,500,000",
-                        "COGS UGX 12,000,000; Net Profit UGX 3,500,000",
-                        "COGS UGX 12,500,000; Net Profit UGX 3,000,000",
-                        "COGS UGX 8,000,000; Net Profit UGX 7,500,000"
+                        "Net Sales UGX 23,000,000; COGS UGX 13,500,000; Net Profit UGX 4,700,000",
+                        "Net Sales UGX 23,000,000; COGS UGX 14,000,000; Net Profit UGX 4,200,000",
+                        "Net Sales UGX 24,000,000; COGS UGX 14,000,000; Net Profit UGX 5,200,000",
+                        "Net Sales UGX 23,000,000; COGS UGX 16,500,000; Net Profit UGX 1,700,000"
                     ),
                     correctIndex = 1,
-                    explanation = "Net Purchases = 11,500,000 − 500,000 = 11,000,000. COGS = 3,000,000 + 11,000,000 − 2,000,000 = 12,000,000. Gross Profit = 20M − 12M = 8,000,000. Net Profit = 8,000,000 − 4,500,000 = UGX 3,500,000."
+                    explanation = "Net Sales = 24M − 1M = 23M. Net Purchases = 13.5M + 0.5M − 0.7M = 13.3M. COGS = 3.2M + 13.3M − 2.5M = 14.0M. Gross Profit = 23M − 14M = 9.0M. Net Profit = 9.0M − 4.8M = UGX 4,200,000."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t2_q2",
-                    scenario = "On 31 December, a carpentry workshop owns Machinery UGX 6,000,000, Timber Stock UGX 1,500,000, Debtors UGX 900,000, and Cash at Bank UGX 1,600,000. It owes Trade Creditors UGX 1,200,000 and a 3-year Bank Loan UGX 2,800,000.",
-                    question = "What are the workshop's Owner's Capital and Working Capital?",
+                    scenario = "On 31 December 2025, a carpentry workshop owns Machinery UGX 6,500,000, Timber Stock UGX 1,800,000, Trade Debtors UGX 900,000, and Cash at Bank UGX 1,800,000. Its obligations include Trade Creditors UGX 1,500,000 and a 3-year Bank Loan of UGX 3,000,000.",
+                    question = "Compute the workshop's Owner's Capital (via A = C + L) and Working Capital.",
                     options = listOf(
-                        "Capital UGX 10,000,000; Working Capital UGX 4,000,000",
-                        "Capital UGX 6,000,000; Working Capital UGX 2,800,000",
-                        "Capital UGX 6,000,000; Working Capital UGX 1,200,000",
-                        "Capital UGX 4,000,000; Working Capital UGX 2,800,000"
+                        "Capital UGX 11,000,000; Working Capital UGX 4,500,000",
+                        "Capital UGX 6,500,000; Working Capital UGX 3,000,000",
+                        "Capital UGX 6,500,000; Working Capital UGX 1,500,000",
+                        "Capital UGX 8,000,000; Working Capital UGX 3,000,000"
                     ),
                     correctIndex = 1,
-                    explanation = "Total Assets = 6M + 1.5M + 0.9M + 1.6M = 10,000,000. Liabilities = 1.2M + 2.8M = 4,000,000 → Capital = 10M − 4M = 6,000,000. Current Assets = 1.5M + 0.9M + 1.6M = 4,000,000; Working Capital = 4,000,000 − 1,200,000 = UGX 2,800,000."
+                    explanation = "Total Assets = 6.5M + 1.8M + 0.9M + 1.8M = 11.0M. Total Liabilities = 1.5M + 3.0M = 4.5M → Capital = 11.0M − 4.5M = 6,500,000. Current Assets = 4.5M; Working Capital = 4.5M − 1.5M = UGX 3,000,000."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t2_q3",
-                    scenario = "A boutique started the year with Capital UGX 5,000,000, earned Net Profit UGX 2,200,000 during the year, and the owner withdrew UGX 700,000 cash for personal family school fees.",
-                    question = "What is the Closing Owner's Capital shown on the year-end Balance Sheet?",
-                    options = listOf("UGX 7,200,000", "UGX 6,500,000", "UGX 5,700,000", "UGX 4,300,000"),
+                    scenario = "A Kampala tailoring firm began January with Owner's Capital of UGX 5,400,000, generated Net Profit of UGX 2,600,000 during the year, and recorded total Owner Drawings of UGX 900,000 in cash and fabric taken home.",
+                    question = "What Closing Owner's Capital must appear on the Balance Sheet as at 31 December?",
+                    options = listOf("UGX 8,000,000", "UGX 7,100,000", "UGX 6,300,000", "UGX 4,500,000"),
                     correctIndex = 1,
-                    explanation = "Closing Capital = Opening Capital (5,000,000) + Net Profit (2,200,000) − Drawings (700,000) = UGX 6,500,000."
+                    explanation = "Closing Capital = Opening Capital (5,400,000) + Net Profit (2,600,000) − Drawings (900,000) = UGX 7,100,000."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t2_q4",
-                    scenario = "A wholesaler notices on her Balance Sheet that Current Assets total UGX 3,000,000 while Current Liabilities (unpaid suppliers and bank overdraft due next week) total UGX 5,500,000, even though she owns a UGX 40M building.",
-                    question = "What immediate danger does her negative Working Capital (−UGX 2,500,000) reveal?",
+                    scenario = "Inspecting a Lira agro-vet's Balance Sheet, a bank credit officer finds Current Assets = UGX 3,200,000 while Current Liabilities due within 30 days (unpaid suppliers + bank overdraft) = UGX 5,600,000, even though the shop owns a UGX 45,000,000 plot.",
+                    question = "What acute operational risk does the negative Working Capital (−UGX 2,400,000) and Current Ratio (~0.57:1) warn of?",
                     options = listOf(
-                        "Excess idle bank cash",
-                        "Severe short-term liquidity crisis—risk of defaulting on imminent supplier bills unless debtors are collected or short-term finance restructured",
-                        "Zero fixed assets",
-                        "Too little rent revenue"
+                        "Idle bank surplus",
+                        "Severe short-term liquidity crunch risking default on imminent supplier bills unless debtors pay promptly or short-term finance is restructured",
+                        "Zero fixed asset backing",
+                        "Overstated Net Sales"
                     ),
                     correctIndex = 1,
-                    explanation = "Negative working capital means short-term obligations exceed liquid current assets, risking operational paralysis despite owning fixed property."
+                    explanation = "Negative Working Capital (Current Ratio < 1:1) signals insufficient liquid assets to settle upcoming short-term debts regardless of fixed land wealth."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t2_q5",
-                    scenario = "While preparing final accounts for a grocery store, a student trainee mistakenly puts 'Rent Expense UGX 2,400,000' under Fixed Assets on the Balance Sheet instead of the Income Statement.",
-                    question = "Why must Rent Expense go into the Profit & Loss section of the Income Statement instead?",
+                    scenario = "While compiling year-end final accounts for a Gulu grocery store, a student intern records 'Shop Rent Expense UGX 2,400,000' under Non-Current Assets on the Balance Sheet instead of subtracting it in the Profit & Loss section of the Income Statement.",
+                    question = "Why is putting Rent Expense on the Balance Sheet an accounting error, and how does it distort Net Profit?",
                     options = listOf(
-                        "Rent is an ongoing operating period expense consumed during the year, not a long-term resource owned",
-                        "Balance Sheets never record money",
-                        "Expenses increase Gross Profit",
-                        "Landlords forbid Income Statements"
+                        "Balance Sheets record liabilities only",
+                        "Rent is a period operating expense consumed during the year; placing it on the Balance Sheet artificially overstates both Total Assets and Net Profit by UGX 2,400,000",
+                        "Rent increases Closing Stock valuation",
+                        "Expenses belong inside Gross Sales"
                     ),
-                    correctIndex = 0,
-                    explanation = "Expenses consumed during the accounting period reduce Net Profit in the Income Statement rather than sitting as Balance Sheet assets."
+                    correctIndex = 1,
+                    explanation = "Omitting an operating expense from the Income Statement inflates Net Profit while misclassifying a spent cost as an enduring Balance Sheet asset."
+                ),
+                QuizQuestion(
+                    id = "ent_s3_t2_q6",
+                    scenario = "Two rival hardware shops earn identical Net Profit of UGX 3,000,000 on Net Sales of UGX 20,000,000. Shop A records Current Assets of UGX 8,000,000 and Current Liabilities of UGX 4,000,000; Shop B has Current Assets of UGX 4,200,000 and Current Liabilities of UGX 4,000,000.",
+                    question = "Comparing their Current Ratios against the healthy ~2:1 liquidity benchmark, which shop holds safer short-term buffer and why?",
+                    options = listOf(
+                        "Shop B (1.05:1) is safer because lower ratios earn extra bank interest",
+                        "Shop A (2:1 ratio — UGX 2 of current assets per UGX 1 of current liability) comfortably settles bills even if some stock sells slowly",
+                        "Both shops face identical solvency risk because Net Profit matches",
+                        "Shop A should sell off its bank balance immediately"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Shop A meets the standard 2:1 Current Ratio (8M ÷ 4M), giving ample working capital cushion above Shop B's razor-thin 1.05:1."
+                ),
+                QuizQuestion(
+                    id = "ent_s3_t2_q7",
+                    scenario = "A dairy processor purchases a UGX 10,000,000 stainless cooling tank expected to last 5 years with zero scrap value, yet forgets to include annual depreciation (UGX 2,000,000/yr) in year-end operating expenses.",
+                    question = "Why must depreciation be charged in the Profit & Loss account, and how does omitting it mislead the owner?",
+                    options = listOf(
+                        "Depreciation adds cash into the bank drawer",
+                        "Depreciation allocates asset wear-and-tear cost over its useful life; omitting it exaggerates Net Profit by UGX 2,000,000 and hides replacement needs",
+                        "Equipment never loses economic value in Uganda",
+                        "Depreciation belongs inside Trade Creditors"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Charging annual depreciation matches fixed-asset wear against annual revenues so Net Profit isn't artificially inflated."
                 )
             )
         ),
@@ -868,58 +1096,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s3_t3_q1",
-                    scenario = "A VAT-registered stationery wholesaler in Kampala buys reams of paper from a mill for UGX 2,000,000 (excluding VAT) paying 18% Input VAT, and sells them to schools for UGX 2,500,000 (excluding VAT) charging 18% Output VAT.",
-                    question = "How much net VAT must the wholesaler remit to URA for this batch?",
-                    options = listOf("UGX 450,000", "UGX 360,000", "UGX 90,000", "UGX 500,000"),
-                    correctIndex = 2,
-                    explanation = "Output VAT = 18% × 2,500,000 = 450,000. Input VAT = 18% × 2,000,000 = 360,000. Net VAT remitted = 450,000 − 360,000 = UGX 90,000."
+                    scenario = "A VAT-registered Kampala stationery wholesaler buys reams of paper from an industrial mill for UGX 2,400,000 (excluding VAT), paying 18% Input VAT on the purchase invoice, and resells the full batch to secondary schools for UGX 3,100,000 (excluding VAT), issuing EFRIS tax invoices charging 18% Output VAT.",
+                    question = "What Output VAT, Input VAT, and Net VAT payable to URA result from this batch?",
+                    options = listOf(
+                        "Output UGX 432,000; Input UGX 558,000; Net Refund UGX 126,000",
+                        "Output UGX 558,000; Input UGX 432,000; Net VAT payable UGX 126,000",
+                        "Output UGX 558,000; Input UGX 0; Net VAT payable UGX 558,000",
+                        "Output UGX 360,000; Input UGX 270,000; Net VAT payable UGX 90,000"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Output VAT = 18% × 3,100,000 = 558,000; Input VAT = 18% × 2,400,000 = 432,000; Net VAT remitted = 558,000 − 432,000 = UGX 126,000."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t3_q2",
-                    scenario = "A timber dealer owns a workshop worth UGX 60,000,000 but insures it against fire for only UGX 30,000,000 to pay lower annual premiums. A small electrical fire damages UGX 10,000,000 worth of timber.",
-                    question = "Applying the insurance Average Clause, how much will the insurer compensate?",
-                    options = listOf("UGX 30,000,000", "UGX 10,000,000", "UGX 5,000,000", "UGX 60,000,000"),
+                    scenario = "A timber workshop in Jinja holds machinery and lumber valued at UGX 80,000,000, yet the owner insures the premises against fire for only UGX 40,000,000 to cut annual premiums. Months later, a localized electrical fire destroys UGX 14,000,000 worth of timber.",
+                    question = "Applying the insurance Average Clause and Indemnity principle, how much compensation will the insurer pay?",
+                    options = listOf(
+                        "UGX 40,000,000",
+                        "UGX 14,000,000",
+                        "UGX 7,000,000",
+                        "UGX 28,000,000"
+                    ),
                     correctIndex = 2,
-                    explanation = "Because the shop was insured for half its value (30M / 60M = 1/2), Average Clause limits payout to 1/2 × 10,000,000 = UGX 5,000,000."
+                    explanation = "Claim = (Sum Insured ÷ True Value) × Loss = (40,000,000 ÷ 80,000,000) × 14,000,000 = 1/2 × 14,000,000 = UGX 7,000,000."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t3_q3",
-                    scenario = "When applying for burglary insurance on his electronics shop, Kato deliberately hides the fact that the back window has broken bars and no night guard. After thieves enter through that unbarred window, the insurer rejects the claim.",
-                    question = "Which foundational principle of insurance gives the company legal grounds to void the policy?",
+                    scenario = "When applying for burglary insurance on an electronics shop in Mbarara, the proprietor answers 'No' on the proposal form regarding missing rear window grilles and admits no security guard works overnight. Two months later burglars enter specifically through that unbarred rear window.",
+                    question = "Which foundational principle of insurance entitles the underwriter to reject the claim and void the policy?",
                     options = listOf(
-                        "Subrogation",
-                        "Breach of Utmost Good Faith (Uberrimae Fidei) by concealing material risk facts",
-                        "Presumptive tax evasion",
-                        "Proximate profit"
+                        "Principle of Subrogation",
+                        "Breach of Utmost Good Faith (Uberrimae Fidei) by concealing material physical risk facts",
+                        "Average Clause under-valuation",
+                        "Presumptive tax deduction"
                     ),
                     correctIndex = 1,
-                    explanation = "Applicants must truthfully disclose all material facts affecting risk; concealing known security defects invalidates coverage."
+                    explanation = "Utmost Good Faith legally requires applicants to disclose all material hazards truthfully so underwriters price risk accurately."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t3_q4",
-                    scenario = "A pharmacy owner buys comprehensive fire insurance ONLY on his neighbor's unrelated supermarket across the street hoping to collect payout if the neighbor's shop ever burns.",
-                    question = "Why will no licensed Ugandan insurer allow this policy?",
+                    scenario = "Seeing frequent roadside fires at a busy trading centre, an opportunist trader tries to buy fire insurance exclusively on his neighbor's unrelated textile warehouse across the street hoping to collect payout if a fire breaks out next door.",
+                    question = "Why will every IRA-licensed Ugandan insurance company decline to issue that policy?",
                     options = listOf(
-                        "Supermarkets cannot burn",
-                        "Lack of Insurable Interest—you can only insure assets where you directly suffer financial loss if damaged",
-                        "Because VAT is 18%",
-                        "Because EFRIS forbids it"
+                        "Textiles cannot legally be insured in Uganda",
+                        "Absence of Insurable Interest—policyholders may only insure property or lives where they personally suffer direct financial loss upon damage",
+                        "Because EFRIS bans commercial fire policies",
+                        "Because VAT excludes cross-street buildings"
                     ),
                     correctIndex = 1,
-                    explanation = "Insurable Interest prevents gambling on another person's misfortune by requiring a direct legal/financial stake."
+                    explanation = "Insurable Interest distinguishes legitimate protection from gambling on damage to someone else's asset."
                 ),
                 QuizQuestion(
                     id = "ent_s3_t3_q5",
-                    scenario = "An employer in Jinja runs a metal fabrication plant where workers regularly operate angle grinders. Besides buying Workers' Compensation insurance, he supplies safety goggles, ear defenders, insulated boots, and fire extinguishers.",
-                    question = "Which two complementary risk-management strategies is the employer combining?",
+                    scenario = "A steel fabrication workshop in Mukono equips grinders with safety goggles, insulated boots, ear defenders, and wall-mounted fire extinguishers while simultaneously purchasing a Workers' Compensation policy and Motor Third-Party insurance for its delivery pickup.",
+                    question = "Which two complementary risk-management strategies is the workshop combining?",
                     options = listOf(
-                        "Risk ignorance and tax evasion",
-                        "Risk Reduction (PPE/fire gear lowering accident frequency) and Risk Transfer (Workers' Compensation insurance)",
-                        "Risk hoarding and gambling",
-                        "Credit control only"
+                        "Tax evasion and under-insurance",
+                        "Risk Reduction (PPE and fire safety gear cutting accident probability) paired with Risk Transfer (buying insurance policies)",
+                        "Risk hoarding and speculation",
+                        "Credit discounting only"
                     ),
                     correctIndex = 1,
-                    explanation = "Physical safety controls reduce injury occurrence while insurance transfers catastrophic financial liability."
+                    explanation = "Safety gear prevents frequent workplace harm (Risk Reduction) while insurance shifts catastrophic financial payouts (Risk Transfer)."
+                ),
+                QuizQuestion(
+                    id = "ent_s3_t3_q6",
+                    scenario = "A profitable registered private bakery company reports UGX 10,000,000 taxable net profit for the year (Corporate Income Tax = 30%), while paying its manager UGX 450,000 monthly (above the UGX 235,000 PAYE threshold) and selling loaves to walk-in shoppers using EFRIS receipts.",
+                    question = "Distinguish correctly between the company's Direct taxes and Indirect taxes in this scenario.",
+                    options = listOf(
+                        "Corporate Tax is indirect while VAT is direct",
+                        "Corporate Income Tax (30% = UGX 3,000,000) and PAYE deducted from salary are Direct taxes; VAT collected via EFRIS from customers is an Indirect tax",
+                        "Both VAT and Corporate Income Tax are voluntary donations",
+                        "Only employees pay taxes while registered companies never owe URA"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Direct taxes fall directly on income/profit earners (Corporate Tax, PAYE), while indirect consumption taxes like VAT are passed to buyers in price."
+                ),
+                QuizQuestion(
+                    id = "ent_s3_t3_q7",
+                    scenario = "After an insured shop delivery van worth UGX 40M is totaled by a reckless speeding truck driver, the shop's comprehensive insurer pays the shop owner full UGX 40M indemnity immediately. Next week, the shop owner attempts to sue the reckless truck driver privately to collect a second UGX 40M payout.",
+                    question = "Which insurance principle bars the shop owner from keeping a second recovery and passes recovery rights to the insurer?",
+                    options = listOf(
+                        "Utmost Good Faith",
+                        "Subrogation (paired with Indemnity—once the insurer pays full compensation, it steps into the insured's shoes to recover from the negligent party)",
+                        "Presumptive Tax",
+                        "Contribution between siblings"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Subrogation prevents double profiting under Indemnity by transferring legal recovery rights against the wrongdoer to the paying insurer."
                 )
             )
         ),
@@ -967,63 +1231,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s4_t1_q1",
-                    scenario = "A Kampala IT firm employs an assistant technician earning UGX 800,000 gross salary per month. The HR intern must calculate statutory National Social Security Fund (NSSF) contributions for this month.",
-                    question = "How much is deducted from the technician (5%) and contributed additionally by the employer (10%)?",
+                    scenario = "A Kampala IT services firm employs an assistant network technician on a written contract at UGX 900,000 gross monthly salary. Before issuing the January payslip, the junior accounts clerk must calculate statutory National Social Security Fund (NSSF) contributions under Ugandan law.",
+                    question = "How much is deducted from the technician's gross pay (5%), added by the employer (10%), and remitted to NSSF in total?",
                     options = listOf(
-                        "Employee UGX 80,000; Employer UGX 40,000",
-                        "Employee UGX 40,000; Employer UGX 80,000 (Total UGX 120,000 remitted)",
-                        "Employee UGX 120,000; Employer UGX 0",
-                        "Employee UGX 20,000; Employer UGX 20,000"
+                        "Employee UGX 90,000; Employer UGX 45,000; Total UGX 135,000",
+                        "Employee UGX 45,000; Employer UGX 90,000; Total UGX 135,000",
+                        "Employee UGX 135,000; Employer UGX 0; Total UGX 135,000",
+                        "Employee UGX 45,000; Employer UGX 45,000; Total UGX 90,000"
                     ),
                     correctIndex = 1,
-                    explanation = "5% × 800,000 = UGX 40,000 employee deduction; 10% × 800,000 = UGX 80,000 employer contribution → Total UGX 120,000."
+                    explanation = "5% × 900,000 = UGX 45,000 employee deduction; 10% × 900,000 = UGX 90,000 employer top-up; total remitted = UGX 135,000."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t1_q2",
-                    scenario = "Three candidates apply for an accountant post at an Mbale coffee union. The manager skips interviews and hires his untrained brother-in-law, who soon fails to reconcile bank statements and loses supplier receipts.",
-                    question = "Which hiring failure damaged the cooperative, and which HR steps prevent it?",
+                    scenario = "When three qualified accountants apply for a finance officer vacancy at an Mbale coffee union, the manager skips shortlisting and interviews altogether to appoint his untrained cousin, who soon misfiles supplier invoices and overlooks tax deadlines.",
+                    question = "Which recruitment principle was violated, and which HR controls prevent this costly error?",
                     options = listOf(
-                        "Excess induction; abolish contracts",
-                        "Nepotism replacing merit-based Job Description screening, structured interviewing, and reference checks",
-                        "Too many NSSF payments",
-                        "Democratic brainstorming"
+                        "Over-reliance on annual leave; abolish written contracts",
+                        "Nepotism replacing transparent Job Description/Person Specification screening, structured competency interviews, and verified reference checks",
+                        "Excessive employee NSSF contributions",
+                        "Providing workplace induction"
                     ),
                     correctIndex = 1,
-                    explanation = "Transparent recruitment based on clear Person Specifications and merit interviews prevents costly incompetence."
+                    explanation = "Merit recruitment guided by clear Person Specifications, objective interviews, and reference checks secures competent staff."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t1_q3",
-                    scenario = "After working continuously for 18 months at a commercial poultry farm, a female supervisor gives birth and requests maternity leave, while her supervisor threatens to stop her pay completely.",
-                    question = "Under Uganda's Employment Act (2006), what is her statutory maternity right?",
+                    scenario = "After working continuously for eighteen months on a commercial dairy farm in Mbarara, a female quality supervisor delivers a baby and requests maternity leave, only for the farm manager to threaten docking her salary completely while she is away.",
+                    question = "Under Uganda's Employment Act (2006), what statutory maternity benefit must the employer honor?",
                     options = listOf(
-                        "No leave exists in private farms",
-                        "60 working days of paid maternity leave (with job protection)",
-                        "3 days unpaid leave only",
-                        "Automatic dismissal"
+                        "Private agricultural firms are exempt from maternity protections",
+                        "60 working days of fully paid maternity leave alongside job security upon return",
+                        "10 unpaid days at the manager's discretion",
+                        "Mandatory contract termination after childbirth"
                     ),
                     correctIndex = 1,
-                    explanation = "Uganda's Employment Act guarantees female employees 60 working days of fully paid maternity leave and protection from dismissal."
+                    explanation = "Uganda's Employment Act mandates 60 working days of paid maternity leave and protects new mothers against unfair dismissal."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t1_q4",
-                    scenario = "On a new welder's very first morning at a metal workshop, the owner hands him an angle grinder without explaining guard locks, safety switches, or emergency exits, resulting in a cut hand within two hours.",
-                    question = "Which crucial HR onboarding step did the workshop neglect?",
-                    options = listOf("Annual appraisal", "Structured workplace Induction / Orientation", "NSSF retirement payout", "Dividend declaration"),
+                    scenario = "On his very first morning at a metal fabrication workshop in Jinja, a newly hired young welder is told to start cutting steel rods with a heavy angle grinder without any briefing on guard locks, eye shields, electrical isolators, or fire exits—suffering a lacerated palm within two hours.",
+                    question = "Which vital HR onboarding step did the workshop neglect before assigning live machinery?",
+                    options = listOf(
+                        "Annual performance bonus calculation",
+                        "Structured workplace Induction / Orientation covering OSH safety protocols and operational rules",
+                        "Quarterly dividend distribution",
+                        "Capital gains valuation"
+                    ),
                     correctIndex = 1,
-                    explanation = "Proper induction trains new hires on equipment safety, emergency rules, and daily workflows before starting live work."
+                    explanation = "Induction equips new recruits with safety procedures, machine safeguards, and workplace expectations before live work."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t1_q5",
-                    scenario = "At a restaurant experiencing rude waiters and slow orders, the owner starts shouting insults at staff in front of dining guests whenever a plate arrives late, causing three good cooks to quit that month.",
-                    question = "Which leadership and motivation adjustments would better retain staff and improve service?",
+                    scenario = "When service delays hit a busy restaurant in Entebbe, the proprietor routinely yells personal insults at waiters in front of dining customers whenever meals arrive late, prompting three skilled cooks and two servers to resign within three weeks.",
+                    question = "Which shift in leadership style and performance management would rebuild morale and lower staff turnover?",
                     options = listOf(
-                        "Shout louder during dinner rush",
-                        "Hold private constructive coaching/appraisals, consult staff on kitchen bottlenecks (Democratic style), and reward punctual teamwork",
-                        "Withhold salaries completely",
-                        "Ban communication between cooks and waiters"
+                        "Withhold tips during busy weekend shifts",
+                        "Conduct private constructive appraisals, invite kitchen-floor teamwork solutions (Democratic style), and recognize reliable service",
+                        "Stop training new recruits completely",
+                        "Ban waiters from speaking with chefs during service"
                     ),
                     correctIndex = 1,
-                    explanation = "Respectful private feedback, participative problem solving, and positive recognition build morale and retention."
+                    explanation = "Private developmental feedback, participative team problem-solving, and non-monetary/monetary recognition motivate lasting loyalty."
+                ),
+                QuizQuestion(
+                    id = "ent_s4_t1_q6",
+                    scenario = "At 11:15 AM inside a textile workshop, oily lint sparks an electrical fire beside three sewing machines, requiring instant evacuation and extinguisher use; later that Friday afternoon, management wants workers' creative ideas for cutting fabric offcut waste.",
+                    question = "Which two distinct leadership styles suit the morning emergency and Friday's waste-reduction meeting respectively?",
+                    options = listOf(
+                        "Laissez-faire during the fire; Autocratic during Friday brainstorming",
+                        "Autocratic (decisive immediate command) during the fire emergency; Democratic (participative consultation) for Friday's improvement ideas",
+                        "Democratic voting while flames spread; Laissez-faire forever",
+                        "Autocratic hostility in both situations"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Crises demand fast autocratic safety directives, while workflow innovation thrives under democratic staff participation."
+                ),
+                QuizQuestion(
+                    id = "ent_s4_t1_q7",
+                    scenario = "After working uninterruptedly for twelve full months at a Kampala logistics company, a delivery coordinator earns UGX 700,000 monthly and asks HR for paid annual rest leave, plus complains that his coworker regularly gets paid wages three weeks late in unrecorded cash envelopes.",
+                    question = "Which two statutory Employment Act and payroll standards must the company uphold?",
+                    options = listOf(
+                        "Refuse annual leave until year five and continue unrecorded cash envelopes",
+                        "Grant at least 21 working days of paid annual leave after 12 months' continuous service, and pay wages reliably on agreed dates via traceable records",
+                        "Substitute 4 days paternity leave for all staff annual leave",
+                        "Deduct 50% NSSF only in December"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Uganda's Employment Act provides 21 working days paid annual leave after 12 months and timely, transparent wage payment."
                 )
             )
         ),
@@ -1069,58 +1364,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s4_t2_q1",
-                    scenario = "A young teacher saves UGX 500,000 and buys 1,000 listed shares on the Uganda Securities Exchange at UGX 500 each. At year-end the company pays a UGX 40 dividend per share, and its share price climbs to UGX 580.",
-                    question = "What total income (Dividend + Capital Gain) has the teacher generated if she sells at UGX 580?",
-                    options = listOf("UGX 40,000", "UGX 80,000", "UGX 120,000", "UGX 580,000"),
+                    scenario = "A secondary-school teacher saves UGX 600,000 and buys 1,200 listed shares on the Uganda Securities Exchange (USE) at UGX 500 each through a licensed CMA broker. At year-end the firm declares a dividend of UGX 45 per share, after which the market price climbs to UGX 590 and she sells all 1,200 shares.",
+                    question = "What total gross income (Dividends + Capital Gain) did the teacher earn from this equity investment?",
+                    options = listOf(
+                        "UGX 54,000",
+                        "UGX 108,000",
+                        "UGX 162,000",
+                        "UGX 708,000"
+                    ),
                     correctIndex = 2,
-                    explanation = "Dividend = 1,000 × 40 = 40,000. Capital Gain = 1,000 × (580 − 500) = 80,000. Total return = 40,000 + 80,000 = UGX 120,000."
+                    explanation = "Dividend = 1,200 × 45 = UGX 54,000. Capital Gain = 1,200 × (590 − 500) = UGX 108,000. Total gain = 54,000 + 108,000 = UGX 162,000."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t2_q2",
-                    scenario = "A social-media message promises 'Double your cash in 48 hours via Forex Crypto Club—send UGX 200,000 to an unverified personal phone number!' Before parting with savings, a careful S4 graduate checks official regulators.",
-                    question = "Which Ugandan agency must license legitimate investment schemes and brokers to protect investors from Ponzi scams?",
-                    options = listOf("URSB", "Capital Markets Authority (CMA)", "UNBS", "NEMA"),
+                    scenario = "An unsolicited WhatsApp message promises 'Guaranteed 100% profit in 48 hours via VIP Gold Trading—send UGX 250,000 to this unregistered personal mobile number today!' Before sending any savings, a cautious Senior 4 graduate checks Uganda's investment regulators.",
+                    question = "Which statutory authority licenses legitimate securities brokers and Collective Investment Schemes to protect Ugandans from Ponzi scams?",
+                    options = listOf(
+                        "Uganda Registration Services Bureau (URSB)",
+                        "Capital Markets Authority (CMA)",
+                        "Uganda National Bureau of Standards (UNBS)",
+                        "National Environment Management Authority (NEMA)"
+                    ),
                     correctIndex = 1,
-                    explanation = "Always verify any collective investment scheme or broker is licensed by the Capital Markets Authority (CMA)."
+                    explanation = "Only brokers and Unit Trusts licensed by the Capital Markets Authority (CMA) are legally authorized to solicit public investments."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t2_q3",
-                    scenario = "A Ugandan processor of dried mango slices wins a buyer in Kigali, Rwanda. At Katuna One-Stop Border Post, customs officers ask for proof that the mangoes were grown and processed inside an EAC partner state before waiving 25% import duty.",
-                    question = "Which export document must the Ugandan processor present?",
+                    scenario = "A Kasese cooperative dehydrating sweet-banana slices secures a wholesale buyer in Kigali, Rwanda. Upon arriving at Katuna One-Stop Border Post, customs officials ask for proof that the snacks originate wholly from Uganda before exempting them from the 25% third-country external tariff.",
+                    question = "Which specific trade certificate allows the Ugandan processor to export across East African borders at 0% preferential customs duty?",
                     options = listOf(
-                        "A school ID card",
-                        "An EAC Certificate of Origin (plus UNBS/phytosanitary quality certificates)",
-                        "A motor third-party sticker",
-                        "A partnership deed"
+                        "A school National Identity Card",
+                        "An EAC Certificate of Origin accompanied by UNBS quality and phytosanitary clearance",
+                        "A domestic Motor Third-Party insurance sticker",
+                        "A village LC1 introduction letter"
                     ),
                     correctIndex = 1,
-                    explanation = "An EAC Certificate of Origin qualifies locally produced goods for 0% customs duty within the East African Community."
+                    explanation = "The EAC Certificate of Origin certifies regional production so qualifying Ugandan goods enter partner states duty-free."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t2_q4",
-                    scenario = "A boda-boda rider arrives to pick up a UGX 250,000 phone order from an online shop, and the buyer sends a cropped WhatsApp screenshot claiming Mobile Money was paid, urging immediate dispatch.",
-                    question = "What safe digital-commerce verification procedure protects the merchant from fraud?",
+                    scenario = "A courier arrives at an online electronics shop in Kampala to pick up a UGX 320,000 wireless speaker. Minutes later, the buyer sends a cropped screenshot over WhatsApp showing a fake 'Mobile Money Paid' alert and pushes the clerk to hand over the speaker immediately.",
+                    question = "What mandatory digital-commerce verification procedure protects the merchant against screenshot fraud?",
                     options = listOf(
-                        "Trust screenshots immediately and hand over the phone",
-                        "Log directly into the official Mobile Money merchant account / check real telco balance confirmation before releasing goods—never rely on editable screenshots",
-                        "Share the shop's Mobile Money PIN with the rider",
-                        "Delete the merchant code"
+                        "Dispatch goods immediately whenever a WhatsApp image displays a transaction ID",
+                        "Check the official business Merchant Code / telco wallet ledger directly for settled funds before releasing inventory—never trusting editable screenshots",
+                        "Text the shop's Mobile Money PIN to the courier to verify balances faster",
+                        "Accept cashless orders without any telephone or wallet verification"
                     ),
                     correctIndex = 1,
-                    explanation = "Fake payment SMS and edited screenshots are common scams; merchants must confirm actual account balance updates first."
+                    explanation = "Fraudsters fabricate payment SMS and screenshots; merchants must confirm actual cleared balance inside their official wallet/merchant portal."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t2_q5",
-                    scenario = "A conservative retired nurse wants steady, predictable interest every six months to support living expenses without risking sudden drops in stock-market prices.",
-                    question = "Which capital-market instrument suits her low-risk need better than ordinary equities?",
+                    scenario = "A cautious retired nurse wants predictable semi-annual interest payments to cover household utility bills over the next five years without risking sharp drops in stock-market share prices.",
+                    question = "Which capital-market instrument matches her low-risk income priority better than ordinary company equities?",
                     options = listOf(
-                        "Government Treasury Bonds issued via Bank of Uganda (or low-risk money-market Unit Trusts)",
-                        "Unregulated betting slips",
-                        "Speculative startup shares only",
-                        "Idle cash under a mattress"
+                        "Bank of Uganda Government Treasury Bonds (or CMA-licensed low-risk money-market Unit Trusts)",
+                        "Sports accumulator betting slips",
+                        "Unlisted speculative cryptocurrency tokens",
+                        "Storing banknotes unbanked at home"
                     ),
                     correctIndex = 0,
-                    explanation = "Treasury Bonds pay predictable fixed semi-annual coupon interest and return principal at maturity with sovereign backing."
+                    explanation = "Government Treasury Bonds pay fixed semi-annual coupon interest and return full principal at maturity with minimal default risk."
+                ),
+                QuizQuestion(
+                    id = "ent_s4_t2_q6",
+                    scenario = "A young poultry farmer wants to start investing UGX 100,000 monthly toward buying farm land in three years, yet lacks time or capital to analyze individual company balance sheets on the USE daily.",
+                    question = "Which CMA-regulated pooled vehicle lets small savers diversify across Treasury bills, bonds, and equities professionally with modest monthly deposits?",
+                    options = listOf(
+                        "An unregistered neighborhood Pyramid Club",
+                        "A Collective Investment Scheme (Unit Trust) managed by a CMA-licensed fund manager",
+                        "Issuing personal corporate debentures to strangers",
+                        "Day-trading foreign currencies on social media groups"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Unit Trusts pool modest regular savings into professionally managed, liquid, CMA-regulated portfolios."
+                ),
+                QuizQuestion(
+                    id = "ent_s4_t2_q7",
+                    scenario = "A honey exporter in Lira packs pure blossom honey in clean jars, yet her first trial shipment to Nairobi is rejected at Busia border because laboratory moisture exceeded limits, jars lacked EAN barcodes, and three crates lacked batch-expiry traceability.",
+                    question = "Under UEPB Export Readiness standards, which trio of technical gaps caused the shipment rejection?",
+                    options = listOf(
+                        "Too many USE shareholders on the board",
+                        "Failure to verify product quality/moisture standards, missing retail EAN barcoding, and absent batch-expiry traceability packaging",
+                        "Lack of domestic PAYE employee deductions",
+                        "Refusal to buy Marine Third-Party boat insurance"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Export success requires strict lab quality compliance, durable retail-ready barcodes, and traceable batch/expiry labeling."
                 )
             )
         ),
@@ -1166,68 +1497,94 @@ object EntrepreneurshipData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "ent_s4_t3_q1",
-                    scenario = "An NGO gives free solar lanterns to a village once every three years, then stops when donor funding ends; meanwhile, a local youth social enterprise sells affordable PAYG (pay-as-you-go) solar kits via mobile money, trains village technicians, and uses profits to subsidize school lighting.",
-                    question = "Why is the youth social enterprise more sustainable than one-off charity handouts?",
+                    scenario = "An international NGO distributes free solar lanterns to rural households in Kotido once every three years, then halts operations when donor grants expire, leaving families with unrepairable broken units. Nearby, a youth-founded social enterprise sells affordable pay-as-you-go solar kits via Mobile Money, trains village repair technicians, and reinvests 30% of net profits to light local UPE classrooms.",
+                    question = "Why does the youth social enterprise create far more durable community impact than intermittent donor handouts?",
                     options = listOf(
-                        "It bans local technicians",
-                        "It earns commercial sales revenue to fund operations, repairs, and ongoing social impact even without external grants",
-                        "It ignores People and Planet",
-                        "It charges illegal taxes"
+                        "It restricts spare parts exclusively to urban engineers",
+                        "It couples a self-sustaining commercial sales and maintenance revenue model with measurable social value—operating reliably after donors leave",
+                        "It ignores financial profit and relies solely on charity gifts",
+                        "It levies unofficial parish taxes on households"
                     ),
                     correctIndex = 1,
-                    explanation = "Social enterprises stay self-reliant by pairing a viable revenue model with measurable community impact."
+                    explanation = "Social enterprises fund ongoing repairs, technician wages, and community expansion out of earned commercial revenue rather than fragile temporary grants."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t3_q2",
-                    scenario = "A recycling startup in Kampala buys discarded polythene and plastic bottles from urban waste pickers at UGX 500/kg, melts them cleanly into durable footpath pavers sold to builders at UGX 35,000/m², paying staff NSSF and making UGX 1.2M monthly profit.",
-                    question = "How does this startup demonstrate the 'Triple Bottom Line'?",
+                    scenario = "A Kampala eco-startup employs twenty previously jobless youths on formal contracts with 10% employer NSSF to collect discarded polythene and PET bottles from city channels at UGX 500/kg, cleanly pressing them into interlocking footpath pavers sold to contractors at UGX 35,000/m² for UGX 1.4 million monthly net profit.",
+                    question = "How does this venture exemplify the 'Triple Bottom Line' (3Ps) in Entrepreneurship?",
                     options = listOf(
-                        "Profit only, harming neighbors",
-                        "People (fair jobs + NSSF), Planet (clearing plastic drainage waste), and Profit (UGX 1.2M sustainable earnings)",
-                        "Place, Price, Promotion",
-                        "Tax evasion and under-insurance"
+                        "Focusing strictly on short-term Profit while ignoring waste workers",
+                        "Balancing People (fair jobs + NSSF), Planet (clearing urban plastic drainage pollution), and Profit (UGX 1.4M sustainable return)",
+                        "Applying Place, Price, and Promotion without financial records",
+                        "Replacing taxes with voluntary cash donations"
                     ),
                     correctIndex = 1,
-                    explanation = "Triple Bottom Line balances social livelihoods (People), ecological restoration (Planet), and financial viability (Profit)."
+                    explanation = "Triple Bottom Line measures enterprise success simultaneously across People (social livelihoods), Planet (ecological recovery), and Profit."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t3_q3",
-                    scenario = "An established hardware business in Gulu shows UGX 4,000,000 Net Profit on its Income Statement, yet has only UGX 150,000 cash in the bank and cannot pay its cement supplier because UGX 6,500,000 sits unpaid with credit customers for over 4 months.",
-                    question = "Which immediate financial fix resolves the hardware store's cash squeeze?",
+                    scenario = "An established hardware store in Gulu reports UGX 4,500,000 Net Profit on its year-end Income Statement, yet holds only UGX 120,000 cash in the bank and risks closure because UGX 6,800,000 remains locked in overdue invoices from builders given unlimited four-month informal credit.",
+                    question = "Diagnosing the mismatch between high accounting profit and empty cash reserves, what corrective fix must management enforce?",
                     options = listOf(
-                        "Giving even longer interest-free credit",
-                        "Enforcing strict credit control—collecting overdue debtors, requiring partial upfront deposits, and monitoring cash flow",
-                        "Buying an expensive new delivery car on cash",
-                        "Deleting the Income Statement"
+                        "Offer six-month interest-free credit to attract even more builders",
+                        "Enforce strict Credit Control—vetting credit buyers, collecting overdue receivables urgently, demanding 50% upfront deposits, and monitoring weekly cash flow",
+                        "Purchase a second delivery lorry on loan immediately",
+                        "Omit credit sales from the Income Statement"
                     ),
                     correctIndex = 1,
-                    explanation = "Overdue credit sales show up as paper profit without cash; disciplined credit collection frees trapped Working Capital."
+                    explanation = "Credit sales inflate accounting profit before cash arrives; disciplined credit vetting, deposits, and collections restore Working Capital."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t3_q4",
-                    scenario = "At a quarterly review, a bottled-water business faces three crises at once: municipal inspectors fine it for operating without a trading license, bottles leak due to rushed sealing, and customers complain the receptionist is rude.",
-                    question = "Which integrated UCE turnaround package addresses all three problems directly?",
+                    scenario = "During a quarterly audit of a Mbale bottled-water enterprise, management confronts three crises simultaneously: municipal officers seal the gate for operating without a current Trading License or URA TIN, retailers return leaking bottles caused by rushed cap sealing, and social media complaints cite an abrasive front-desk clerk.",
+                    question = "Which integrated UCE turnaround package resolves ALL THREE weaknesses coherently?",
                     options = listOf(
-                        "Lowering prices and ignoring inspectors",
-                        "Obtain municipal Trading License/TIN/UNBS Q-Mark, enforce 3-stage bottle-seal Quality Control, and train staff in LAST Customer Care",
-                        "Change the logo color only",
-                        "Switch to unlimited liability"
+                        "Cut bottle prices by 40% while continuing uninspected production",
+                        "Regularize legal compliance (Trading License, TIN, UNBS certification), enforce 3-stage bottle-seal Quality Control, and train front staff in LAST Customer Care",
+                        "Redesign the bottle label color without checking seal machinery",
+                        "Convert the company back into an unregistered sole proprietorship"
                     ),
                     correctIndex = 1,
-                    explanation = "A complete turnaround tackles legal/regulatory compliance, production quality checks, and customer-care training together."
+                    explanation = "Sustainable turnaround tackles legal/regulatory compliance, operational quality assurance, and courteous service recovery together."
                 ),
                 QuizQuestion(
                     id = "ent_s4_t3_q5",
-                    scenario = "Senior 4 Entrepreneurship students submit their end-of-term poultry project report. One group records every chick cost, feed receipt, mortality rate, break-even bird count, and final UGX net profit alongside lessons learned.",
-                    question = "Why does documenting exact receipts, break-even figures, and reflection matter most in UCE Entrepreneurship assessment?",
+                    scenario = "Preparing their Senior 4 Entrepreneurship UCE project portfolio, Group A writes a glowing narrative essay with invented profit claims, whereas Group B binds dated chick/feed purchase receipts, daily Stock Cards, mortality logs, a Break-Even bird count calculation, and honest lessons from a minor Newcastle disease scare.",
+                    question = "Why does Group B's portfolio demonstrate superior competency under UNEB UCE Entrepreneurship assessment standards?",
                     options = listOf(
-                        "Because handwriting style replaces arithmetic",
-                        "It proves authentic financial literacy, accountability, and practical problem-solving ability under real market constraints",
-                        "Because profits must always exceed UGX 10 million",
-                        "To avoid paying workers"
+                        "Because lengthy essays are banned in Ugandan schools",
+                        "Evidence-based financial records, quantitative break-even analysis, and candid risk reflection prove real operational accountability",
+                        "Because UNEB awards marks solely for reporting zero business challenges",
+                        "Because Group B omitted Income Statements"
                     ),
                     correctIndex = 1,
-                    explanation = "Accurate evidence-based tracking and reflection demonstrate genuine competency in planning and managing a venture."
+                    explanation = "Verifiable source documents, quantitative calculations, and thoughtful risk reflection prove authentic entrepreneurial competence."
+                ),
+                QuizQuestion(
+                    id = "ent_s4_t3_q6",
+                    scenario = "A Senior 4 club wants to transform abundant discarded coffee husks around Masaka into smokeless cooking briquettes for boarding schools. Before borrowing UGX 2,000,000 from a local SACCO, members calculate Monthly Fixed Costs = UGX 400,000, Variable Cost per 10 kg sack = UGX 3,000, and Selling Price = UGX 7,000, while planning to register with URSB and plant two trees per tonne sold.",
+                    question = "How many 10 kg sacks must the club sell monthly to Break Even, and how does the plan strengthen both solvency and environmental sustainability?",
+                    options = listOf(
+                        "57 sacks; avoids registration fees by staying informal",
+                        "100 sacks break-even (400,000 ÷ [7,000 − 3,000]); lowers SACCO loan default risk via clear unit economics while replacing deforestation charcoal with recycled briquettes",
+                        "200 sacks break-even; relies solely on NGO grants",
+                        "133 sacks break-even; increases open burning of husks"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Contribution/sack = 7,000 − 3,000 = UGX 4,000; BEQ = 400,000 ÷ 4,000 = 100 sacks, pairing viable cash planning with deforestation savings."
+                ),
+                QuizQuestion(
+                    id = "ent_s4_t3_q7",
+                    scenario = "A thriving family bakery in Wakiso earns steady revenue, yet the founder frequently takes UGX 300,000 from the cash drawer for personal functions without recording Drawings, pays four full-time bakers cash-in-hand without contracts or NSSF, and ignores an unguarded belt on the dough mixer.",
+                    question = "Evaluating Governance, Finance, and HR compliance together, which prioritized action plan protects the bakery from sudden collapse or lawsuits?",
+                    options = listOf(
+                        "Keep cash drawings secret from accountants while doubling bread prices",
+                        "Enforce the Entity Principle via fixed owner salary/Drawings records, issue Employment Act contracts with 10%+5% NSSF, and install mixer machine guards + OSH PPE",
+                        "Replace all four bakers weekly before contracts apply",
+                        "Stop keeping a Cashbook to reduce paperwork"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Separating owner drawings, honoring statutory worker contracts/NSSF, and securing workshop OSH safety shield the firm from bankruptcy and legal liability."
                 )
             )
         )

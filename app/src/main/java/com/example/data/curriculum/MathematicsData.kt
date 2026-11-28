@@ -47,48 +47,89 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s1_t1_q1",
-                    scenario = "At a URA border post in Malaba, an electronic scanner encodes cargo lot numbers in Base 5 before converting them to Base 10 for the manifest. A container arrives stamped '234₅'.",
-                    question = "What denary (Base 10) lot number appears on the manifest?",
-                    options = listOf("59₁₀", "69₁₀", "74₁₀", "234₁₀"),
+                    scenario = "At the URA customs scanner in Malaba, cargo batch A arrives tagged '234₅' and cargo batch B arrives tagged '10110₂'. The clearing clerk must convert both codes to Base 10 before summing their combined unit count for the customs manifest, and then check what digit rule guarantees '234₅' is valid.",
+                    question = "What is the combined Base 10 total of '234₅ + 10110₂', and why would '254₅' be an invalid Base 5 tag?",
+                    options = listOf(
+                        "81₁₀; because Base 5 can only contain digits 0–4, never 5.",
+                        "91₁₀; because Base 5 can only contain digits 0–4, never 5.",
+                        "91₁₀; because Base 5 can use digits 0–5 as long as it starts below 3.",
+                        "85₁₀; because binary numbers cannot be added to quinary numbers."
+                    ),
                     correctIndex = 1,
-                    explanation = "234₅ = 2×5² + 3×5¹ + 4×5⁰ = 2(25) + 3(5) + 4(1) = 50 + 15 + 4 = 69₁₀."
+                    explanation = "234₅ = 2(25) + 3(5) + 4(1) = 69₁₀. 10110₂ = 16 + 4 + 2 = 22₁₀. Total = 69 + 22 = 91₁₀. In Base b, every digit must be strictly less than b (so Base 5 permits only 0–4)."
                 ),
                 QuizQuestion(
                     id = "math_s1_t1_q2",
-                    scenario = "From Entebbe stage, an express van departs every 24 minutes and a coastal bus departs every 36 minutes. Both vehicles leave together at 7:30 a.m.",
-                    question = "At what exact time will the van and bus next depart together?",
-                    options = listOf("8:18 a.m.", "8:42 a.m.", "9:06 a.m.", "9:30 a.m."),
-                    correctIndex = 1,
-                    explanation = "LCM(24, 36): 24 = 2³×3, 36 = 2²×3² -> LCM = 2³×3² = 72 minutes (1 hr 12 min). 7:30 a.m. + 1 hr 12 min = 8:42 a.m."
+                    scenario = "At Entebbe central stage, Express Van A departs every 24 minutes, Coastal Bus B departs every 36 minutes, and Shuttle C departs every 45 minutes. All three vehicles depart simultaneously at 7:30 a.m. A passenger arriving at 11:45 a.m. wants to catch the very next moment all three leave together.",
+                    question = "At what exact time do all three vehicles first reunite at departure after 7:30 a.m., and how long must the 11:45 a.m. passenger wait?",
+                    options = listOf(
+                        "1:30 p.m.; wait of 1 hour 45 minutes.",
+                        "12:30 p.m.; wait of 45 minutes.",
+                        "11:54 a.m.; wait of 9 minutes.",
+                        "2:30 p.m.; wait of 2 hours 45 minutes."
+                    ),
+                    correctIndex = 0,
+                    explanation = "24 = 2³×3, 36 = 2²×3², 45 = 3²×5. LCM = 2³ × 3² × 5 = 8 × 9 × 5 = 360 minutes = 6 hours. 7:30 a.m. + 6 h = 1:30 p.m. Wait from 11:45 a.m. to 1:30 p.m. = 1 hour 45 minutes."
                 ),
                 QuizQuestion(
                     id = "math_s1_t1_q3",
-                    scenario = "A Senior 1 agriculture club in Lira harvested 72 kg of groundnuts and 108 kg of simsim. They want to pack them separately into identical sacks of the LARGEST possible mass without mixing.",
-                    question = "What is the maximum mass of each sack, and how many sacks will be filled altogether?",
+                    scenario = "A Senior 1 agriculture club in Lira harvested 72 kg of groundnuts, 108 kg of simsim, and 144 kg of soybeans. To supply a local boarding school fairly, they must pack all three crops separately into identical sacks of the LARGEST possible equal mass with zero leftover grain, selling each full sack at UGX 54,000.",
+                    question = "What is the maximum mass per sack, the total number of sacks filled, and total revenue earned?",
                     options = listOf(
-                        "18 kg per sack; 10 sacks total",
-                        "36 kg per sack; 5 sacks total",
-                        "12 kg per sack; 15 sacks total",
-                        "24 kg per sack; 8 sacks total"
+                        "18 kg per sack; 18 sacks; UGX 972,000.",
+                        "36 kg per sack; 9 sacks; UGX 486,000.",
+                        "12 kg per sack; 27 sacks; UGX 1,458,000.",
+                        "36 kg per sack; 10 sacks; UGX 540,000."
                     ),
                     correctIndex = 1,
-                    explanation = "HCF(72, 108) = 36 kg. Groundnuts take 72÷36 = 2 sacks and simsim takes 108÷36 = 3 sacks -> 5 sacks total."
+                    explanation = "72 = 2³×3², 108 = 2²×3³, 144 = 2⁴×3². HCF = 2² × 3² = 36 kg. Sacks = 72/36 + 108/36 + 144/36 = 2 + 3 + 4 = 9 sacks. Revenue = 9 × 54,000 = UGX 486,000."
                 ),
                 QuizQuestion(
                     id = "math_s1_t1_q4",
-                    scenario = "An automated cold-room at a milk collection centre in Mbarara records temperatures relative to 0 °C. At midnight it was -6 °C; by 4:00 a.m. the cooling unit dropped it by a further 5 °C, then during defrosting at noon it rose by 9 °C.",
-                    question = "What was the cold-room temperature at noon?",
-                    options = listOf("-20 °C", "-2 °C", "+2 °C", "+8 °C"),
-                    correctIndex = 1,
-                    explanation = "Starting at -6 °C: dropping 5 °C gives -6 - 5 = -11 °C; rising 9 °C gives -11 + 9 = -2 °C."
+                    scenario = "A dairy cold-room in Mbarara tracks temperature changes continuously: at midnight it starts at -6 °C; by 4:00 a.m. the compressor cools it by 5 °C; during morning loading it warms by 9 °C; and when power drops at 2:00 p.m. it rises by 3 °C per hour for 3 hours before stabilizing.",
+                    question = "What is the temperature at 5:00 p.m., and what is the total temperature difference between 4:00 a.m. and 5:00 p.m.?",
+                    options = listOf(
+                        "+7 °C at 5:00 p.m.; difference of 18 °C.",
+                        "-7 °C at 5:00 p.m.; difference of 4 °C.",
+                        "+11 °C at 5:00 p.m.; difference of 22 °C.",
+                        "+5 °C at 5:00 p.m.; difference of 16 °C."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Midnight: -6 °C -> 4:00 a.m.: -6 - 5 = -11 °C -> Morning: -11 + 9 = -2 °C -> 2:00 to 5:00 p.m. (3 h × +3 °C): -2 + 9 = +7 °C. Difference from -11 °C to +7 °C = 7 - (-11) = 18 °C."
                 ),
                 QuizQuestion(
                     id = "math_s1_t1_q5",
-                    scenario = "A computer science learner is testing binary addition on a 4-bit adder circuit using two sensor readings: 1011₂ and 110₂.",
-                    question = "What is the binary sum 1011₂ + 110₂?",
-                    options = listOf("1111₂", "10001₂", "10101₂", "11001₂"),
-                    correctIndex = 1,
-                    explanation = "1011₂ = 11₁₀ and 110₂ = 6₁₀; 11 + 6 = 17₁₀ = 16 + 1 = 10001₂ (or add columnwise carrying 2s)."
+                    scenario = "An S1 ICT student tests an electronic counter operating strictly in Base 4. Sensor 1 inputs 231₄ and Sensor 2 inputs 123₄; however, the processor must subtract a calibration offset of 32₄ from their sum before outputting the final signal in Base 4.",
+                    question = "What is the exact Base 4 result of (231₄ + 123₄) - 32₄?",
+                    options = listOf("322₄", "332₄", "1022₄", "312₄"),
+                    correctIndex = 0,
+                    explanation = "Convert or compute directly in Base 4: 231₄ + 123₄: units 1+3=4 (0 carry 1); fours 3+2+1=6 (2 carry 1); sixteens 2+1+1=4 (0 carry 1) -> 1020₄ (= 64+8 = 72₁₀). Offset 32₄ = 14₁₀. 72 - 14 = 58₁₀ = 3×16 + 2×4 + 2 = 322₄."
+                ),
+                QuizQuestion(
+                    id = "math_s1_t1_q6",
+                    scenario = "A school bursar knows two positive integers a and b have HCF(a, b) = 12 and LCM(a, b) = 360. One of the integers is a = 60, and the bursar wants to split the second integer b equally among 9 dormitory rooms.",
+                    question = "Using the HCF-LCM identity, what is b and how many units does each of the 9 rooms receive?",
+                    options = listOf(
+                        "b = 72; 8 units per room.",
+                        "b = 48; 5.3 units per room.",
+                        "b = 84; 9.3 units per room.",
+                        "b = 108; 12 units per room."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Using a × b = HCF × LCM: 60 × b = 12 × 360 = 4,320 -> b = 4,320 ÷ 60 = 72. Note HCF(60, 72) = 12 and LCM(60, 72) = 360. Dividing 72 ÷ 9 = 8 units per room."
+                ),
+                QuizQuestion(
+                    id = "math_s1_t1_q7",
+                    scenario = "Convert the denary inventory count 179₁₀ into BOTH Base 8 (octal) and Base 2 (binary) so a barcode printer can verify whether the octal digits match grouped 3-bit binary triplets.",
+                    question = "Which pair correctly expresses 179₁₀ in Base 8 and Base 2?",
+                    options = listOf(
+                        "263₈ and 10110011₂",
+                        "253₈ and 10101011₂",
+                        "362₈ and 11110010₂",
+                        "263₈ and 10110111₂"
+                    ),
+                    correctIndex = 0,
+                    explanation = "179 ÷ 8 = 22 rem 3; 22 ÷ 8 = 2 rem 6; 2 ÷ 8 = 0 rem 2 -> 263₈ (2×64 + 6×8 + 3 = 128 + 48 + 3 = 179). In binary: 128+32+16+2+1 = 10110011₂ (grouped: 010 110 011 = 2 6 3₈)."
                 )
             )
         ),
@@ -135,43 +176,74 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s1_t2_q1",
-                    scenario = "During a back-to-school clearance in Kampala, a bookshop reduces the price of a scientific calculator by 15%, selling it to Amina for UGX 51,000.",
-                    question = "What was the original marked price of the calculator before the 15% discount?",
-                    options = listOf("UGX 58,650", "UGX 60,000", "UGX 62,500", "UGX 66,000"),
+                    scenario = "During a back-to-school clearance in Kampala, a bookshop buys scientific calculators wholesale for UGX 45,000 each, marks them up by a fixed percentage, and then grants Amina a 15% cash discount—selling one calculator to her for UGX 51,000.",
+                    question = "What was the marked price before the 15% discount, and what percentage profit did the bookshop still earn over its UGX 45,000 wholesale cost?",
+                    options = listOf(
+                        "Marked price UGX 58,650; 12.5% profit.",
+                        "Marked price UGX 60,000; 13.3% profit.",
+                        "Marked price UGX 60,000; 11.8% profit.",
+                        "Marked price UGX 62,500; 15.0% profit."
+                    ),
                     correctIndex = 1,
-                    explanation = "85% of the marked price = UGX 51,000. Therefore Original Price = 51,000 ÷ 0.85 = UGX 60,000."
+                    explanation = "85% of marked price = 51,000 -> Marked price = 51,000 ÷ 0.85 = UGX 60,000. Profit over cost = 51,000 - 45,000 = 6,000. % Profit = (6,000 / 45,000) × 100% = 13.33%."
                 ),
                 QuizQuestion(
                     id = "math_s1_t2_q2",
-                    scenario = "Three youth in Mbale—Kato, Sarah, and Okot—jointly supply honey to a supermarket. The ratio of Kato's jars to Sarah's is 2 : 3, and Sarah's to Okot's is 4 : 5. They share a profit of UGX 700,000 in this combined ratio.",
-                    question = "How much profit does Okot receive?",
-                    options = listOf("UGX 160,000", "UGX 240,000", "UGX 300,000", "UGX 350,000"),
-                    correctIndex = 2,
-                    explanation = "Equalizing Sarah to LCM(3,4)=12: K:S = 8:12, S:O = 12:15 -> K:S:O = 8:12:15. Total parts = 35. Okot = (15/35) × 700,000 = UGX 300,000."
+                    scenario = "Three youth beekeepers in Mbale—Kato, Sarah, and Okot—pool honey harvests in a combined ratio: Kato's jars to Sarah's is 2 : 3, and Sarah's to Okot's is 4 : 5. After selling all jars, they deduct UGX 140,000 for packaging expenses from gross sales of UGX 840,000 before sharing the net profit in that exact compound ratio.",
+                    question = "How much more net profit does Okot receive than Kato?",
+                    options = listOf("UGX 140,000", "UGX 160,000", "UGX 180,000", "UGX 300,000"),
+                    correctIndex = 0,
+                    explanation = "K:S = 2:3 = 8:12; S:O = 4:5 = 12:15 -> K:S:O = 8:12:15 (35 parts). Net profit = 840,000 - 140,000 = UGX 700,000. Difference (O - K) = (15 - 8)/35 × 700,000 = 7/35 × 700,000 = UGX 140,000."
                 ),
                 QuizQuestion(
                     id = "math_s1_t2_q3",
-                    scenario = "Ten masons are hired to pave a school courtyard in 12 days. After working for 4 days, 2 masons fall ill and stop working.",
-                    question = "How many MORE days will the remaining 8 masons need to finish the remaining work?",
-                    options = listOf("8 days", "10 days", "12 days", "15 days"),
-                    correctIndex = 1,
-                    explanation = "Total work = 10 × 12 = 120 mason-days. Completed in 4 days = 10 × 4 = 40. Remaining = 80 mason-days ÷ 8 masons = 10 days."
+                    scenario = "Ten masons are contracted to pave a school courtyard in 12 days at an identical daily work rate. After working together for 4 days, 2 masons fall ill and leave; four days later (at the end of Day 8), 2 replacement masons arrive so 10 masons complete the remainder.",
+                    question = "How many TOTAL days from start to finish does the paving project take?",
+                    options = listOf("12.8 days", "13.0 days", "14.0 days", "14.8 days"),
+                    correctIndex = 0,
+                    explanation = "Total work = 10×12 = 120 mason-days. Days 1–4: 10×4 = 40. Days 5–8 (8 masons): 8×4 = 32. Remaining = 120 - 72 = 48 mason-days. With 10 masons back, remaining time = 48/10 = 4.8 days -> Total = 4 + 4 + 4.8 = 12.8 days."
                 ),
                 QuizQuestion(
                     id = "math_s1_t2_q4",
-                    scenario = "In a school farm budget, 2/5 of the money is spent on seeds, 1/3 of the REMAINDER on fertilizer, and the remaining UGX 120,000 on hoes.",
-                    question = "What was the total school farm budget?",
-                    options = listOf("UGX 240,000", "UGX 300,000", "UGX 360,000", "UGX 450,000"),
-                    correctIndex = 1,
-                    explanation = "After 2/5 on seeds, 3/5 remains. Fertilizer uses (1/3)×(3/5) = 1/5. Remaining fraction = 3/5 - 1/5 = 2/5 = UGX 120,000 -> Total = 120,000 × 5/2 = UGX 300,000."
+                    scenario = "In a school farm budget in Kabale, 2/5 of the grant goes to potato seed, 1/3 of the REMAINDER goes to organic fertilizer, and 1/4 of what STILL REMAINS goes to irrigation hoses, leaving UGX 180,000 unspent for emergency transport.",
+                    question = "What was the total initial farm grant, and how much was spent on fertilizer?",
+                    options = listOf(
+                        "Total UGX 600,000; Fertilizer UGX 120,000.",
+                        "Total UGX 500,000; Fertilizer UGX 100,000.",
+                        "Total UGX 450,000; Fertilizer UGX 90,000.",
+                        "Total UGX 720,000; Fertilizer UGX 160,000."
+                    ),
+                    correctIndex = 0,
+                    explanation = "After seeds (2/5), 3/5 remains. Fertilizer = (1/3)(3/5) = 1/5, leaving 2/5. Hoses = (1/4)(2/5) = 1/10, leaving 2/5 - 1/10 = 3/10 = 180,000. Total = 180,000 × 10/3 = UGX 600,000. Fertilizer = (1/5) × 600,000 = UGX 120,000."
                 ),
                 QuizQuestion(
                     id = "math_s1_t2_q5",
-                    scenario = "A carpentry workshop uses a gear ratio whose exact multiplier equals the recurring decimal 0.454545...",
-                    question = "Express 0.454545... as a fraction in simplest form:",
-                    options = listOf("9/20", "5/11", "45/99", "4/9"),
+                    scenario = "A carpentry workshop uses a lathe gear multiplier equal to the sum of two repeating decimals: 0.454545... + 0.166666... (where only the 6 repeats in the second term). The design manual requires an exact simplified fraction.",
+                    question = "Evaluate 0.454545... + 0.166666... as a single fraction in lowest terms:",
+                    options = listOf("41/66", "5/11", "31/50", "17/33"),
+                    correctIndex = 0,
+                    explanation = "0.4545... = 45/99 = 5/11. For y = 0.1666..., 10y = 1.666..., 100y = 16.666... -> 90y = 15 -> y = 1/6. Sum = 5/11 + 1/6 = (30 + 11)/66 = 41/66."
+                ),
+                QuizQuestion(
+                    id = "math_s1_t2_q6",
+                    scenario = "A contractor in Lira mixes concrete in the mass ratio cement : sand : gravel = 1 : 2 : 4. One 50 kg bag of cement costs UGX 34,000, sand costs UGX 120 per kg, and gravel costs UGX 160 per kg. The contractor needs 1,400 kg of dry mix.",
+                    question = "How many 50 kg bags of cement are needed, and what is the total material cost of the 1,400 kg mix?",
+                    options = listOf(
+                        "4 bags; UGX 296,000.",
+                        "4 bags; UGX 312,000.",
+                        "5 bags; UGX 340,000.",
+                        "4 bags; UGX 264,000."
+                    ),
                     correctIndex = 1,
-                    explanation = "Let x = 0.4545... -> 100x = 45.4545... -> 99x = 45 -> x = 45/99 = 5/11."
+                    explanation = "Total parts = 1+2+4 = 7 -> 200 kg per part. Cement = 200 kg (4 bags × 34,000 = 136,000); Sand = 400 kg × 120 = 48,000; Gravel = 800 kg × 160 = 128,000. Total = 136,000 + 48,000 + 128,000 = UGX 312,000."
+                ),
+                QuizQuestion(
+                    id = "math_s1_t2_q7",
+                    scenario = "Evaluate this mixed-fraction expression representing an irrigation valve calibration factor without a calculator using BODMAS: (2 1/2 - 1 1/3) ÷ (1 1/6 × 1 1/5) + 3/4.",
+                    question = "What is the exact value of the expression?",
+                    options = listOf("1 7/12", "1 1/4", "1 11/12", "2 1/12"),
+                    correctIndex = 0,
+                    explanation = "Numerator bracket: 5/2 - 4/3 = 7/6. Denominator bracket: (7/6) × (6/5) = 7/5. Division: (7/6) ÷ (7/5) = 5/6. Add 3/4: 5/6 + 3/4 = 10/12 + 9/12 = 19/12 = 1 7/12."
                 )
             )
         ),
@@ -217,53 +289,84 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s1_t3_q1",
-                    scenario = "In an S1 survey of 45 learners in Mukono about breakfast drinks, 28 drink Tea, 24 drink Porridge, and 6 drink neither.",
-                    question = "How many learners drink BOTH Tea and Porridge, and how many drink Tea ONLY?",
-                    options = listOf(
-                        "13 drink both; 15 drink Tea only",
-                        "7 drink both; 21 drink Tea only",
-                        "11 drink both; 17 drink Tea only",
-                        "19 drink both; 9 drink Tea only"
-                    ),
-                    correctIndex = 0,
-                    explanation = "(28 - x) + x + (24 - x) + 6 = 45 -> 58 - x = 45 -> x = 13 drink both. Tea only = 28 - 13 = 15."
+                    scenario = "In a Senior 1 nutrition survey of 60 learners in Mukono, 32 drink Milk (M), 30 drink Porridge (P), and 28 drink Juice (J). Detailed records show 14 take M and P, 12 take P and J, 10 take M and J, 4 learners take ALL three drinks, and 2 learners take none of the three.",
+                    question = "Using a 3-set Venn diagram, how many learners take EXACTLY ONE drink (M only, P only, or J only combined)?",
+                    options = listOf("26 learners", "28 learners", "30 learners", "34 learners"),
+                    correctIndex = 2,
+                    explanation = "Two-only regions: (M∩P only)=14-4=10, (P∩J only)=12-4=8, (M∩J only)=10-4=6. One-only regions: M only=32-(10+4+6)=12, P only=30-(10+4+8)=8, J only=28-(8+4+6)=10. Sum=12+8+10=30 learners (check: 30+10+8+6+4+2=60)."
                 ),
                 QuizQuestion(
                     id = "math_s1_t3_q2",
-                    scenario = "A mason in Wakiso is laying identical regular polygonal pavers around a garden fountain. Each interior angle of a paver measures 135°.",
-                    question = "How many sides does each paver have?",
-                    options = listOf("6 sides", "8 sides", "9 sides", "10 sides"),
-                    correctIndex = 1,
-                    explanation = "Exterior angle = 180° - 135° = 45°. Number of sides n = 360° ÷ 45° = 8 sides (regular octagon)."
+                    scenario = "A mason in Wakiso lays two patterns of regular polygonal pavers around a courtyard: Paver X has interior angles measuring 135° each, while Paver Y has interior angles measuring 144° each.",
+                    question = "How many sides does each paver have, and what is the difference between the sum of interior angles of Paver Y and Paver X?",
+                    options = listOf(
+                        "X has 8 sides, Y has 10 sides; difference = 360°.",
+                        "X has 8 sides, Y has 9 sides; difference = 180°.",
+                        "X has 6 sides, Y has 10 sides; difference = 720°.",
+                        "X has 8 sides, Y has 12 sides; difference = 720°."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Paver X exterior = 180°-135° = 45° -> n = 360/45 = 8 (sum = 6×180 = 1,080°). Paver Y exterior = 180°-144° = 36° -> n = 360/36 = 10 (sum = 8×180 = 1,440°). Difference = 1,440° - 1,080° = 360°."
                 ),
                 QuizQuestion(
                     id = "math_s1_t3_q3",
-                    scenario = "A school farm plot in Tororo is shaped like a trapezium with parallel fences measuring 24 m and 36 m, separated by a perpendicular width of 15 m.",
-                    question = "What is the area of the plot, and how many bags of fertilizer are needed if 1 bag covers 150 m²?",
+                    scenario = "A school farm plot in Tororo is shaped like a trapezium with parallel fences measuring 24 m and 36 m, separated by a perpendicular width of 15 m. Inside this plot sits a rectangular water-storage pond measuring 8 m by 7.5 m that cannot be planted. Fertilizer costs UGX 12,000 per bag, and 1 bag covers 65 m² of planted soil.",
+                    question = "What is the net planted area, and how much money is spent on fertilizer?",
                     options = listOf(
-                        "450 m²; 3 bags",
-                        "900 m²; 6 bags",
-                        "360 m²; 2.4 bags",
-                        "540 m²; 4 bags"
+                        "390 m²; UGX 72,000 (6 bags).",
+                        "450 m²; UGX 84,000 (7 bags).",
+                        "330 m²; UGX 60,000 (5 bags).",
+                        "390 m²; UGX 60,000 (5 bags)."
                     ),
                     correctIndex = 0,
-                    explanation = "Area = ½(24 + 36) × 15 = 30 × 15 = 450 m². Bags needed = 450 ÷ 150 = 3 bags."
+                    explanation = "Trapezium area = ½(24+36)×15 = 450 m². Pond area = 8×7.5 = 60 m². Planted area = 450 - 60 = 390 m². Bags = 390 ÷ 65 = 6 bags -> Cost = 6 × 12,000 = UGX 72,000."
                 ),
                 QuizQuestion(
                     id = "math_s1_t3_q4",
-                    scenario = "An agricultural sprinkler at a demonstration farm in Jinja rotates through an angle of 120° and waters up to a radius of 21 m (take π = 22/7).",
-                    question = "What area of crops does the sprinkler water in one sweep?",
-                    options = listOf("154 m²", "462 m²", "693 m²", "1,386 m²"),
+                    scenario = "An agricultural sprinkler at a demonstration farm in Jinja rotates through a sector angle of 90°, reaching an outer radius of 21 m. However, a circular stone apron of radius 7 m immediately around the central pivot receives no crops and is excluded (take π = 22/7).",
+                    question = "What exact crop area (between radius 7 m and 21 m within the 90° sweep) is watered?",
+                    options = listOf("154 m²", "308 m²", "346.5 m²", "462 m²"),
                     correctIndex = 1,
-                    explanation = "Sector area = (120/360) × (22/7) × 21² = (1/3) × (22/7) × 441 = (1/3) × 1,386 = 462 m²."
+                    explanation = "Annular sector area = (90/360) × (22/7) × (21² - 7²) = (1/4) × (22/7) × (441 - 49) = (1/4) × (22/7) × 392 = (1/4) × 1,232 = 308 m²."
                 ),
                 QuizQuestion(
                     id = "math_s1_t3_q5",
-                    scenario = "Two parallel drainage pipes run past a road crossing. A straight road cuts across them making co-interior angles of (3y - 15)° and (2y + 20)°.",
-                    question = "Find the value of y:",
-                    options = listOf("35°", "37°", "39°", "42°"),
+                    scenario = "Two parallel drainage canals are crossed by a straight access road, creating co-interior angles of (3y - 10)° and (2y + 40)°. A pedestrian footbridge meets the road at the obtuse angle, forming an isosceles triangle whose apex angle equals the acute angle at the canal crossing.",
+                    question = "Find y and each base angle of that isosceles triangle:",
+                    options = listOf(
+                        "y = 30°; base angles = 50° each.",
+                        "y = 30°; base angles = 40° each.",
+                        "y = 35°; base angles = 45° each.",
+                        "y = 25°; base angles = 57.5° each."
+                    ),
                     correctIndex = 0,
-                    explanation = "Co-interior angles sum to 180°: (3y - 15) + (2y + 20) = 180 -> 5y + 5 = 180 -> 5y = 175 -> y = 35°."
+                    explanation = "Co-interior angles sum to 180°: (3y - 10) + (2y + 40) = 180 -> 5y + 30 = 180 -> y = 30°. Angles are 80° (acute) and 100° (obtuse). With apex 80°, each base angle = (180° - 80°)/2 = 50°."
+                ),
+                QuizQuestion(
+                    id = "math_s1_t3_q6",
+                    scenario = "A school badge in Mbale is designed as a rhombus whose diagonals measure 16 cm and 12 cm. A metallic border ribbon must run around its four outer edges, and golden paint fills its interior.",
+                    question = "What are the area and perimeter of the rhombus badge?",
+                    options = listOf(
+                        "Area = 96 cm²; Perimeter = 40 cm.",
+                        "Area = 192 cm²; Perimeter = 40 cm.",
+                        "Area = 96 cm²; Perimeter = 56 cm.",
+                        "Area = 48 cm²; Perimeter = 28 cm."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Rhombus area = ½ × d₁ × d₂ = ½ × 16 × 12 = 96 cm². Half-diagonals are 8 cm and 6 cm, so side = √(8² + 6²) = 10 cm -> Perimeter = 4 × 10 = 40 cm."
+                ),
+                QuizQuestion(
+                    id = "math_s1_t3_q7",
+                    scenario = "During a set-theory club challenge, Set A = {2, 3, 5, 7} and Set B contains 2 MORE elements than Set A. The club patron asks learners to count all subsets of A and all PROPER subsets of B (excluding B itself).",
+                    question = "How many subsets does A have, and how many PROPER subsets does B have?",
+                    options = listOf(
+                        "A has 8 subsets; B has 31 proper subsets.",
+                        "A has 16 subsets; B has 63 proper subsets.",
+                        "A has 16 subsets; B has 64 proper subsets.",
+                        "A has 15 subsets; B has 63 proper subsets."
+                    ),
+                    correctIndex = 1,
+                    explanation = "n(A) = 4 -> subsets = 2⁴ = 16. n(B) = 4 + 2 = 6 -> total subsets = 2⁶ = 64 -> proper subsets = 64 - 1 = 63."
                 )
             )
         ),
@@ -311,63 +414,89 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s2_t1_q1",
-                    scenario = "A delivery van in Kampala charges a fixed booking fee plus a flat rate per kilometre. On a graph of Total Cost C (UGX) against distance d (km), a 4 km trip costs UGX 11,000 and a 10 km trip costs UGX 23,000.",
-                    question = "What are the per-kilometre rate (gradient) and fixed booking fee (y-intercept)?",
+                    scenario = "A courier van in Kampala charges a fixed booking fee plus a flat rate per kilometre. A 4 km trip costs UGX 11,000 and a 10 km trip costs UGX 23,000 before tax. A corporate client books a 16 km delivery, on which Uganda's 18% VAT is then added to the subtotal.",
+                    question = "What is the per-km rate, fixed fee, and final 16 km invoice INCLUDING 18% VAT?",
                     options = listOf(
-                        "UGX 2,000 per km and UGX 3,000 fixed fee",
-                        "UGX 2,500 per km and UGX 1,000 fixed fee",
-                        "UGX 3,000 per km and UGX 2,000 fixed fee",
-                        "UGX 1,500 per km and UGX 5,000 fixed fee"
+                        "UGX 2,000/km; UGX 3,000 fee; UGX 41,300 total.",
+                        "UGX 2,000/km; UGX 3,000 fee; UGX 35,000 total.",
+                        "UGX 2,200/km; UGX 2,200 fee; UGX 44,132 total.",
+                        "UGX 1,500/km; UGX 5,000 fee; UGX 34,220 total."
                     ),
                     correctIndex = 0,
-                    explanation = "Rate m = (23,000 - 11,000)/(10 - 4) = 12,000/6 = UGX 2,000/km. Fixed fee c = 11,000 - 2,000(4) = UGX 3,000."
+                    explanation = "Rate m = (23,000 - 11,000)/(10 - 4) = UGX 2,000/km. Fee c = 11,000 - 4(2,000) = UGX 3,000. 16 km subtotal = 2,000(16) + 3,000 = UGX 35,000. With 18% VAT: 35,000 × 1.18 = UGX 41,300."
                 ),
                 QuizQuestion(
                     id = "math_s2_t1_q2",
-                    scenario = "A school bursar must keep weekly printer paper spending under budget. The cost inequality works out to 25,000 - 3,000x ≥ 7,000, where x is the number of reams bought beyond reserve.",
-                    question = "What is the maximum integer number of reams x that satisfies the inequality?",
-                    options = listOf("x ≤ 6", "x ≥ 6", "x ≤ 10", "x ≥ -6"),
+                    scenario = "A temperature controller in an Entebbe laboratory must stay within the compound inequality -5 < 3 - 2x ≤ 11, where x represents integer dial notches on a safety regulator.",
+                    question = "Solve the double inequality for x, and state the total count and largest valid integer value of x:",
+                    options = listOf(
+                        "-4 ≤ x < 4; 8 integers; largest is 3.",
+                        "-4 < x ≤ 4; 8 integers; largest is 4.",
+                        "-1 ≤ x < 7; 8 integers; largest is 6.",
+                        "-4 ≤ x < 4; 9 integers; largest is 4."
+                    ),
                     correctIndex = 0,
-                    explanation = "-3,000x ≥ 7,000 - 25,000 -> -3,000x ≥ -18,000. Dividing by -3,000 flips the sign: x ≤ 6."
+                    explanation = "Subtract 3 from all three parts: -8 < -2x ≤ 8. Divide by -2 and REVERSE both signs: 4 > x ≥ -4, i.e., -4 ≤ x < 4. Integer set = {-4, -3, -2, -1, 0, 1, 2, 3} -> 8 integers, largest = 3."
                 ),
                 QuizQuestion(
                     id = "math_s2_t1_q3",
-                    scenario = "On a survey grid for a new borehole in Soroti, the clinic is at A(2, 3) and the primary school is at B(8, 11). The district wants a water tap at the midpoint and needs the straight pipe length AB (1 unit = 100 m).",
-                    question = "What are the midpoint coordinates and pipe length in grid units?",
+                    scenario = "On a Soroti water-supply map (1 grid unit = 100 m), the main pump is at A(2, 3) and the primary school is at B(8, 11). Engineers place a junction tap M at the midpoint of AB, then run a straight branch pipe from M to a health centre at C(9, 4).",
+                    question = "What are the coordinates of M, and what is the TOTAL pipe length AB + MC in metres?",
                     options = listOf(
-                        "Midpoint (5, 7); Length = 10 units",
-                        "Midpoint (6, 8); Length = 14 units",
-                        "Midpoint (5, 7); Length = 8 units",
-                        "Midpoint (3, 4); Length = 10 units"
+                        "M(5, 7); Total pipe = 1,500 m.",
+                        "M(5, 7); Total pipe = 1,000 m.",
+                        "M(6, 8); Total pipe = 1,700 m.",
+                        "M(5, 7); Total pipe = 1,800 m."
                     ),
                     correctIndex = 0,
-                    explanation = "Midpoint = ((2+8)/2, (3+11)/2) = (5, 7). Distance = √[(8-2)² + (11-3)²] = √(36 + 64) = √100 = 10 units."
+                    explanation = "M = ((2+8)/2, (3+11)/2) = (5, 7). AB = √[(8-2)² + (11-3)²] = √(36+64) = 10 units = 1,000 m. MC = √[(9-5)² + (4-7)²] = √(16+9) = 5 units = 500 m. Total = 1,500 m."
                 ),
                 QuizQuestion(
                     id = "math_s2_t1_q4",
-                    scenario = "An engineer designs a straight access road perpendicular to an existing highway represented by 3x + y = 7. The new road must pass through junction (3, 4).",
-                    question = "What is the equation of the new access road?",
+                    scenario = "An existing straight highway has equation 2x + y = 8. Civil engineers design a perpendicular feeder road passing through clinic gate (4, 5) to intersect the highway at a new roundabout.",
+                    question = "What is the equation of the feeder road, and at what exact coordinates does the roundabout lie?",
                     options = listOf(
-                        "y = -3x + 13",
-                        "y = (1/3)x + 3",
-                        "y = 3x - 5",
-                        "y = -(1/3)x + 5"
+                        "y = (1/2)x + 3; roundabout at (2, 4).",
+                        "y = -(1/2)x + 7; roundabout at (2, 4).",
+                        "y = 2x - 3; roundabout at (11/4, 5/2).",
+                        "y = (1/2)x + 3; roundabout at (4, 0)."
                     ),
-                    correctIndex = 1,
-                    explanation = "Highway: y = -3x + 7, so m₁ = -3. Perpendicular gradient m₂ = +1/3. Using (3, 4): 4 = (1/3)(3) + c -> c = 3, giving y = (1/3)x + 3."
+                    correctIndex = 0,
+                    explanation = "Highway: y = -2x + 8 (m₁ = -2). Perpendicular gradient m₂ = +1/2. Through (4, 5): 5 = ½(4) + c -> c = 3 -> y = ½x + 3. Solve ½x + 3 = -2x + 8 -> 2.5x = 5 -> x = 2, y = 4 -> (2, 4)."
                 ),
                 QuizQuestion(
                     id = "math_s2_t1_q5",
-                    scenario = "In a physics lab, thermal expansion length is given by L = L₀(1 + αt). A student needs to solve for temperature t.",
-                    question = "Making t the subject of the formula gives:",
+                    scenario = "In an electrical lab, two resistors r₁ and r₂ connected in parallel have combined resistance R satisfying 1/R = 1/r₁ + 1/r₂, or R = (r₁r₂)/(r₁ + r₂). A technician knows R and r₁ and needs a single formula isolating r₂.",
+                    question = "Making r₂ the subject of the formula yields:",
                     options = listOf(
-                        "t = (L - L₀) / (L₀α)",
-                        "t = L / (L₀α) - 1",
-                        "t = (L - 1) / (L₀α)",
-                        "t = L₀(L - 1) / α"
+                        "r₂ = (R · r₁) / (r₁ - R)",
+                        "r₂ = (R · r₁) / (R - r₁)",
+                        "r₂ = r₁ - R",
+                        "r₂ = R / (r₁ - 1)"
                     ),
                     correctIndex = 0,
-                    explanation = "L = L₀ + L₀αt -> L - L₀ = L₀αt -> t = (L - L₀) / (L₀α)."
+                    explanation = "R(r₁ + r₂) = r₁r₂ -> Rr₁ + Rr₂ = r₁r₂ -> Rr₁ = r₂(r₁ - R) -> r₂ = (R·r₁) / (r₁ - R)."
+                ),
+                QuizQuestion(
+                    id = "math_s2_t1_q6",
+                    scenario = "On a Distance-Time graph of a 270 km bus journey from Kampala to Mbarara: the bus departs at 06:00, covers 135 km to Masaka by 07:30, stops 30 minutes for parcels until 08:00, and then completes the remaining 135 km in 2.5 hours.",
+                    question = "What was the bus's speed on its fastest leg, arrival time in Mbarara, and overall average speed for the entire trip (including the stop)?",
+                    options = listOf(
+                        "90 km/h fastest; arrives 10:30; overall average 60 km/h.",
+                        "90 km/h fastest; arrives 10:00; overall average 67.5 km/h.",
+                        "54 km/h fastest; arrives 10:30; overall average 72 km/h.",
+                        "90 km/h fastest; arrives 10:30; overall average 72 km/h."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Leg 1 speed = 135/1.5 = 90 km/h. Leg 2 speed = 135/2.5 = 54 km/h. Total time = 1.5 + 0.5 + 2.5 = 4.5 hours -> Arrival = 06:00 + 4h 30m = 10:30. Overall average = 270 ÷ 4.5 = 60 km/h."
+                ),
+                QuizQuestion(
+                    id = "math_s2_t1_q7",
+                    scenario = "Solve this fractional linear equation arising from a farm pipe-flow balance without rounding decimals: (2x - 1)/3 - (x + 2)/4 = 5/6.",
+                    question = "What exact value of x satisfies the equation?",
+                    options = listOf("x = 2", "x = 4", "x = 5", "x = 6"),
+                    correctIndex = 1,
+                    explanation = "Multiply every term by LCM(3, 4, 6) = 12: 4(2x - 1) - 3(x + 2) = 10 -> 8x - 4 - 3x - 6 = 10 -> 5x - 10 = 10 -> 5x = 20 -> x = 4."
                 )
             )
         ),
@@ -414,53 +543,74 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s2_t2_q1",
-                    scenario = "At a school drama show in Entebbe, 4 adult tickets and 3 student tickets cost UGX 34,000, while 2 adult tickets and 5 student tickets cost UGX 31,000.",
-                    question = "What is the price of one adult ticket and one student ticket?",
+                    scenario = "At an inter-school Music, Dance and Drama festival in Entebbe, 4 adult tickets and 3 student tickets cost UGX 34,000, while 2 adult tickets and 5 student tickets cost UGX 31,000. On Saturday night, the gate sells 120 adult tickets and 250 student tickets, then donates 10% of total gate revenue to the district library fund.",
+                    question = "Find each ticket price and the net amount remaining for the host school after the 10% donation:",
                     options = listOf(
-                        "Adult UGX 5,500; Student UGX 4,000",
-                        "Adult UGX 6,000; Student UGX 3,800",
-                        "Adult UGX 5,000; Student UGX 4,500",
-                        "Adult UGX 7,000; Student UGX 2,000"
+                        "Adult UGX 5,500, Student UGX 4,000; Net retained UGX 1,494,000.",
+                        "Adult UGX 5,500, Student UGX 4,000; Net retained UGX 1,660,000.",
+                        "Adult UGX 6,000, Student UGX 3,800; Net retained UGX 1,503,000.",
+                        "Adult UGX 5,000, Student UGX 4,500; Net retained UGX 1,552,500."
                     ),
                     correctIndex = 0,
-                    explanation = "Double second eq: 4A + 10S = 62,000. Subtract 4A + 3S = 34,000 -> 7S = 28,000 -> S = 4,000. Then 4A + 12,000 = 34,000 -> A = 5,500."
+                    explanation = "4A+3S=34,000 and 4A+10S=62,000 -> 7S=28,000 -> S=4,000, A=5,500. Gross = 120(5,500)+250(4,000) = 660,000+1,000,000 = 1,660,000. Net (90%) = UGX 1,494,000."
                 ),
                 QuizQuestion(
                     id = "math_s2_t2_q2",
-                    scenario = "A microbiology lab measures a bacterium diameter as 0.0000035 m and estimates a colony size of 2.4 × 10⁶ cells.",
-                    question = "What is the bacterium diameter in standard form, and what is the combined length if 2.0 × 10⁶ cells are lined end-to-end?",
+                    scenario = "A Makerere microbiology lab measures one bacterium's length as 0.0000035 m. A culture starts with 1.5 × 10⁵ cells and doubles in cell count every 20 minutes for 80 minutes (4 doublings).",
+                    question = "Express the bacterium length in standard form, find the final cell count after 80 minutes, and calculate the total length if all final cells lined up end-to-end:",
                     options = listOf(
-                        "3.5 × 10⁻⁶ m; 7.0 m",
-                        "3.5 × 10⁻⁵ m; 70 m",
-                        "35 × 10⁻⁷ m; 0.7 m",
-                        "3.5 × 10⁶ m; 7.0 m"
+                        "3.5 × 10⁻⁶ m; 2.4 × 10⁶ cells; 8.4 m.",
+                        "3.5 × 10⁻⁵ m; 1.2 × 10⁶ cells; 42.0 m.",
+                        "3.5 × 10⁻⁶ m; 6.0 × 10⁵ cells; 2.1 m.",
+                        "35 × 10⁻⁷ m; 2.4 × 10⁶ cells; 84.0 m."
                     ),
                     correctIndex = 0,
-                    explanation = "0.0000035 = 3.5 × 10⁻⁶ m. Product = (3.5 × 10⁻⁶) × (2.0 × 10⁶) = 7.0 × 10⁰ = 7.0 m."
+                    explanation = "0.0000035 = 3.5 × 10⁻⁶ m. After 4 doublings (×2⁴ = 16): 1.5×10⁵ × 16 = 2.4 × 10⁶ cells. Combined length = (3.5×10⁻⁶) × (2.4×10⁶) = 8.4 m."
                 ),
                 QuizQuestion(
                     id = "math_s2_t2_q3",
-                    scenario = "An electronics apprentice needs to compute (16/81)^(-3/4) to calibrate a voltage divider circuit.",
-                    question = "Evaluate (16/81)^(-3/4) exactly:",
-                    options = listOf("8/27", "27/8", "-8/27", "16/27"),
+                    scenario = "Without using a calculator, an electronics student must simplify the circuit calibration factor: [(16/81)^(-3/4) × (27/8)^(-2/3)] ÷ 9⁰.",
+                    question = "What exact simplified fraction represents this calibration factor?",
+                    options = listOf("2/3", "3/2", "9/4", "27/16"),
                     correctIndex = 1,
-                    explanation = "Negative exponent flips the fraction: (81/16)^(3/4). Fourth root of 81/16 is 3/2; cubing gives (3/2)³ = 27/8."
+                    explanation = "(16/81)^(-3/4) = (81/16)^(3/4) = (3/2)³ = 27/8. (27/8)^(-2/3) = (8/27)^(2/3) = (2/3)² = 4/9. Since 9⁰ = 1, result = (27/8) × (4/9) = 108/72 = 3/2."
                 ),
                 QuizQuestion(
                     id = "math_s2_t2_q4",
-                    scenario = "In a logarithmic signal meter, gain G is calculated from log₁₀(G) = 2 log₁₀(3) + log₁₀(5) - log₁₀(9).",
-                    question = "Find the exact value of gain G:",
-                    options = listOf("1", "5", "9", "45"),
+                    scenario = "An audio amplifier in Jinja computes logarithmic decibel index D = 2 log₁₀(3) + log₁₀(5) - log₁₀(9) + log₁₀(20) before applying a scaling constant.",
+                    question = "Combine the logarithms using laws of logs to find the exact integer value of D:",
+                    options = listOf("D = 1", "D = 2", "D = 10", "D = 100"),
                     correctIndex = 1,
-                    explanation = "log₁₀(G) = log₁₀(3²) + log₁₀(5) - log₁₀(9) = log₁₀((9 × 5)/9) = log₁₀(5), so G = 5."
+                    explanation = "D = log₁₀(3² × 5 × 20 ÷ 9) = log₁₀(9 × 100 ÷ 9) = log₁₀(100) = 2."
                 ),
                 QuizQuestion(
                     id = "math_s2_t2_q5",
-                    scenario = "A solar battery capacity doubles every generation stage according to 8^(2n - 1) = 32^(n).",
-                    question = "Solve for the generation stage n:",
+                    scenario = "A solar micro-grid battery bank models capacity scaling across generation stages n using the exponential equation: 27^(n - 1) × 9^(n + 2) = 81^(n + 1).",
+                    question = "Express all terms in base 3 to solve for the exact value of n:",
                     options = listOf("n = 2", "n = 3", "n = 4", "n = 5"),
                     correctIndex = 1,
-                    explanation = "(2³)^(2n-1) = (2⁵)^n -> 3(2n - 1) = 5n -> 6n - 3 = 5n -> n = 3."
+                    explanation = "3^(3n - 3) × 3^(2n + 4) = 3^(4n + 4) -> 3^(5n + 1) = 3^(4n + 4) -> 5n + 1 = 4n + 4 -> n = 3."
+                ),
+                QuizQuestion(
+                    id = "math_s2_t2_q6",
+                    scenario = "Two linear demand and supply lines intersect at equilibrium (x, y), satisfying y = x + 3 and 2x + 3y = 24. Once equilibrium (x, y) is found, a planner computes the quadratic index x² + y².",
+                    question = "Find the equilibrium point (x, y) and the value of x² + y²:",
+                    options = listOf(
+                        "(3, 6); index = 45.",
+                        "(6, 3); index = 45.",
+                        "(2, 5); index = 29.",
+                        "(4, 7); index = 65."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Substitute y = x + 3 into 2x + 3(x + 3) = 24 -> 5x + 9 = 24 -> x = 3, y = 6. Then x² + y² = 3² + 6² = 9 + 36 = 45."
+                ),
+                QuizQuestion(
+                    id = "math_s2_t2_q7",
+                    scenario = "Given ONLY log₁₀(2) = 0.3010 and log₁₀(3) = 0.4771 (without calculator log keys), evaluate log₁₀(18) - log₁₀(5) using base-10 logarithm laws (hint: 5 = 10/2).",
+                    question = "What 4-decimal value matches log₁₀(18) - log₁₀(5)?",
+                    options = listOf("0.5562", "0.6990", "0.9542", "1.2552"),
+                    correctIndex = 0,
+                    explanation = "log₁₀(18) = log₁₀(3²×2) = 2(0.4771) + 0.3010 = 1.2552. log₁₀(5) = log₁₀(10/2) = 1 - 0.3010 = 0.6990. Difference = 1.2552 - 0.6990 = 0.5562."
                 )
             )
         ),
@@ -505,43 +655,84 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s2_t3_q1",
-                    scenario = "A small fishing boat leaves Kisubi landing site on Lake Victoria and sails 12 km due East, then turns and sails 5 km due North to reach an island.",
-                    question = "How far is the island in a straight line from Kisubi landing site?",
-                    options = listOf("13 km", "15 km", "17 km", "√119 km"),
+                    scenario = "A fishing boat leaves Kisubi landing site A and sails 8 km due East (090°) to buoy B, then turns due North (000°) for 15 km to island C. A rescue patrol launch travels directly from A back to C at 34 km/h, and then returns straight back along CA.",
+                    question = "What is the direct flight/patrol distance AC, the time taken from A to C at 34 km/h, and the back bearing of A from C (given tan 28.1° ≈ 8/15)?",
+                    options = listOf(
+                        "AC = 17 km; 30 minutes; Back bearing ≈ 208.1°.",
+                        "AC = 23 km; 40.6 minutes; Back bearing ≈ 028.1°.",
+                        "AC = 17 km; 30 minutes; Back bearing ≈ 241.9°.",
+                        "AC = 17 km; 20 minutes; Back bearing ≈ 118.1°."
+                    ),
                     correctIndex = 0,
-                    explanation = "East and North are perpendicular (90°). Straight distance = √(12² + 5²) = √(144 + 25) = √169 = 13 km."
+                    explanation = "AC = √(8² + 15²) = √289 = 17 km. Time = 17/34 = 0.5 h = 30 min. Forward bearing of C from A (clockwise from North) = 28.1°, so back bearing A from C = 028.1° + 180° = 208.1°."
                 ),
                 QuizQuestion(
                     id = "math_s2_t3_q2",
-                    scenario = "A light aircraft flies from Entebbe Airport to Soroti on a bearing of 042°. After refuelling, the pilot prepares to fly straight back to Entebbe.",
-                    question = "What bearing must the pilot set from Soroti back to Entebbe?",
-                    options = listOf("138°", "222°", "318°", "042°"),
-                    correctIndex = 1,
-                    explanation = "Back bearing = 042° + 180° = 222°."
+                    scenario = "A light aircraft flies 120 km from Entebbe (A) to stopover B on a bearing of 042°, then turns to fly 50 km from B to Soroti (C) on a bearing of 132°. Notice the back bearing from B to A is 222°, creating a right angle at B.",
+                    question = "What is the direct straight-line distance AC from Entebbe to Soroti, and what is the bearing of Soroti (C) from Entebbe (A) (tan⁻¹(50/120) ≈ 22.6°)?",
+                    options = listOf(
+                        "AC = 130 km; bearing 064.6°.",
+                        "AC = 170 km; bearing 019.4°.",
+                        "AC = 130 km; bearing 244.6°.",
+                        "AC = 109 km; bearing 064.6°."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Angle ∠ABC = 222° - 132° = 90°. By Pythagoras, AC = √(120² + 50²) = 130 km. In right △ABC, ∠BAC = tan⁻¹(50/120) = 22.6° clockwise beyond 042°, so bearing of C from A = 042° + 22.6° = 064.6°."
                 ),
                 QuizQuestion(
                     id = "math_s2_t3_q3",
-                    scenario = "A water company manufactures two geometrically similar cylindrical tanks. Tank A has height 1.5 m and holds 1,200 litres. Tank B has height 3.0 m.",
-                    question = "How many litres of water does Tank B hold?",
-                    options = listOf("2,400 litres", "4,800 litres", "9,600 litres", "10,800 litres"),
-                    correctIndex = 2,
-                    explanation = "Linear scale factor k = 3.0 / 1.5 = 2. Volume scale factor = k³ = 2³ = 8. Capacity of Tank B = 1,200 × 8 = 9,600 litres."
+                    scenario = "A water utility installs two geometrically similar closed cylindrical tanks. Tank A is 1.5 m tall, holds 1,200 litres, and requires 3 litres of anti-rust paint to coat its entire outer surface. Tank B is 3.0 m tall.",
+                    question = "How many litres of water does Tank B hold, and how many litres of anti-rust paint are needed for Tank B?",
+                    options = listOf(
+                        "Capacity 4,800 L; Paint 6 L.",
+                        "Capacity 9,600 L; Paint 12 L.",
+                        "Capacity 9,600 L; Paint 24 L.",
+                        "Capacity 2,400 L; Paint 6 L."
+                    ),
+                    correctIndex = 1,
+                    explanation = "Linear scale factor k = 3.0 / 1.5 = 2. Volume scales by k³ = 8 -> 1,200 × 8 = 9,600 L. Surface area scales by k² = 4 -> 3 × 4 = 12 L of paint."
                 ),
                 QuizQuestion(
                     id = "math_s2_t3_q4",
-                    scenario = "On a Uganda topographic map of scale 1 : 50,000, a rectangular forest reserve measures 4 cm by 6 cm on the paper.",
-                    question = "What is the actual ground area of the forest reserve in km²?",
-                    options = listOf("0.6 km²", "6.0 km²", "12.0 km²", "24.0 km²"),
-                    correctIndex = 1,
-                    explanation = "1 cm represents 50,000 cm = 0.5 km. Actual sides = 4×0.5 = 2 km and 6×0.5 = 3 km. Ground area = 2 × 3 = 6.0 km²."
+                    scenario = "On a 1 : 50,000 Uganda topographic map, a rectangular forest reserve measures 4 cm by 6 cm on paper (1 km² = 100 hectares).",
+                    question = "What is the actual ground perimeter in km and the actual ground area in hectares?",
+                    options = listOf(
+                        "Perimeter 10 km; Area 600 hectares.",
+                        "Perimeter 20 km; Area 60 hectares.",
+                        "Perimeter 10 km; Area 6,000 hectares.",
+                        "Perimeter 5 km; Area 300 hectares."
+                    ),
+                    correctIndex = 0,
+                    explanation = "1 cm = 50,000 cm = 0.5 km. Ground dimensions = 4×0.5 = 2 km and 6×0.5 = 3 km. Perimeter = 2(2 + 3) = 10 km. Area = 2 × 3 = 6 km² = 600 hectares."
                 ),
                 QuizQuestion(
                     id = "math_s2_t3_q5",
-                    scenario = "A ladder 10 m long leans against a vertical classroom wall in Fort Portal, with its foot placed 6 m away from the base of the wall.",
-                    question = "How high up the wall does the top of the ladder reach?",
-                    options = listOf("4 m", "6 m", "8 m", "11.7 m"),
-                    correctIndex = 2,
-                    explanation = "Height = √(10² - 6²) = √(100 - 36) = √64 = 8 m."
+                    scenario = "A 10 m aluminium ladder leans against a vertical laboratory wall in Fort Portal with its foot placed 6 m from the wall's base. When the ground becomes slippery, the foot slides 2 m FURTHER away from the wall.",
+                    question = "By how many metres does the top of the ladder slip DOWN the vertical wall?",
+                    options = listOf("1.0 m", "2.0 m", "3.0 m", "4.0 m"),
+                    correctIndex = 1,
+                    explanation = "Initial height = √(10² - 6²) = 8 m. New base = 6 + 2 = 8 m -> New height = √(10² - 8²) = 6 m. Distance slipped down = 8 - 6 = 2.0 m."
+                ),
+                QuizQuestion(
+                    id = "math_s2_t3_q6",
+                    scenario = "Two similar triangular roof trusses have surface areas of 36 m² and 81 m². The ridge beam on the smaller truss measures 4.4 m.",
+                    question = "Using Area Scale Factor -> Linear Scale Factor, find the length of the corresponding ridge beam on the larger truss:",
+                    options = listOf("6.6 m", "7.2 m", "9.9 m", "10.0 m"),
+                    correctIndex = 0,
+                    explanation = "ASF = 81/36 = 9/4 -> LSF k = √(9/4) = 3/2 = 1.5. Larger ridge beam = 4.4 × 1.5 = 6.6 m."
+                ),
+                QuizQuestion(
+                    id = "math_s2_t3_q7",
+                    scenario = "A Uganda Wildlife Authority helicopter leaves Murchison base A and flies 40 km due North (000°) to post B, then flies 40 km on a bearing of 060° to ranger station C (sin 60° = √3/2, cos 60° = 0.5).",
+                    question = "Resolve BC into North and East components to find the exact straight-line distance AC (in surd or rounded form):",
+                    options = listOf(
+                        "40√3 km (≈ 69.3 km)",
+                        "40√2 km (≈ 56.6 km)",
+                        "80 km",
+                        "20√3 km (≈ 34.6 km)"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Total North displacement = 40 + 40 cos 60° = 40 + 20 = 60 km. East displacement = 40 sin 60° = 20√3 km. AC = √(60² + (20√3)²) = √(3,600 + 1,200) = √4,800 = 40√3 ≈ 69.3 km."
                 )
             )
         ),
@@ -589,48 +780,79 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s3_t1_q1",
-                    scenario = "A school farm club in Masaka has 40 m of chain-link fencing to enclose a rectangular vegetable plot along an existing straight stone wall (so fencing is only needed on three sides: two widths x and one length 40 - 2x).",
-                    question = "What width x and length maximize the enclosed garden area, and what is that maximum area?",
+                    scenario = "A school agriculture club in Masaka has 40 m of chain-link fencing to enclose a rectangular tomato plot along an existing straight stone wall (fencing two widths x and one length 40 - 2x). Harvested tomatoes yield 4.5 kg per m² and sell at UGX 2,000 per kg.",
+                    question = "Using quadratic optimization, what dimensions maximize the enclosed area, and what is the maximum gross tomato revenue?",
                     options = listOf(
-                        "Width 10 m, Length 20 m; Area = 200 m²",
-                        "Width 8 m, Length 24 m; Area = 192 m²",
-                        "Width 12 m, Length 16 m; Area = 192 m²",
-                        "Width 15 m, Length 10 m; Area = 150 m²"
+                        "10 m × 20 m; Area 200 m²; Revenue UGX 1,800,000.",
+                        "8 m × 24 m; Area 192 m²; Revenue UGX 1,728,000.",
+                        "10 m × 20 m; Area 200 m²; Revenue UGX 900,000.",
+                        "12 m × 16 m; Area 192 m²; Revenue UGX 1,728,000."
                     ),
                     correctIndex = 0,
-                    explanation = "Area A(x) = x(40 - 2x) = -2x² + 40x = -2(x - 10)² + 200. Maximum area = 200 m² occurs when width x = 10 m and length = 40 - 20 = 20 m."
+                    explanation = "A(x) = x(40 - 2x) = -2(x - 10)² + 200 -> max area 200 m² at width x = 10 m, length = 20 m. Yield = 200 × 4.5 = 900 kg -> Revenue = 900 × 2,000 = UGX 1,800,000."
                 ),
                 QuizQuestion(
                     id = "math_s3_t1_q2",
-                    scenario = "A youth cooperative in Gulu deposits UGX 2,000,000 in a SACCO fixed account paying 10% per annum compound interest for 2 years.",
-                    question = "How much total compound interest does the cooperative earn after 2 years?",
-                    options = listOf("UGX 400,000", "UGX 420,000", "UGX 2,400,000", "UGX 2,420,000"),
-                    correctIndex = 1,
-                    explanation = "Amount A = 2,000,000 × (1.10)² = 2,000,000 × 1.21 = UGX 2,420,000. Interest = 2,420,000 - 2,000,000 = UGX 420,000."
+                    scenario = "A youth cooperative in Gulu compares two UGX 2,000,000 investment offers over 3 years: Bank A pays 10% p.a. simple interest, while SACCO B pays 10% p.a. compound interest compounded annually.",
+                    question = "How much MORE total interest does SACCO B pay than Bank A after 3 years?",
+                    options = listOf("UGX 20,000", "UGX 42,000", "UGX 62,000", "UGX 662,000"),
+                    correctIndex = 2,
+                    explanation = "Bank A simple interest = 2,000,000 × 0.10 × 3 = UGX 600,000. SACCO B amount = 2,000,000 × (1.10)³ = 2,662,000 -> compound interest = UGX 662,000. Difference = 662,000 - 600,000 = UGX 62,000."
                 ),
                 QuizQuestion(
                     id = "math_s3_t1_q3",
-                    scenario = "A district medical technician earns a monthly taxable income of UGX 460,000. The tax table specifies: first UGX 235,000 is tax-free (0%); next UGX 100,000 at 10%; next UGX 75,000 at 20%; and income above UGX 410,000 at 30%.",
-                    question = "How much monthly PAYE tax does the technician pay?",
-                    options = listOf("UGX 25,000", "UGX 40,000", "UGX 52,000", "UGX 138,000"),
-                    correctIndex = 1,
-                    explanation = "Band 1: 0. Band 2: 10% of 100,000 = 10,000. Band 3: 20% of 75,000 = 15,000. Excess above 410,000 = 50,000 -> 30% of 50,000 = 15,000. Total tax = 10,000 + 15,000 + 15,000 = UGX 40,000."
+                    scenario = "A district medical technician earns a gross monthly salary of UGX 580,000, of which UGX 120,000 is tax-exempt transport and medical allowance. Tax brackets on TAXABLE income apply as follows: first UGX 235,000 at 0%; next UGX 100,000 at 10%; next UGX 75,000 at 20%; excess above UGX 410,000 at 30%.",
+                    question = "What is the technician's monthly PAYE income tax and final net take-home pay?",
+                    options = listOf(
+                        "PAYE UGX 40,000; Net pay UGX 540,000.",
+                        "PAYE UGX 76,000; Net pay UGX 504,000.",
+                        "PAYE UGX 40,000; Net pay UGX 420,000.",
+                        "PAYE UGX 52,000; Net pay UGX 528,000."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Taxable income = 580,000 - 120,000 = UGX 460,000. Tax = 0 + 10%(100,000) + 20%(75,000) + 30%(50,000) = 10,000 + 15,000 + 15,000 = UGX 40,000. Net pay = Gross - Tax = 580,000 - 40,000 = UGX 540,000."
                 ),
                 QuizQuestion(
                     id = "math_s3_t1_q4",
-                    scenario = "A delivery boda-boda bought for UGX 5,000,000 depreciates in value by 20% each year.",
-                    question = "What is its book value after 2 years?",
-                    options = listOf("UGX 3,000,000", "UGX 3,200,000", "UGX 3,600,000", "UGX 4,000,000"),
+                    scenario = "A delivery boda-boda bought for UGX 5,000,000 depreciates by 20% each year for 2 years. At the end of Year 2, the owner spends UGX 300,000 on an engine overhaul and immediately sells the motorcycle for UGX 3,800,000.",
+                    question = "What is the depreciated book value after 2 years, and what is the net gain or loss compared to (book value + overhaul cost)?",
+                    options = listOf(
+                        "Book value UGX 3,000,000; Net gain UGX 500,000.",
+                        "Book value UGX 3,200,000; Net gain UGX 300,000.",
+                        "Book value UGX 3,200,000; Net loss UGX 1,500,000.",
+                        "Book value UGX 4,000,000; Net loss UGX 500,000."
+                    ),
                     correctIndex = 1,
-                    explanation = "Value = 5,000,000 × (1 - 0.20)² = 5,000,000 × 0.64 = UGX 3,200,000."
+                    explanation = "Book value = 5,000,000 × (0.80)² = UGX 3,200,000. Book value + overhaul = 3,200,000 + 300,000 = UGX 3,500,000. Sold at 3,800,000 -> Net gain = UGX 300,000."
                 ),
                 QuizQuestion(
                     id = "math_s3_t1_q5",
-                    scenario = "In a physics wave formula, an exact ratio simplifies to 6 / (3 - √3). The exam requires a rationalized denominator in simplest form.",
-                    question = "Simplify 6 / (3 - √3):",
-                    options = listOf("3 + √3", "2 + √3", "6 + 2√3", "3 - √3"),
+                    scenario = "In a wave interference equation, an exact ratio is written as [6 / (3 - √3)] - √12. A candidate must rationalize the denominator and simplify both surds completely.",
+                    question = "What is the exact simplified form of [6 / (3 - √3)] - √12?",
+                    options = listOf("3 - √3", "3 + √3", "3 - 3√3", "2 - √3"),
                     correctIndex = 0,
-                    explanation = "Multiply top and bottom by conjugate (3 + √3): 6(3 + √3) / (9 - 3) = 6(3 + √3)/6 = 3 + √3."
+                    explanation = "6/(3 - √3) = 6(3 + √3)/(9 - 3) = 3 + √3. Also √12 = 2√3. Subtracting gives (3 + √3) - 2√3 = 3 - √3."
+                ),
+                QuizQuestion(
+                    id = "math_s3_t1_q6",
+                    scenario = "Two functions map production costs and outputs: f(x) = 3x - 2 and g(x) = x² + 1. An analyst evaluates the composite output gf(2) and adds it to the inverse input value f⁻¹(7).",
+                    question = "Compute the exact value of gf(2) + f⁻¹(7):",
+                    options = listOf("17", "20", "23", "18"),
+                    correctIndex = 1,
+                    explanation = "f(2) = 3(2) - 2 = 4 -> gf(2) = g(4) = 4² + 1 = 17. Inverse: y = 3x - 2 -> f⁻¹(x) = (x + 2)/3 -> f⁻¹(7) = (7 + 2)/3 = 3. Sum = 17 + 3 = 20."
+                ),
+                QuizQuestion(
+                    id = "math_s3_t1_q7",
+                    scenario = "A quadratic sensor calibration equation kx² + 12x + 9 = 0 (k ≠ 0) must have exactly ONE repeated real root so a threshold alarm triggers at a single critical value.",
+                    question = "Using the discriminant b² - 4ac = 0, find k and the repeated root x:",
+                    options = listOf(
+                        "k = 4; x = -1.5",
+                        "k = 4; x = +1.5",
+                        "k = 3; x = -2.0",
+                        "k = 16; x = -0.375"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Δ = 12² - 4(k)(9) = 144 - 36k = 0 -> k = 4. Substituting k = 4: 4x² + 12x + 9 = (2x + 3)² = 0 -> x = -3/2 = -1.5."
                 )
             )
         ),
@@ -676,53 +898,89 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s3_t2_q1",
-                    scenario = "A surveyor standing 40 m away from the foot of a vertical cliff in Kapchorwa measures the angle of elevation to the cliff top as 45° (ignoring eye height).",
-                    question = "What is the height of the cliff?",
-                    options = listOf("20 m", "28.3 m", "40 m", "56.6 m"),
-                    correctIndex = 2,
-                    explanation = "tan 45° = Opposite / Adjacent = h / 40. Since tan 45° = 1, h = 40 m."
+                    scenario = "A surveyor on flat ground in Kapchorwa stands at point A and measures the angle of elevation to the top of a vertical telecom mast as 30°. She then walks 40 m straight toward the mast's base to point B, where the angle of elevation increases to 60° (ignoring eye height).",
+                    question = "Find the distance from B to the mast base and the exact height of the mast in surd/decimal form:",
+                    options = listOf(
+                        "20 m from B; Height = 20√3 m (≈ 34.6 m).",
+                        "40 m from B; Height = 40 m.",
+                        "20 m from B; Height = 20 m.",
+                        "30 m from B; Height = 30√3 m (≈ 52.0 m)."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Let distance from B to base be x. Height h = x tan 60° = x√3. From A: h = (x + 40) tan 30° = (x + 40)/√3. Equating: x√3 = (x + 40)/√3 -> 3x = x + 40 -> 2x = 40 -> x = 20 m, so h = 20√3 ≈ 34.6 m."
                 ),
                 QuizQuestion(
                     id = "math_s3_t2_q2",
-                    scenario = "A community clinic installs a closed cylindrical water harvesting tank of internal radius 1.4 m and height 2.5 m (take π = 22/7).",
-                    question = "How many LITRES of rainwater does the tank hold when completely full?",
-                    options = listOf("1,540 litres", "15,400 litres", "3,080 litres", "30,800 litres"),
-                    correctIndex = 1,
-                    explanation = "Volume = πr²h = (22/7) × 1.4 × 1.4 × 2.5 = 15.4 m³. Since 1 m³ = 1,000 L, capacity = 15,400 litres."
+                    scenario = "A community clinic in Lira installs a closed cylindrical rainwater harvesting tank of internal radius 1.4 m and height 2.5 m (take π = 22/7). The tank already holds 25% of its full capacity, and a solar pump fills the remaining space at 70 litres per minute.",
+                    question = "How many litres are needed to fill the tank, and how long will the solar pump take?",
+                    options = listOf(
+                        "11,550 litres; 2 hours 45 minutes (165 min).",
+                        "15,400 litres; 3 hours 40 minutes (220 min).",
+                        "3,850 litres; 55 minutes.",
+                        "11,550 litres; 1 hour 55 minutes (115 min)."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Full volume = (22/7) × 1.4² × 2.5 = 15.4 m³ = 15,400 L. Remaining 75% = 0.75 × 15,400 = 11,550 L. Time = 11,550 ÷ 70 = 165 min = 2 h 45 min."
                 ),
                 QuizQuestion(
                     id = "math_s3_t2_q3",
-                    scenario = "In a circular bicycle wheel gear design, four spokes meet the rim at points P, Q, R, and S in order (forming a cyclic quadrilateral). Angle PQR measures 108°, and centre O joins P and R.",
-                    question = "What is the size of opposite rim angle PSR and reflex/central angle POR facing minor arc PSR?",
+                    scenario = "In a circular gear wheel with centre O, points P, Q, R, and S lie on the rim in order with ∠PQR = 108°. A straight drive belt touches the circle as a tangent at P (line TP), while chord PR forms acute angle ∠TPR on the opposite side to S.",
+                    question = "Using cyclic quadrilateral, centre-angle, and alternate segment theorems, find ∠PSR, central ∠POR, and tangent-chord angle ∠TPR:",
                     options = listOf(
-                        "Angle PSR = 72°; Angle POR = 144°",
-                        "Angle PSR = 108°; Angle POR = 216°",
-                        "Angle PSR = 72°; Angle POR = 108°",
-                        "Angle PSR = 82°; Angle POR = 164°"
+                        "∠PSR = 72°; ∠POR = 144°; ∠TPR = 72°.",
+                        "∠PSR = 108°; ∠POR = 216°; ∠TPR = 54°.",
+                        "∠PSR = 72°; ∠POR = 108°; ∠TPR = 36°.",
+                        "∠PSR = 82°; ∠POR = 164°; ∠TPR = 82°."
                     ),
                     correctIndex = 0,
-                    explanation = "Opposite angles of a cyclic quadrilateral sum to 180° -> PSR = 180° - 108° = 72°. Angle at centre POR = 2 × 72° = 144°."
+                    explanation = "Opposite angles of cyclic quad PQRS sum to 180° -> ∠PSR = 72°. Central angle ∠POR = 2 × 72° = 144°. By the Alternate Segment Theorem, tangent-chord angle ∠TPR equals ∠PSR in the opposite segment = 72°."
                 ),
                 QuizQuestion(
                     id = "math_s3_t2_q4",
-                    scenario = "A roadside maize-roasting vendor in Jinja makes paper cones of radius 7 cm and vertical height 24 cm (take π = 22/7).",
-                    question = "What is the slant height l and curved surface area of paper used for one cone?",
+                    scenario = "A roadside maize-roasting vendor in Jinja makes open paper cones of radius 7 cm and vertical height 24 cm (π = 22/7). She buys a large cardboard sheet of area 1.1 m² (11,000 cm²), losing 10% of the sheet area to triangular cutting wastage.",
+                    question = "What is the slant height and curved paper area of one cone, and how many complete cones can she cut from the usable sheet?",
                     options = listOf(
-                        "l = 25 cm; Area = 550 cm²",
-                        "l = 25 cm; Area = 1,100 cm²",
-                        "l = 31 cm; Area = 682 cm²",
-                        "l = 24 cm; Area = 528 cm²"
+                        "l = 25 cm; Area 550 cm²; 18 cones.",
+                        "l = 25 cm; Area 550 cm²; 20 cones.",
+                        "l = 31 cm; Area 682 cm²; 14 cones.",
+                        "l = 25 cm; Area 1,100 cm²; 9 cones."
                     ),
                     correctIndex = 0,
-                    explanation = "l = √(7² + 24²) = √(49 + 576) = √625 = 25 cm. Curved area = πrl = (22/7) × 7 × 25 = 550 cm²."
+                    explanation = "l = √(7² + 24²) = 25 cm. Cone CSA = (22/7) × 7 × 25 = 550 cm². Usable paper = 0.90 × 11,000 = 9,900 cm². Cones = 9,900 ÷ 550 = 18 cones."
                 ),
                 QuizQuestion(
                     id = "math_s3_t2_q5",
-                    scenario = "In a truss roof over a school hall, a triangular frame has sides a = 8 m and b = 5 m meeting at an included angle of 30°.",
-                    question = "Calculate the area of the triangular frame (sin 30° = 0.5):",
-                    options = listOf("10 m²", "20 m²", "34.6 m²", "40 m²"),
+                    scenario = "In a roof truss over a school hall, a non-right triangle ABC has sides AB = 8 m and AC = 5 m meeting at ∠BAC = 60° (cos 60° = 0.5, sin 60° = 0.866).",
+                    question = "Using the Cosine Rule and sine area formula, find the third side BC and the area of △ABC:",
+                    options = listOf(
+                        "BC = 7 m; Area = 17.32 m².",
+                        "BC = 9.4 m; Area = 20.0 m².",
+                        "BC = 7 m; Area = 34.64 m².",
+                        "BC = 6.2 m; Area = 10.0 m²."
+                    ),
                     correctIndex = 0,
-                    explanation = "Area = ½ab sin C = ½ × 8 × 5 × sin 30° = 20 × 0.5 = 10 m²."
+                    explanation = "BC² = 8² + 5² - 2(8)(5)cos 60° = 64 + 25 - 40 = 49 -> BC = 7 m. Area = ½(8)(5)sin 60° = 20 × 0.866 = 17.32 m²."
+                ),
+                QuizQuestion(
+                    id = "math_s3_t2_q6",
+                    scenario = "A plastic milking bucket is shaped like an inverted frustum of a cone: the original large cone had base radius R = 12 cm and height H = 16 cm, and a smaller similar cone of radius r = 6 cm and height h = 8 cm was sliced off the bottom (take π = 22/7).",
+                    question = "What is the exact volume (capacity) of the frustum bucket in cm³?",
+                    options = listOf("2,112 cm³", "2,413.7 cm³", "301.7 cm³", "1,810.3 cm³"),
+                    correctIndex = 0,
+                    explanation = "Large cone V = (1/3)π(12²)(16) = 768π. Small cut cone v = (1/3)π(6²)(8) = 96π. Frustum V = 768π - 96π = 672π = 672 × (22/7) = 96 × 22 = 2,112 cm³."
+                ),
+                QuizQuestion(
+                    id = "math_s3_t2_q7",
+                    scenario = "A decorative tent roof in Fort Portal is a right square pyramid with a 12 m × 12 m square base and vertical apex height 8 m.",
+                    question = "Find the slant height of each triangular face, the lateral canvas surface area (excluding the floor), and the internal air volume of the pyramid:",
+                    options = listOf(
+                        "Slant height 10 m; Lateral area 240 m²; Volume 384 m³.",
+                        "Slant height 10 m; Lateral area 384 m²; Volume 576 m³.",
+                        "Slant height 14.4 m; Lateral area 345.6 m²; Volume 384 m³.",
+                        "Slant height 10 m; Lateral area 120 m²; Volume 192 m³."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Centre to edge midpoint = 12/2 = 6 m -> face slant height = √(8² + 6²) = 10 m. Lateral area = 4 × (½ × 12 × 10) = 240 m². Volume = (1/3) × (12×12) × 8 = 384 m³."
                 )
             )
         ),
@@ -769,53 +1027,89 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s3_t3_q1",
-                    scenario = "A drone delivers medical supplies in Kalangala. It flies from clinic A(2, 1) to landing pad B(5, 5), where each unit equals 1 km.",
-                    question = "What is the displacement vector AB and the straight-line flight distance?",
+                    scenario = "A medical supply drone in Kalangala tracks coordinates (1 unit = 1 km) from clinic A(2, 1) to hub B(5, 5) and onward to island post C(11, 13).",
+                    question = "Compute displacement vectors AB and BC, explain why A, B, and C are collinear, and find total straight-line distance AC:",
                     options = listOf(
-                        "AB = (3, 4)ᵀ; distance = 5 km",
-                        "AB = (7, 6)ᵀ; distance = 9.2 km",
-                        "AB = (-3, -4)ᵀ; distance = 7 km",
-                        "AB = (3, 4)ᵀ; distance = 7 km"
+                        "AB = (3, 4)ᵀ, BC = (6, 8)ᵀ = 2·AB (parallel sharing B, so collinear); AC = 15 km.",
+                        "AB = (3, 4)ᵀ, BC = (6, 8)ᵀ (perpendicular at B); AC = 11.2 km.",
+                        "AB = (7, 6)ᵀ, BC = (16, 18)ᵀ; AC = 25 km.",
+                        "AB = (3, 4)ᵀ, BC = (11, 13)ᵀ; AC = 17 km."
                     ),
                     correctIndex = 0,
-                    explanation = "AB = OB - OA = (5-2, 5-1)ᵀ = (3, 4)ᵀ. Distance = √(3² + 4²) = 5 km."
+                    explanation = "AB = (5-2, 5-1)ᵀ = (3, 4)ᵀ (|AB|=5). BC = (11-5, 13-5)ᵀ = (6, 8)ᵀ = 2(3, 4)ᵀ = 2·AB (|BC|=10). Because BC is a scalar multiple of AB and shares point B, A-B-C are collinear with AC = 5 + 10 = 15 km."
                 ),
                 QuizQuestion(
                     id = "math_s3_t3_q2",
-                    scenario = "A poultry cooperative in Wakiso tracks sales in matrix S = [[20, 15], [30, 10]] (rows = Monday, Tuesday; columns = trays of eggs, broilers). Price vector is P = [12,000, 20,000]ᵀ.",
-                    question = "By multiplying S × P, what is the cooperative's Monday and Tuesday total revenue?",
+                    scenario = "A poultry cooperative in Wakiso tracks sales in matrix S = [[20, 15], [30, 10]] (rows = Mon, Tue; columns = egg trays, broilers) and unit price vector P = [12,000, 20,000]ᵀ. Operating costs absorb 75% of total 2-day revenue.",
+                    question = "Using matrix multiplication S × P, what is the combined 2-day gross revenue and the net profit (25% of gross)?",
                     options = listOf(
-                        "Monday UGX 540,000; Tuesday UGX 560,000",
-                        "Monday UGX 440,000; Tuesday UGX 500,000",
-                        "Monday UGX 540,000; Tuesday UGX 460,000",
-                        "Monday UGX 600,000; Tuesday UGX 560,000"
+                        "Mon UGX 540,000, Tue UGX 560,000; Gross UGX 1,100,000; Net Profit UGX 275,000.",
+                        "Mon UGX 440,000, Tue UGX 500,000; Gross UGX 940,000; Net Profit UGX 235,000.",
+                        "Mon UGX 540,000, Tue UGX 460,000; Gross UGX 1,000,000; Net Profit UGX 250,000.",
+                        "Mon UGX 600,000, Tue UGX 560,000; Gross UGX 1,160,000; Net Profit UGX 290,000."
                     ),
                     correctIndex = 0,
-                    explanation = "Monday: 20(12,000) + 15(20,000) = 240,000 + 300,000 = 540,000. Tuesday: 30(12,000) + 10(20,000) = 360,000 + 200,000 = 560,000."
+                    explanation = "Mon = 20(12k)+15(20k) = 540k; Tue = 30(12k)+10(20k) = 560k. Combined gross = UGX 1,100,000. Net profit = 25% × 1,100,000 = UGX 275,000."
                 ),
                 QuizQuestion(
                     id = "math_s3_t3_q3",
-                    scenario = "In a computer graphics class, a triangle of area 6 cm² undergoes a transformation represented by matrix M = [[3, 1], [1, 2]].",
-                    question = "What is the area of the transformed image triangle?",
-                    options = listOf("12 cm²", "30 cm²", "36 cm²", "42 cm²"),
-                    correctIndex = 1,
-                    explanation = "det(M) = (3×2) - (1×1) = 6 - 1 = 5. Image Area = |det(M)| × Object Area = 5 × 6 = 30 cm²."
+                    scenario = "In a computer graphics studio, transformation matrix M = [[3, 1], [1, 2]] maps a logo triangle of area 6 cm² onto a larger screen image. One image vertex lands at (10, 5), and the designer needs M⁻¹ to recover the original object vertex.",
+                    question = "What is the area of the image triangle, and what original vertex (x, y) mapped to (10, 5)?",
+                    options = listOf(
+                        "Image area 30 cm²; Original vertex (3, 1).",
+                        "Image area 36 cm²; Original vertex (2, 4).",
+                        "Image area 30 cm²; Original vertex (1, 3).",
+                        "Image area 12 cm²; Original vertex (3, 1)."
+                    ),
+                    correctIndex = 0,
+                    explanation = "det(M) = 6 - 1 = 5 -> Image area = 5 × 6 = 30 cm². M⁻¹ = (1/5)[[2, -1], [-1, 3]]. Multiplying M⁻¹ × [10, 5]ᵀ = (1/5)[20 - 5, -10 + 15]ᵀ = (1/5)[15, 5]ᵀ = (3, 1)."
                 ),
                 QuizQuestion(
                     id = "math_s3_t3_q4",
-                    scenario = "A structural engineer tests matrix A = [[k, 4], [3, 6]] representing load equations. The system fails to have a unique solution when A becomes singular.",
-                    question = "For what value of k is matrix A singular?",
-                    options = listOf("k = 2", "k = 4", "k = 8", "k = 12"),
+                    scenario = "A structural engineer analyzes load system [[2, 3], [4, k]] × [x, y]ᵀ = [13, 23]ᵀ. First, she identifies which value of k makes the coefficient matrix singular; then, setting k = 5, she solves the matrix system using the inverse matrix.",
+                    question = "Which k makes the matrix singular, and what is the unique solution (x, y) when k = 5?",
+                    options = listOf(
+                        "Singular at k = 6; When k = 5, (x, y) = (2, 3).",
+                        "Singular at k = 8; When k = 5, (x, y) = (3, 2).",
+                        "Singular at k = 6; When k = 5, (x, y) = (5, 1).",
+                        "Singular at k = 12; When k = 5, (x, y) = (2, 3)."
+                    ),
                     correctIndex = 0,
-                    explanation = "Singular when det(A) = 0 -> 6k - 12 = 0 -> k = 2."
+                    explanation = "det = 2k - 12 = 0 -> singular at k = 6. For k = 5, det = 10 - 12 = -2 -> A⁻¹ = (-1/2)[[5, -3], [-4, 2]] × [13, 23]ᵀ = (-1/2)[65-69, -52+46]ᵀ = (-1/2)[-4, -6]ᵀ = (2, 3)."
                 ),
                 QuizQuestion(
                     id = "math_s3_t3_q5",
-                    scenario = "A graphic designer rotates logo corner P(3, 2) by +90° anticlockwise about the origin using matrix [[0, -1], [1, 0]].",
-                    question = "What are the coordinates of the rotated corner P'?",
-                    options = listOf("(-2, 3)", "(2, -3)", "(-3, -2)", "(2, 3)"),
+                    scenario = "A graphic artist applies two transformations IN ORDER to logo corner P(3, 2): first a +90° anticlockwise rotation R = [[0, -1], [1, 0]], followed by reflection M = [[0, 1], [1, 0]] across the line y = x.",
+                    question = "What single combined matrix M × R represents this sequence, and what are the final coordinates P''?",
+                    options = listOf(
+                        "[[1, 0], [0, -1]] (reflection in x-axis); P'' = (3, -2).",
+                        "[[-1, 0], [0, 1]] (reflection in y-axis); P'' = (-3, 2).",
+                        "[[0, 1], [-1, 0]] (rotation -90°); P'' = (2, -3).",
+                        "[[1, 0], [0, -1]] (reflection in x-axis); P'' = (-2, 3)."
+                    ),
                     correctIndex = 0,
-                    explanation = "[[0, -1], [1, 0]] × [3, 2]ᵀ = [0(3) - 1(2), 1(3) + 0(2)]ᵀ = (-2, 3)."
+                    explanation = "M × R = [[0, 1], [1, 0]] × [[0, -1], [1, 0]] = [[1, 0], [0, -1]] (reflection in x-axis). Applying to (3, 2) gives (3, -2) (check step-by-step: R(3,2)=(-2,3) -> reflect in y=x -> (3,-2))."
+                ),
+                QuizQuestion(
+                    id = "math_s3_t3_q6",
+                    scenario = "On a survey map, towers A(3, 6) and B(9, 0) are linked by a straight cable. Maintenance point P lies on segment AB such that AP : PB = 2 : 1.",
+                    question = "Using position vectors OP = OA + (2/3)AB, find the coordinates of P:",
+                    options = listOf("(5, 4)", "(7, 2)", "(6, 3)", "(8, 1)"),
+                    correctIndex = 1,
+                    explanation = "AB = (9-3, 0-6)ᵀ = (6, -6)ᵀ. OP = (3, 6)ᵀ + (2/3)(6, -6)ᵀ = (3, 6)ᵀ + (4, -4)ᵀ = (7, 2)ᵀ."
+                ),
+                QuizQuestion(
+                    id = "math_s3_t3_q7",
+                    scenario = "A light plane leaving Entebbe flies with airspeed velocity vector p = (100, 140)ᵀ km/h while encountering a steady storm crosswind vector w = (-40, -60)ᵀ km/h. Each unit vector component follows East (x) and North (y).",
+                    question = "Find the plane's resultant ground velocity vector r = p + w and its resultant ground speed:",
+                    options = listOf(
+                        "r = (60, 80)ᵀ; ground speed = 100 km/h.",
+                        "r = (140, 200)ᵀ; ground speed = 244.1 km/h.",
+                        "r = (60, 80)ᵀ; ground speed = 140 km/h.",
+                        "r = (-60, -80)ᵀ; ground speed = 100 km/h."
+                    ),
+                    correctIndex = 0,
+                    explanation = "r = (100 - 40, 140 - 60)ᵀ = (60, 80)ᵀ. Ground speed = |r| = √(60² + 80²) = √(3,600 + 6,400) = √10,000 = 100 km/h."
                 )
             )
         ),
@@ -863,58 +1157,84 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s4_t1_q1",
-                    scenario = "A school nurse in Mbale weighs 40 newborns in a health outreach. The cumulative frequency curve (ogive) gives Lower Quartile Q₁ = 2.6 kg, Median Q₂ = 3.2 kg, and Upper Quartile Q₃ = 3.8 kg.",
-                    question = "Which cumulative frequency positions correspond to Q₁ and Q₃ on the vertical axis, and what is the interquartile range (IQR)?",
+                    scenario = "A paediatric outreach nurse in Mbale records the birth weights of 40 newborns and plots an ogive. From the curve, she reads Lower Quartile Q₁ = 2.6 kg, Median Q₂ = 3.2 kg, and Upper Quartile Q₃ = 3.8 kg.",
+                    question = "Which cumulative frequency positions locate Q₁ and Q₃, what is the semi-interquartile range, and how many newborns weigh at least 3.8 kg?",
                     options = listOf(
-                        "CF = 10 and CF = 30; IQR = 1.2 kg",
-                        "CF = 20 and CF = 30; IQR = 0.6 kg",
-                        "CF = 10 and CF = 40; IQR = 1.2 kg",
-                        "CF = 15 and CF = 35; IQR = 3.2 kg"
+                        "CF = 10 and CF = 30; Semi-IQR = 0.6 kg; 10 newborns (25%).",
+                        "CF = 10 and CF = 30; Semi-IQR = 1.2 kg; 30 newborns (75%).",
+                        "CF = 20 and CF = 30; Semi-IQR = 0.6 kg; 10 newborns (25%).",
+                        "CF = 10 and CF = 40; Semi-IQR = 0.3 kg; 4 newborns (10%)."
                     ),
                     correctIndex = 0,
-                    explanation = "For N = 40, Q₁ is read at N/4 = 10 and Q₃ at 3N/4 = 30. IQR = Q₃ - Q₁ = 3.8 - 2.6 = 1.2 kg."
+                    explanation = "For N = 40, Q₁ is at N/4 = 10 and Q₃ at 3N/4 = 30. Semi-IQR = (3.8 - 2.6)/2 = 0.6 kg. Above Q₃ lies 40 - 30 = 10 newborns (top 25%)."
                 ),
                 QuizQuestion(
                     id = "math_s4_t1_q2",
-                    scenario = "In a Chemistry test for 50 learners, marks are grouped into classes 10–19, 20–29, 30–39, etc. The modal class is 30–39 with frequency 16; the class before (20–29) has frequency 10 and the class after (40–49) has frequency 12.",
-                    question = "Using the grouped mode formula, estimate the modal mark:",
-                    options = listOf("35.5", "34.5", "36.0", "33.5"),
+                    scenario = "In a Chemistry test for 50 S4 learners grouped into 10–19, 20–29, 30–39, 40–49, the modal & median class is 30–39 (frequency 16). The class below (20–29) has frequency 10, the class above (40–49) has frequency 12, and cumulative frequency BEFORE 30–39 is 18.",
+                    question = "Using grouped interpolation formulas, calculate BOTH the Mode and the Median to 2 decimal places:",
+                    options = listOf(
+                        "Mode = 35.50; Median = 33.88.",
+                        "Mode = 34.50; Median = 33.88.",
+                        "Mode = 35.50; Median = 34.50.",
+                        "Mode = 36.00; Median = 31.38."
+                    ),
                     correctIndex = 0,
-                    explanation = "True lower boundary L₁ = 29.5, c = 10, d₁ = 16 - 10 = 6, d₂ = 16 - 12 = 4. Mode = 29.5 + (6/(6+4))×10 = 29.5 + 6.0 = 35.5."
+                    explanation = "L₁ = 29.5, c = 10. Mode = 29.5 + [(16-10)/((16-10)+(16-12))]×10 = 29.5 + (6/10)×10 = 35.50. Median (N/2 = 25) = 29.5 + [(25 - 18)/16]×10 = 29.5 + 4.375 = 33.88."
                 ),
                 QuizQuestion(
                     id = "math_s4_t1_q3",
-                    scenario = "An agricultural officer records weekly maize yields (kg) from 3 grouped intervals: 0–9 (f=4), 10–19 (f=10), 20–29 (f=6).",
-                    question = "What is the estimated mean weekly yield?",
-                    options = listOf("14.5 kg", "15.5 kg", "16.5 kg", "19.5 kg"),
+                    scenario = "An agronomist records weekly maize yields (kg) in a grouped frequency table: 0–9 (f = 4), 10–19 (f = k), and 20–29 (f = 6). The exact grouped estimated mean is 15.5 kg, and the missing middle frequency k must be determined algebraically.",
+                    question = "Solve for the missing frequency k:",
+                    options = listOf("k = 8", "k = 10", "k = 12", "k = 15"),
                     correctIndex = 1,
-                    explanation = "Midpoints: 4.5, 14.5, 24.5. Σ(f·x) = 4(4.5) + 10(14.5) + 6(24.5) = 18 + 145 + 147 = 310. Mean = 310 / 20 = 15.5 kg."
+                    explanation = "Midpoints: 4.5, 14.5, 24.5. Mean = [4(4.5) + 14.5k + 6(24.5)] / (10 + k) = 15.5 -> (165 + 14.5k) = 15.5(10 + k) = 155 + 15.5k -> k = 10."
                 ),
                 QuizQuestion(
                     id = "math_s4_t1_q4",
-                    scenario = "When drawing an ogive from a grouped frequency table of learner heights (140–149, 150–159, 160–169 cm), a student plots points at class midpoints.",
-                    question = "What is the error, and which x-coordinates should be used instead?",
+                    scenario = "When constructing an ogive of learner heights (140–149, 150–159, 160–169 cm), a candidate plots points at class midpoints (144.5, 154.5, 164.5) and starts the curve at (144.5, 0). Meanwhile, the scholarship rule awards awards to the tallest 15% of 80 learners.",
+                    question = "How must the plotting error be corrected, and at what vertical cumulative frequency does the top-15% height threshold sit?",
                     options = listOf(
-                        "Plot cumulative frequency against UPPER class boundaries (149.5, 159.5, 169.5), anchored at 139.5 (CF=0)",
-                        "Plot cumulative frequency against lower boundaries only",
-                        "Plot frequency density on the x-axis",
-                        "Use midpoints but divide cumulative frequency by 2"
+                        "Plot cumulative frequencies at UPPER class boundaries (149.5, 159.5, 169.5) anchored at (139.5, 0); read threshold at CF = 68 (85th percentile).",
+                        "Plot at lower boundaries anchored at (140, 0); read threshold at CF = 12.",
+                        "Plot midpoints anchored at (139.5, 0); read threshold at CF = 60.",
+                        "Plot frequency density on the x-axis; read threshold at CF = 68."
                     ),
                     correctIndex = 0,
-                    explanation = "Because cumulative frequency counts all values LESS THAN OR EQUAL TO the upper boundary of each class, ogives always plot against upper class boundaries."
+                    explanation = "Ogives always plot CF against upper class boundaries anchored at the first lower boundary (139.5, 0). The tallest 15% of 80 is the top 12 learners, so the cut-off sits at CF = 80 - 12 = 68."
                 ),
                 QuizQuestion(
                     id = "math_s4_t1_q5",
-                    scenario = "A researcher draws a histogram of commute times in Kampala where class widths are unequal: 0–10 min (width 10, f=20) and 10–30 min (width 20, f=30).",
-                    question = "What bar heights (frequency densities) must be plotted so bar areas stay proportional to frequency?",
+                    scenario = "A Kampala researcher draws a histogram of commute times with UNEQUAL class widths: 0–10 min (f = 20), 10–30 min (f = 30), and 30–35 min (f = 15). A student claims 10–30 min will be the tallest bar because 30 is the highest frequency.",
+                    question = "Compute all three frequency densities to verify which interval actually forms the tallest bar:",
                     options = listOf(
-                        "2.0 and 1.5",
-                        "20 and 30",
-                        "200 and 600",
-                        "0.5 and 0.67"
+                        "FDs are 2.0, 1.5, and 3.0 -> 30–35 min is the tallest bar!",
+                        "FDs are 2.0, 1.5, and 3.0 -> 10–30 min is the tallest bar.",
+                        "FDs are 20, 30, and 15 -> 10–30 min is the tallest bar.",
+                        "FDs are 0.5, 0.67, and 0.33 -> 10–30 min is the tallest bar."
                     ),
                     correctIndex = 0,
-                    explanation = "Frequency Density = Frequency ÷ Class Width: 20/10 = 2.0 and 30/20 = 1.5."
+                    explanation = "Frequency Density = Frequency ÷ Width: (0–10): 20/10 = 2.0; (10–30): 30/20 = 1.5; (30–35): 15/5 = 3.0. Thus 30–35 min has the tallest bar!"
+                ),
+                QuizQuestion(
+                    id = "math_s4_t1_q6",
+                    scenario = "Using an assumed mean A = 54.5 for 40 mock Biology scores, an analyst computes Σ(f · d) = -120 where d = x - A.",
+                    question = "What is the exact estimated mean score of the 40 learners?",
+                    options = listOf("51.5", "53.0", "57.5", "52.0"),
+                    correctIndex = 0,
+                    explanation = "Mean = A + Σ(f·d)/Σf = 54.5 + (-120 / 40) = 54.5 - 3.0 = 51.5."
+                ),
+                QuizQuestion(
+                    id = "math_s4_t1_q7",
+                    scenario = "In S4 mock Mathematics, Stream A (30 learners) achieved a mean score of 64%, while Stream B (20 learners) achieved a mean score of 74%. A prefect averages 64 and 74 to report a school mean of 69%.",
+                    question = "Why is 69% incorrect, and what is the true weighted mean across all 50 learners?",
+                    options = listOf(
+                        "Streams have unequal sizes; true combined mean = (30×64 + 20×74) ÷ 50 = 68%.",
+                        "True combined mean = (20×64 + 30×74) ÷ 50 = 70%.",
+                        "69% is correct whenever both means are even numbers.",
+                        "True combined mean = (64 + 74) ÷ 50 = 2.76%."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Weighted mean = Total Marks ÷ Total Learners = (1,920 + 1,480) ÷ 50 = 3,400 ÷ 50 = 68%."
                 )
             )
         ),
@@ -961,58 +1281,79 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s4_t2_q1",
-                    scenario = "A school kitchen in Jinja buys x bags of beans and y bags of maize flour for a term. Total bags must be at most 40, maize flour bags must be at least twice bean bags, and at least 5 bags of beans are required.",
-                    question = "Which system of inequalities models the kitchen's constraints accurately?",
+                    scenario = "A school kitchen in Jinja buys x bags of beans and y bags of maize flour. Store capacity allows at most 45 bags total; maize flour bags must be at least twice bean bags; and at least 5 bags of beans are required. Beans feed 50 learners/bag and maize feeds 35 learners/bag.",
+                    question = "Write the constraint system, identify the feasible corner where beans are maximized (x + y = 45 meets y = 2x), and compute learners fed there:",
                     options = listOf(
-                        "x + y ≤ 40, y ≥ 2x, x ≥ 5",
-                        "x + y ≥ 40, x ≥ 2y, x ≤ 5",
-                        "x + y ≤ 40, y ≤ 2x, x ≥ 5",
-                        "x + y < 40, y > 2x, y ≥ 5"
+                        "x+y ≤ 45, y ≥ 2x, x ≥ 5; Corner (15, 30); feeds 1,800 learners.",
+                        "x+y ≥ 45, x ≥ 2y, x ≥ 5; Corner (30, 15); feeds 2,025 learners.",
+                        "x+y ≤ 45, y ≤ 2x, x ≥ 5; Corner (15, 30); feeds 1,575 learners.",
+                        "x+y ≤ 45, y ≥ 2x, x ≥ 5; Corner (5, 40); feeds 1,650 learners."
                     ),
                     correctIndex = 0,
-                    explanation = "'At most 40' -> x + y ≤ 40; 'maize at least twice beans' -> y ≥ 2x; 'at least 5 beans' -> x ≥ 5."
+                    explanation = "Constraints: x+y ≤ 45, y ≥ 2x, x ≥ 5. Solving x + 2x = 45 gives corner (15, 30), feeding 50(15) + 35(30) = 750 + 1,050 = 1,800 learners."
                 ),
                 QuizQuestion(
                     id = "math_s4_t2_q2",
-                    scenario = "In a quality-control box at a Lira oil mill, there are 5 full-weight bottles and 3 underweight bottles. An inspector picks 2 bottles one after another WITHOUT replacement.",
-                    question = "What is the probability that BOTH picked bottles are underweight?",
-                    options = listOf("9/64", "3/28", "6/56", "15/56"),
-                    correctIndex = 1,
-                    explanation = "First underweight = 3/8. Without replacement, second underweight = 2/7. Combined = (3/8) × (2/7) = 6/56 = 3/28."
+                    scenario = "In a quality-control crate at a Lira sunflower-oil mill, there are 5 full-weight bottles and 3 underweight bottles. An inspector selects 2 bottles sequentially WITHOUT replacement.",
+                    question = "What is the probability that AT LEAST ONE of the two picked bottles is underweight?",
+                    options = listOf("3/28", "5/14", "9/14", "15/28"),
+                    correctIndex = 2,
+                    explanation = "Complement method: P(both full) = (5/8) × (4/7) = 20/56 = 5/14. Therefore P(at least one underweight) = 1 - 5/14 = 9/14."
                 ),
                 QuizQuestion(
                     id = "math_s4_t2_q3",
-                    scenario = "A transporter in Kampala hires coasters (x, capacity 30) and taxis (y, capacity 14). Feasible integer vertices for an excursion are A(2, 6), B(5, 2), and C(6, 0). Hire cost is C = 400,000x + 250,000y.",
-                    question = "Which vertex gives the MINIMUM total transport cost?",
+                    scenario = "A school excursion needs to transport AT LEAST 144 learners using x coasters (30 seats each, hire UGX 400,000) and y taxis (14 seats each, hire UGX 250,000), subject to driver limit x + y ≤ 8 and at least 2 taxis (y ≥ 2). Evaluate valid vertices A(2, 6), B(4, 2), and C(5, 2).",
+                    question = "Which vertex satisfies ALL capacity and vehicle constraints while MINIMIZING hire cost?",
                     options = listOf(
-                        "A(2, 6) costing UGX 2,300,000",
-                        "B(5, 2) costing UGX 2,500,000",
-                        "C(6, 0) costing UGX 2,400,000",
-                        "All vertices cost the same"
+                        "B(4, 2) carrying 148 learners at UGX 2,100,000.",
+                        "A(2, 6) carrying 144 learners at UGX 2,300,000.",
+                        "C(5, 2) carrying 178 learners at UGX 2,500,000.",
+                        "(5, 0) carrying 150 learners at UGX 2,000,000."
                     ),
                     correctIndex = 0,
-                    explanation = "A: 800k + 1,500k = 2.3M; B: 2,000k + 500k = 2.5M; C: 2,400k. Minimum cost is at A(2, 6) = UGX 2,300,000."
+                    explanation = "(5, 0) violates y ≥ 2. Valid vertices: A(2,6) -> 144 seats, 2.3M; B(4,2) -> 120+28=148 seats, 4(400k)+2(250k) = 2.1M; C(5,2) -> 178 seats, 2.5M. Minimum valid cost is B(4, 2) at UGX 2,100,000."
                 ),
                 QuizQuestion(
                     id = "math_s4_t2_q4",
-                    scenario = "In a national park weather model, the probability of rain on Saturday is 0.4 and the probability of rain on Sunday (independent) is 0.3.",
-                    question = "What is the probability that it rains on AT LEAST ONE of the two days?",
-                    options = listOf("0.12", "0.42", "0.58", "0.70"),
-                    correctIndex = 2,
-                    explanation = "P(at least one rain) = 1 - P(dry Sat AND dry Sun) = 1 - (0.6 × 0.7) = 1 - 0.42 = 0.58."
+                    scenario = "In a highland weather forecast for Kabale, the probability of rain on Saturday is 0.4. Because soil moisture lingers, if it rains on Saturday the probability of rain on Sunday rises to 0.6; if Saturday is dry, the probability of rain on Sunday is only 0.2.",
+                    question = "Using a conditional tree diagram, what is the probability that it rains on EXACTLY ONE of the two weekend days?",
+                    options = listOf("0.28", "0.24", "0.36", "0.52"),
+                    correctIndex = 0,
+                    explanation = "P(Rain Sat & Dry Sun) = 0.4 × (1 - 0.6) = 0.16. P(Dry Sat & Rain Sun) = 0.6 × 0.2 = 0.12. Sum = 0.16 + 0.12 = 0.28."
                 ),
                 QuizQuestion(
                     id = "math_s4_t2_q5",
-                    scenario = "When graphing the strict inequality y > 2x - 1 on grid paper during a UCE exam, a student draws a solid continuous line.",
-                    question = "Why will the examiner deduct a mark for that boundary line?",
+                    scenario = "On grid paper, a learner graphs the strict linear inequality 2x + 3y > 6 by drawing a solid boundary line through (3, 0) and (0, 2) and shading the region containing the origin (0, 0) as wanted.",
+                    question = "Identify BOTH graphing mistakes made by the learner:",
                     options = listOf(
-                        "Strict inequalities (> or <) require a DASHED/BROKEN boundary line because points on the line are excluded",
-                        "The line should be curved, not straight",
-                        "Inequalities cannot have negative y-intercepts",
-                        "Both axes must be swapped first"
+                        "Boundary must be DASHED (strict '>'), and testing (0, 0) gives 0 > 6 (false), so the unwanted region below the line contains (0, 0) while the wanted region is ABOVE the dashed line.",
+                        "Boundary must be solid, and (0, 0) satisfies 0 > 6.",
+                        "Only x-intercept (3, 0) is needed, and lines must always be vertical.",
+                        "Strict inequalities are only graphed on number lines, never 2D grids."
                     ),
                     correctIndex = 0,
-                    explanation = "Use a broken/dashed line for strict inequalities (< or >) and a solid line for inclusive inequalities (≤ or ≥)."
+                    explanation = "Strict '>' excludes boundary points (requiring a dashed line), and substituting (0, 0) gives 0 > 6 (false), meaning the feasible side lies on the opposite side of the line from the origin."
+                ),
+                QuizQuestion(
+                    id = "math_s4_t2_q6",
+                    scenario = "A raffle box in Gulu holds 3 red, 4 blue, and 3 green identical pens. Two pens are drawn at random one after another WITHOUT replacement.",
+                    question = "What is the probability that BOTH drawn pens are the SAME colour?",
+                    options = listOf("4/15", "17/50", "2/15", "11/15"),
+                    correctIndex = 0,
+                    explanation = "P(RR)+P(BB)+P(GG) = (3/10×2/9) + (4/10×3/9) + (3/10×2/9) = (6 + 12 + 6)/90 = 24/90 = 4/15."
+                ),
+                QuizQuestion(
+                    id = "math_s4_t2_q7",
+                    scenario = "A bakery makes x loaves of bread (profit UGX 1,500 each) and y cakes (profit UGX 4,000 each). Constraints are x + 2y ≤ 60, x + y ≤ 40, x ≥ 10, y ≥ 5. Corner vertices of the feasible polygon include (10, 5), (35, 5), (20, 20), and (10, 25).",
+                    question = "Which feasible production mix maximizes total profit, and what is that maximum profit?",
+                    options = listOf(
+                        "(10 loaves, 25 cakes); Profit UGX 115,000.",
+                        "(20 loaves, 20 cakes); Profit UGX 110,000.",
+                        "(35 loaves, 5 cakes); Profit UGX 72,500.",
+                        "(10 loaves, 25 cakes); Profit UGX 125,000."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Evaluate P = 1,500x + 4,000y: (10,5)->35k; (35,5)->72.5k; (20,20)->30k+80k=110k; (10,25)->15k+100k=UGX 115,000 (Max)."
                 )
             )
         ),
@@ -1059,53 +1400,94 @@ object MathematicsData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "math_s4_t3_q1",
-                    scenario = "A school bus in Mbarara starts from rest, accelerates uniformly to 24 m/s in 8 seconds, maintains 24 m/s for 20 seconds, and decelerates uniformly to rest in 4 seconds.",
-                    question = "What is the bus's initial acceleration and total distance covered over the 32 seconds?",
+                    scenario = "A school bus in Mbarara starts from rest, accelerates uniformly to 24 m/s in 8 s, cruises at constant 24 m/s for 20 s, and decelerates uniformly to rest in 4 s.",
+                    question = "Find the final retardation (deceleration magnitude), total distance travelled, and overall average speed over the 32-second journey:",
                     options = listOf(
-                        "3 m/s²; 624 m",
-                        "3 m/s²; 768 m",
-                        "4 m/s²; 624 m",
-                        "2.4 m/s²; 528 m"
+                        "Retardation 6 m/s²; Distance 624 m; Average speed 19.5 m/s.",
+                        "Retardation 3 m/s²; Distance 768 m; Average speed 24.0 m/s.",
+                        "Retardation 6 m/s²; Distance 528 m; Average speed 16.5 m/s.",
+                        "Retardation 4 m/s²; Distance 624 m; Average speed 18.0 m/s."
                     ),
                     correctIndex = 0,
-                    explanation = "Acceleration = 24/8 = 3 m/s². Distance = Trapezium area = ½ × (top 20 + base 32) × 24 = ½ × 52 × 24 = 624 m."
+                    explanation = "Retardation = 24/4 = 6 m/s². Distance = Trapezium area = ½(20 + 32) × 24 = 26 × 24 = 624 m. Average speed = 624 ÷ 32 = 19.5 m/s."
                 ),
                 QuizQuestion(
                     id = "math_s4_t3_q2",
-                    scenario = "A metallic storage trunk at a school measures 120 cm long, 90 cm wide, and 80 cm high. A student wants to know if a straight 175 cm pole can fit diagonally inside.",
-                    question = "What is the longest internal space diagonal of the trunk?",
-                    options = listOf("150 cm", "170 cm", "185 cm", "290 cm"),
-                    correctIndex = 1,
-                    explanation = "Base diagonal = √(120² + 90²) = 150 cm. Space diagonal = √(150² + 80²) = √(22,500 + 6,400) = √28,900 = 170 cm (so a 175 cm pole will NOT fit)."
+                    scenario = "A rectangular steel equipment trunk measures 120 cm long, 90 cm wide, and 80 cm high. A technician needs to know the longest internal space diagonal AND the angle it makes with the flat rectangular base floor (tan 28.1° ≈ 8/15).",
+                    question = "What is the internal space diagonal length and its angle of inclination to the base floor?",
+                    options = listOf(
+                        "Diagonal 170 cm; Angle ≈ 28.1°.",
+                        "Diagonal 150 cm; Angle ≈ 36.9°.",
+                        "Diagonal 170 cm; Angle ≈ 61.9°.",
+                        "Diagonal 185 cm; Angle ≈ 28.1°."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Base diagonal = √(120² + 90²) = 150 cm. Space diagonal = √(150² + 80²) = √28,900 = 170 cm. Angle with base: tan θ = height/base_diag = 80/150 = 8/15 -> θ ≈ 28.1°."
                 ),
                 QuizQuestion(
                     id = "math_s4_t3_q3",
-                    scenario = "A right pyramid has a square base of side 6 cm and vertical apex height 4 cm directly above the base centre O.",
-                    question = "Find the angle of inclination of a triangular face to the square base:",
-                    options = listOf("36.9°", "45.0°", "53.1°", "60.0°"),
-                    correctIndex = 2,
-                    explanation = "Perpendicular distance from centre O to midpoint of a base edge = 6/2 = 3 cm. tan θ = height / 3 = 4 / 3 ≈ 1.333 -> θ = 53.1°."
+                    scenario = "A right pyramid has a square base ABCD of side 6 cm and vertical apex V positioned 4 cm directly above base centre O.",
+                    question = "Calculate BOTH the angle of inclination of a triangular face to the base (tan 53.1° ≈ 4/3) and the length of a slant edge VA (to 2 decimal places):",
+                    options = listOf(
+                        "Face angle 53.1°; Slant edge VA = 5.83 cm (√34).",
+                        "Face angle 36.9°; Slant edge VA = 5.00 cm.",
+                        "Face angle 53.1°; Slant edge VA = 7.21 cm (√52).",
+                        "Face angle 45.0°; Slant edge VA = 5.83 cm."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Face inclination: centre to edge midpoint = 3 cm -> tan θ = 4/3 -> θ = 53.1°. Half base diagonal AO = √(3² + 3²) = √18 -> Slant edge VA = √(4² + 18) = √34 ≈ 5.83 cm."
                 ),
                 QuizQuestion(
                     id = "math_s4_t3_q4",
-                    scenario = "A coffee cooperative packs 1,000 kg into bags, sells at compound pricing, and earns monthly profit P(x) = -x² + 12x - 20 (in hundred thousand UGX), where x is price tier.",
-                    question = "At which price tier x is profit maximized, and what is the maximum profit?",
+                    scenario = "A coffee cooperative models monthly profit P(x) = -x² + 12x - 20 (in hundred thousand UGX), where x is the price tier.",
+                    question = "Find the break-even price tiers (where P(x) = 0) AND the maximum possible monthly profit:",
                     options = listOf(
-                        "x = 6; UGX 1,600,000",
-                        "x = 12; UGX 2,000,000",
-                        "x = 5; UGX 1,500,000",
-                        "x = 6; UGX 1,200,000"
+                        "Break-even at x = 2 and x = 10; Maximum profit UGX 1,600,000 (at x = 6).",
+                        "Break-even at x = 4 and x = 5; Maximum profit UGX 2,000,000.",
+                        "Break-even at x = 2 and x = 10; Maximum profit UGX 1,200,000.",
+                        "Break-even at x = 1 and x = 20; Maximum profit UGX 1,600,000."
                     ),
                     correctIndex = 0,
-                    explanation = "Complete square: P(x) = -(x - 6)² + 16. Maximum occurs at x = 6 giving 16 hundred thousand = UGX 1,600,000."
+                    explanation = "Set -x² + 12x - 20 = 0 -> (x - 2)(x - 10) = 0 -> x = 2 or 10. Completing the square: -(x - 6)² + 16 -> max = 16 hundred thousand = UGX 1,600,000 at x = 6."
                 ),
                 QuizQuestion(
                     id = "math_s4_t3_q5",
-                    scenario = "A learner draws a tangent to a curve at t = 4 s passing through (2, 5) and (6, 21) to determine instantaneous growth rate.",
-                    question = "What is the estimated rate of change at t = 4 s?",
-                    options = listOf("3.5 units/s", "4.0 units/s", "5.25 units/s", "16 units/s"),
-                    correctIndex = 1,
-                    explanation = "Gradient of tangent = (21 - 5) / (6 - 2) = 16 / 4 = 4.0 units/s."
+                    scenario = "In a water-tank draining experiment, water height h (cm) at time t (seconds) is modeled by h(t) = 3t² - 2t + 5.",
+                    question = "Compare the INSTANTANEOUS rate of change dh/dt at t = 4 s against the AVERAGE rate of change between t = 1 s and t = 4 s:",
+                    options = listOf(
+                        "Instantaneous = 22 cm/s; Average = 13 cm/s.",
+                        "Instantaneous = 24 cm/s; Average = 15 cm/s.",
+                        "Instantaneous = 13 cm/s; Average = 22 cm/s.",
+                        "Instantaneous = 45 cm/s; Average = 13 cm/s."
+                    ),
+                    correctIndex = 0,
+                    explanation = "dh/dt = 6t - 2 -> at t=4, dh/dt = 6(4) - 2 = 22 cm/s. Average rate = [h(4) - h(1)]/(4 - 1) = [(48-8+5) - (3-2+5)]/3 = (45 - 6)/3 = 13 cm/s."
+                ),
+                QuizQuestion(
+                    id = "math_s4_t3_q6",
+                    scenario = "Along the Entebbe Expressway, Van A passes a checkpoint at a constant speed of 15 m/s. At that exact instant (t = 0), Patrol Car B starts from rest at the checkpoint and accelerates uniformly at 2 m/s² in the same direction (distance s = ½at²).",
+                    question = "After how many seconds does Patrol Car B catch up with Van A, and how far past the checkpoint do they meet?",
+                    options = listOf(
+                        "t = 15 s; distance = 225 m.",
+                        "t = 7.5 s; distance = 112.5 m.",
+                        "t = 30 s; distance = 450 m.",
+                        "t = 15 s; distance = 300 m."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Van distance = 15t. Patrol car distance = ½(2)t² = t². Equating: t² = 15t -> t = 15 s (since t > 0). Distance = 15 × 15 = 225 m."
+                ),
+                QuizQuestion(
+                    id = "math_s4_t3_q7",
+                    scenario = "A triangular prism camp tent has a flat rectangular base 6 m wide and 8 m long. Its symmetric central ridge runs the full 8 m length at vertical height 4 m directly above the midline of the 6 m width.",
+                    question = "Find the angle each sloping canvas roof plane makes with the ground (tan 53.1° ≈ 4/3) and the total canvas area covering BOTH roof slopes:",
+                    options = listOf(
+                        "Angle 53.1°; Total roof canvas = 80 m².",
+                        "Angle 36.9°; Total roof canvas = 64 m².",
+                        "Angle 53.1°; Total roof canvas = 40 m².",
+                        "Angle 45.0°; Total roof canvas = 96 m²."
+                    ),
+                    correctIndex = 0,
+                    explanation = "Horizontal half-width = 6/2 = 3 m, height = 4 m -> tan θ = 4/3 -> θ = 53.1°. Slant roof width = √(3² + 4²) = 5 m. Both roof panels = 2 × (5 m × 8 m) = 80 m²."
                 )
             )
         )

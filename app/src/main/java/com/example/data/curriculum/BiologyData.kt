@@ -47,58 +47,89 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s1_t1_q1",
-                    scenario = "In a Senior 1 Biology practical in Kampala, a learner observes a palisade leaf cell and a root hair cell from a bean seedling under a microscope with a ×10 eyepiece and ×40 objective lens.",
-                    question = "Which organelle is abundant in the palisade cell but ABSENT in the underground root hair cell, and what is the total magnification?",
+                    scenario = "In a Senior 1 Biology practical in Kampala, a learner mounts thin leaf and root-tip sections from a bean seedling under a light microscope fitted with a ×10 eyepiece and ×40 objective lens, comparing a palisade mesophyll cell with a root hair cell.",
+                    question = "Calculate total magnification, identify which organelle is present in the palisade cell but ABSENT in the root hair cell, and explain why the root hair cell still needs abundant mitochondria:",
                     options = listOf(
-                        "Chloroplasts absent in root hair; total magnification ×400",
-                        "Mitochondria absent in root hair; total magnification ×50",
-                        "Cell wall absent in root hair; total magnification ×400",
-                        "Nucleus absent in palisade cell; total magnification ×4,000"
+                        "Total magnification ×400; chloroplasts are absent in underground root hairs (no light), while abundant mitochondria supply ATP for active transport of mineral ions against concentration gradients",
+                        "Total magnification ×50; nuclei are absent in root hairs, while mitochondria perform photosynthesis",
+                        "Total magnification ×400; cellulose cell wall is absent in root hairs",
+                        "Total magnification ×4,000; vacuoles are absent in palisade cells"
                     ),
                     correctIndex = 0,
-                    explanation = "Root hair cells live underground in darkness so they lack chloroplasts (while retaining mitochondria for active ion uptake); total magnification = 10 × 40 = ×400."
+                    explanation = "Total magnification = 10 × 40 = ×400. Underground root hair cells lack chloroplasts (no sunlight) yet pack mitochondria near the membrane to fuel active ion uptake."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t1_q2",
-                    scenario = "A student draws a cheek epithelial cell 30 mm wide from a micrograph marked ×600 magnification.",
-                    question = "What is the actual diameter of the cheek cell in micrometres (μm)?",
-                    options = listOf("20 μm", "50 μm", "180 μm", "500 μm"),
-                    correctIndex = 1,
-                    explanation = "30 mm = 30,000 μm. Actual size = Image / Magnification = 30,000 / 600 = 50 μm."
+                    scenario = "A student sketches an onion epidermal cell measuring 48 mm long in her practical notebook after viewing a specimen whose true length measured with an eyepiece graticule is 60 μm (1 mm = 1,000 μm).",
+                    question = "What magnification MUST the student write cleanly beneath her biological drawing?",
+                    options = listOf("×80", "×480", "×800", "×1,250"),
+                    correctIndex = 2,
+                    explanation = "Convert image size to μm: 48 mm × 1,000 = 48,000 μm. Magnification = Image ÷ Actual = 48,000 ÷ 60 = ×800."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t1_q3",
-                    scenario = "While classifying organisms found on a decomposing banana stem in Mukono, learners examine mushrooms, bacteria, and earthworms. One learner classifies mushrooms as plants because they grow out of soil.",
-                    question = "Why do biologists place mushrooms in Kingdom Fungi instead of Kingdom Plantae?",
+                    scenario = "During a biodiversity walk in Mukono, learners find white button mushrooms sprouting out of rotting banana stems alongside green ferns and microscopic soil bacteria. One student classifies mushrooms with ferns because both are stationary and anchored to organic debris.",
+                    question = "Which combination of cell structure and nutrition separates Kingdom Fungi from Kingdom Plantae and Kingdom Monera?",
                     options = listOf(
-                        "Mushrooms lack chlorophyll, have chitin cell walls, and feed saprophytically by extracellular digestion",
-                        "Mushrooms lack cell walls completely",
-                        "Mushrooms carry out photosynthesis only at night",
-                        "Mushrooms belong to Kingdom Monera"
+                        "Mushrooms have cellulose walls and make glucose at night; bacteria have chloroplasts",
+                        "Mushrooms are eukaryotic with CHITIN cell walls and feed saprophytically (secrete enzymes externally) without chlorophyll, unlike plants (cellulose, autotrophic) or bacteria (prokaryotic, no true nucleus)",
+                        "Mushrooms are prokaryotic unicells lacking cell walls",
+                        "Mushrooms belong to Protoctista because they contain hyphae"
                     ),
-                    correctIndex = 0,
-                    explanation = "Fungi lack chloroplasts/chlorophyll, have chitin (not cellulose) walls, and secrete enzymes onto dead organic matter to absorb soluble nutrients."
+                    correctIndex = 1,
+                    explanation = "Fungi possess chitin cell walls, eukaryotic nuclei, and saprophytic nutrition (no chlorophyll), distinguishing them from autotrophic cellulose-walled plants and prokaryotic Monera."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t1_q4",
-                    scenario = "An agricultural researcher writes a report on East African maize pests and needs to format the scientific name of maize in handwritten notes.",
-                    question = "Which handwritten format strictly obeys binomial nomenclature rules?",
+                    scenario = "In a UCE conservation essay, a student writes the scientific names of the lion (Panthera leo), leopard (Panthera pardus), and Ugandan maize (zea Mays), underlining each phrase with one continuous line.",
+                    question = "Which biological relationship and binomial formatting correction apply to this student's work?",
                     options = listOf(
-                        "zea mays (not underlined)",
-                        "Zea mays (with 'Zea' and 'mays' underlined separately)",
-                        "ZEA MAYS",
-                        "Zea Mays (underlined together as one word)"
+                        "Lion and leopard can interbreed to produce fertile offspring; write ZEA MAYS",
+                        "Maize shares the same genus as lion; capitalize both words",
+                        "Both names are correct except 'Panthera' should be lowercase",
+                        "Lion and leopard belong to the SAME genus (Panthera) and family but are distinct species; maize must be written 'Zea mays' with genus capitalized, species lowercase, and each word underlined separately"
                     ),
-                    correctIndex = 1,
-                    explanation = "Genus ('Zea') starts with a capital letter, species ('mays') is lowercase, and in handwriting each word is underlined separately."
+                    correctIndex = 3,
+                    explanation = "Sharing the first name (Panthera) places lion and leopard in the same genus; binomial rules require Genus capitalized, species lowercase, and separate underlining when handwritten."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t1_q5",
-                    scenario = "A livestock farmer in Mbarara finds an external parasite on a cow. Under a hand lens, the specimen has NO antennae, NO wings, 2 main body parts, and 4 pairs (8) of jointed legs.",
-                    question = "To which arthropod class does this parasite belong?",
-                    options = listOf("Insecta", "Arachnida (tick)", "Crustacea", "Diplopoda"),
+                    scenario = "A veterinary student in Mbarara inspects four invertebrates collected from a cattle kraal: Specimen A (3 pairs legs, 1 pair antennae, 2 pairs wings); Specimen B (4 pairs legs, 2 body regions, 0 antennae); Specimen C (many segments, 2 pairs legs per segment); Specimen D (many segments, 1 pair legs per segment).",
+                    question = "Using standard arthropod classification, identify the Class of Specimen B (cattle tick) and Specimen C (millipede):",
+                    options = listOf(
+                        "B = Insecta; C = Chilopoda",
+                        "B = Arachnida (tick); C = Diplopoda (millipede)",
+                        "B = Crustacea; C = Arachnida",
+                        "B = Chilopoda; C = Insecta"
+                    ),
                     correctIndex = 1,
-                    explanation = "8 legs (4 pairs), 2 body regions (cephalothorax + abdomen), and no antennae/wings define Class Arachnida (ticks, mites, spiders)."
+                    explanation = "4 pairs of jointed legs, cephalothorax + abdomen, and zero antennae characterize Class Arachnida (ticks/spiders); two leg pairs per body segment identifies Class Diplopoda (millipedes)."
+                ),
+                QuizQuestion(
+                    id = "bio_s1_t1_q6",
+                    scenario = "A lab technician places a human cheek/red blood cell and a peeled epidermis strip of red onion into separate drops of pure distilled water on glass slides and observes them under ×400 after 5 minutes.",
+                    question = "Why does the red blood cell swell and burst (haemolysis) while the onion cell remains intact and firm?",
+                    options = listOf(
+                        "The onion cell possesses a rigid outer cellulose cell wall that resists osmotic expansion (creating turgor pressure), whereas the animal cell lacks a cell wall",
+                        "Water enters the red blood cell by active transport only",
+                        "The onion cell membrane is impermeable to distilled water",
+                        "Red blood cells contain chloroplasts that explode in light"
+                    ),
+                    correctIndex = 0,
+                    explanation = "In hypotonic distilled water, water enters both cells by osmosis; animal cells rupture due to lack of a cell wall, whereas plant cellulose walls exert inward wall pressure."
+                ),
+                QuizQuestion(
+                    id = "bio_s1_t1_q7",
+                    scenario = "A Senior 1 learner diagnosed with viral influenza demands amoxicillin antibiotic tablets from a clinic, insisting 'both bacteria and viruses are microscopic germs'.",
+                    question = "Explain structurally why viruses are excluded from all Five Kingdoms and why antibiotics like penicillin fail against viruses:",
+                    options = listOf(
+                        "Viruses belong to Kingdom Fungi and digest antibiotics",
+                        "Viruses have huge nuclei shielded by chitin shells",
+                        "Viruses are non-cellular (just DNA/RNA inside a protein coat) lacking ribosomes, cytoplasm, or cell walls, so antibiotics that target bacterial cell-wall synthesis or 70S ribosomes cannot affect them",
+                        "Penicillin only kills multicellular Protoctista"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Viruses lack cellular organelles and bacterial peptidoglycan cell walls, making antibiotics completely ineffective against viral infections."
                 )
             )
         ),
@@ -145,63 +176,89 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s1_t2_q1",
-                    scenario = "After heavy rains in Wakiso, stagnant puddles form near a boarding school, and malaria cases rise. The Health Club investigates mosquito larvae lying flat and parallel to the water surface.",
-                    question = "Which mosquito genus did they identify, and which practical intervention disrupts its aquatic larval breathing most effectively?",
+                    scenario = "Following heavy El Niño rains in Wakiso, malaria cases surge at a boarding school. Members of the Biology Club inspect flooded borrow pits behind the compound and observe mosquito larvae floating flat and PARALLEL to the water surface, lacking a long breathing tube.",
+                    question = "Identify the mosquito genus, the pathogen it transmits, and the integrated environmental method that kills these aquatic larvae fastest:",
                     options = listOf(
-                        "Culex; spray insecticide inside classrooms only",
-                        "Anopheles; drain/fill puddles or apply a thin oil film/larvicide to suffocate larvae at the water surface",
-                        "Aedes; plant tall grass around dormitories",
-                        "Housefly; close classroom windows"
+                        "Culex; spreads yellow fever -> spray classroom desks daily",
+                        "Anopheles; transmits Plasmodium protozoon -> drain/fill stagnant puddles or apply a thin surface oil/larvicide film (and stock larvivorous fish) while sleeping under treated nets",
+                        "Aedes; transmits Vibrio cholerae -> boil drinking water only",
+                        "Tsetse fly; sleeps in deep mud -> cut down banana plants"
                     ),
                     correctIndex = 1,
-                    explanation = "Anopheles larvae lack a long breathing tube so they lie parallel to the surface; draining breeding sites or blocking surface tension/spiracles kills larvae before adulthood."
+                    explanation = "Anopheles larvae lack long siphons so they lie parallel to the surface film; draining water or breaking surface tension/blocking spiracles suffocates larvae before adulthood."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t2_q2",
-                    scenario = "An S1 agriculture group tests three soil samples (X, Y, Z) by pouring 100 cm³ of water through 100 g of each in funnels. Sample X drains 82 cm³ in 1 minute; Sample Y drains 15 cm³ after 10 minutes; Sample Z drains 48 cm³ moderately.",
-                    question = "Identify soils X, Y, and Z, and state which is best for growing cabbages and beans:",
+                    scenario = "An S1 agriculture group pours 100 cm³ of water over 100 g of three oven-dried soils in cotton-plugged funnels: Soil X lets 84 cm³ drain in 1 minute; Soil Y lets only 14 cm³ drain after 10 minutes; Soil Z drains 46 cm³ steadily. They also dip open-bottom glass tubes packed with X, Y, Z into water.",
+                    question = "Identify X, Y, and Z, and predict which soil shows the HIGHEST capillary water rise after 24 hours vs which is best for growing vegetables:",
                     options = listOf(
-                        "X = Sand, Y = Clay, Z = Loam; Loam (Z) is best due to balanced drainage, aeration, and water retention",
-                        "X = Clay, Y = Sand, Z = Loam; Clay (Y) is best",
-                        "X = Loam, Y = Clay, Z = Sand; Sand (X) is best",
-                        "X = Silt, Y = Loam, Z = Clay; Clay (Y) is best"
+                        "X = Clay, Y = Sand, Z = Loam; X rises highest by capillarity and is best for vegetables",
+                        "X = Loam, Y = Clay, Z = Sand; Z rises highest by capillarity",
+                        "X = Sand, Y = Loam, Z = Clay; Y is best for drainage",
+                        "X = Sand (large air spaces, fast drainage), Y = Clay (tiny pores -> HIGHEST capillary rise & waterlogging), Z = Loam (best balanced vegetable soil)"
                     ),
-                    correctIndex = 0,
-                    explanation = "Large sand pores drain fastest (X = 82 cm³); tiny clay pores trap water causing waterlogging (Y = 15 cm³); loam (Z) balances air and moisture."
+                    correctIndex = 3,
+                    explanation = "Coarse sand drains rapidly (84 cm³) with weak capillarity; ultra-fine clay pores create the strongest capillarity rise over time but waterlog; loam balances aeration, nutrients, and drainage."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t2_q3",
-                    scenario = "A student weighs 40.0 g of fresh garden soil from Mbale, dries it in an oven at 105 °C to constant mass of 32.0 g, and then heats the dry soil strongly over a Bunsen flame until constant mass of 28.8 g.",
-                    question = "What are the percentages of WATER (in fresh soil) and HUMUS (in dry soil)?",
+                    scenario = "A student weighs 50.0 g of fresh garden soil from Mbale, heats it in an oven at 105 °C until constant mass of 40.0 g, then ignites the dried soil strongly over a Bunsen flame in a crucible until all smoking stops and mass stays constant at 36.0 g.",
+                    question = "Calculate % water in the fresh soil and % humus in the DRY soil, and explain why the oven step is limited to 105 °C first:",
                     options = listOf(
-                        "Water = 20%; Humus = 10%",
-                        "Water = 8%; Humus = 20%",
-                        "Water = 10%; Humus = 28%",
-                        "Water = 25%; Humus = 12%"
+                        "Water = 20.0% (10/50); Dry Humus = 10.0% (4/40); 105 °C evaporates water completely WITHOUT burning organic humus prematurely",
+                        "Water = 10.0%; Humus = 8.0%; 105 °C burns nitrogen gas",
+                        "Water = 28.0%; Humus = 20.0%; 105 °C melts clay silica",
+                        "Water = 20.0%; Humus = 8.0%; 105 °C turns sand into silt"
                     ),
                     correctIndex = 0,
-                    explanation = "Water lost = 40.0 - 32.0 = 8.0 g -> (8/40)×100% = 20%. Humus burned = 32.0 - 28.8 = 3.2 g -> (3.2/32.0)×100% = 10%."
+                    explanation = "Water mass = 50 − 40 = 10 g -> (10/50)×100% = 20%. Humus burned = 40 − 36 = 4 g -> (4/40)×100% = 10%. Heating above ~110 °C initially would burn humus together with water."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t2_q4",
-                    scenario = "During a prolonged rainy season in low-lying fields near Lake Kyoga, water fills all soil air spaces for weeks and maize leaves turn pale yellow despite earlier fertilizer application.",
-                    question = "Which microbial process depletes usable nitrates under waterlogged anaerobic conditions?",
+                    scenario = "Maize planted in a flooded valley near Lake Kyoga turns pale yellow despite the farmer having applied NPK fertilizer weeks earlier. Laboratory tests show nearly zero nitrate ions left in the waterlogged soil.",
+                    question = "Which bacterial process destroyed the soil nitrates, and what soil management practice prevents this loss?",
                     options = listOf(
-                        "Nitrogen fixation by Rhizobium",
-                        "Denitrification by anaerobic bacteria converting NO₃⁻ into escaping N₂ gas",
-                        "Photosynthesis in maize roots",
-                        "Earthworm burrowing"
+                        "Nitrogen fixation by Rhizobium; add extra water",
+                        "Nitrification by Nitrosomonas; cover plot with black polythene",
+                        "Denitrification by anaerobic bacteria (Pseudomonas) converting NO₃⁻ into escaping N₂ gas; dig drainage trenches/channels to restore soil oxygen",
+                        "Saprophytic decay by mushrooms; add common salt"
                     ),
-                    correctIndex = 1,
-                    explanation = "In oxygen-poor waterlogged soils, denitrifying bacteria reduce soil nitrates to atmospheric nitrogen gas, starving crops of nitrogen."
+                    correctIndex = 2,
+                    explanation = "Waterlogging displaces soil air, creating anaerobic conditions where denitrifying bacteria convert nitrates into N₂ gas; draining excess water restores aerobic nitrification."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t2_q5",
-                    scenario = "To prepare an effective school sensitization poster against cholera in a crowded trading centre, learners trace how houseflies spread Vibrio cholerae.",
-                    question = "At which stage of the housefly's COMPLETE metamorphosis do maggots feed on uncovered pit-latrine waste before pupating?",
-                    options = listOf("Nymph stage", "Larva (maggot) stage", "Egg stage", "Pupa stage"),
+                    scenario = "During a sanitation campaign in Gulu, health prefects trace how houseflies (Musca domestica) spread cholera while cockroaches infest food cupboards. One prefect claims both insects develop through identical nymph stages.",
+                    question = "Correct the prefect's biology and explain how covering pit latrines targets the housefly's feeding larval stage:",
+                    options = listOf(
+                        "Houseflies undergo incomplete metamorphosis; nymphs live underwater",
+                        "Houseflies undergo COMPLETE metamorphosis (Egg -> Maggot/Larva -> Pupa -> Adult) with maggots feeding on decaying faeces, whereas cockroaches undergo INCOMPLETE metamorphosis (Egg -> Nymph -> Adult)",
+                        "Cockroaches undergo complete metamorphosis while houseflies skip the pupa stage",
+                        "Neither insect transfers pathogens mechanically"
+                    ),
                     correctIndex = 1,
-                    explanation = "Houseflies undergo complete metamorphosis (Egg -> Larva/maggot -> Pupa -> Adult); maggots actively feed in decaying organic waste."
+                    explanation = "Houseflies are holometabolous (4 distinct stages, maggot larvae breed in rotting waste), whereas cockroaches are hemimetabolous (3 stages, wingless nymphs resemble adults)."
+                ),
+                QuizQuestion(
+                    id = "bio_s1_t2_q6",
+                    scenario = "Farmers in Masaka intercrop beans between rows of maize and notice pink swellings (nodules) on the bean roots. After harvesting beans and ploughing bean residues in, the next maize crop grows dark green without buying urea.",
+                    question = "Name the symbiotic bacterium inside the bean root nodules and describe the exact two-way nutritional benefit:",
+                    options = listOf(
+                        "Rhizobium bacteria convert atmospheric N₂ gas into usable ammonium/nitrates for the plant, while the bean plant supplies sugars/carbohydrates and anaerobic shelter to the bacteria",
+                        "Azotobacter eats maize roots in parasitism",
+                        "Nitrosomonas converts nitrates into oxygen gas",
+                        "Fungal hyphae fix carbon dioxide directly into starch"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Root-nodule Rhizobium displays classic mutualism: converting inert N₂ into plant-usable nitrogen compounds in exchange for photosynthetic glucose."
+                ),
+                QuizQuestion(
+                    id = "bio_s1_t2_q7",
+                    scenario = "To measure soil air volume in an S1 practical, a student places 100 cm³ of dry soil into a measuring cylinder, pours in 100 cm³ of water, and stirs thoroughly until air bubbles stop escaping. The final water meniscus stands at 172 cm³ instead of 200 cm³.",
+                    question = "Calculate the percentage of air by volume in the dry soil sample:",
+                    options = listOf("14%", "20%", "28%", "72%"),
+                    correctIndex = 2,
+                    explanation = "Expected total without air = 100 + 100 = 200 cm³. Displaced air volume = 200 − 172 = 28 cm³ -> (28 ÷ 100) × 100% = 28% air."
                 )
             )
         ),
@@ -247,63 +304,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s1_t3_q1",
-                    scenario = "A Senior 1 learner in Soroti places 50 mm potato strips into four sugar solutions: 0.0 M, 0.2 M, 0.4 M, and 0.8 M. After 45 minutes, the strip in 0.4 M remains exactly 50 mm long, while the 0.8 M strip shrinks to 44 mm.",
-                    question = "What does the 0.4 M result reveal, and why did the 0.8 M strip shrink?",
+                    scenario = "A Senior 1 class in Soroti cuts uniform 50.0 mm potato cylinders, blots them dry, and submerges them for 60 minutes in sucrose solutions: 0.0 M -> 55.0 mm (rigid); 0.2 M -> 52.5 mm (firm); 0.4 M -> 50.0 mm; 0.6 M -> 47.0 mm (soft); 0.8 M -> 44.0 mm (flaccid).",
+                    question = "Calculate the percentage length change in 0.8 M sucrose, deduce the potato cell sap concentration, and explain the microscopic state of cells in 0.8 M:",
                     options = listOf(
-                        "0.4 M is isotonic to the potato cell sap; in 0.8 M water left the cells by osmosis toward the lower water potential outside",
-                        "0.4 M boiled the potato; in 0.8 M sugar entered the cells by osmosis",
-                        "0.8 M is isotonic; 0.4 M caused plasmolysis",
-                        "Active transport pumped starch out of the 0.8 M strip"
+                        "+10% change; sap = 0.2 M; cells became turgid",
+                        "-12% length change; sap ≈ 0.4 M (isotonic, 0% change); in 0.8 M water moved out by osmosis causing cytoplasm to shrink away from cell walls (plasmolysis)",
+                        "-6% length change; sap = 0.8 M; cells burst via haemolysis",
+                        "-12% length change; sucrose entered potato cells by active transport"
                     ),
-                    correctIndex = 0,
-                    explanation = "Zero net length change indicates equal water potential inside and outside (isotonic = 0.4 M); higher external concentration (0.8 M) draws water out by osmosis."
+                    correctIndex = 1,
+                    explanation = "Length change in 0.8 M = (44.0 − 50.0)/50.0 × 100% = -12%. Zero net change at 0.4 M indicates isotonic sap; hypertonic 0.8 M induces plasmolysis."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t3_q2",
-                    scenario = "A student tests sugarcane juice in Jinja. Adding Iodine stays brown. Boiling with Benedict's solution directly stays blue. She then boils a fresh sample with dilute HCl, cools and neutralizes with NaHCO₃, and boils again with Benedict's—obtaining a brick-red precipitate.",
-                    question = "Which nutrient was present in the sugarcane juice?",
-                    options = listOf("Starch", "Non-reducing sugar (sucrose)", "Protein", "Lipids"),
-                    correctIndex = 1,
-                    explanation = "Negative direct Benedict's turning positive brick-red only after HCl hydrolysis confirms a non-reducing sugar (sucrose)."
+                    scenario = "A nutrition analyst tests clarified sugarcane extract in Jinja: Iodine stays brown; Biuret stays blue; direct boiling with Benedict's stays blue. She then boils a fresh portion with dilute HCl, cools, adds excess NaHCO₃ powder until effervescence stops, and boils with Benedict's—forming a heavy brick-red precipitate.",
+                    question = "Identify the sugar present and explain WHY adding NaHCO₃ after HCl boiling is strictly necessary before the second Benedict's test:",
+                    options = listOf(
+                        "Maltose; NaHCO₃ cools the test tube",
+                        "Starch; NaHCO₃ turns iodine brick-red",
+                        "Non-reducing sugar (sucrose hydrolyzed by HCl into glucose + fructose); NaHCO₃ neutralizes the leftover HCl because Benedict's reagent ONLY reacts in ALKALINE conditions",
+                        "Lipid; NaHCO₃ emulsifies sucrose"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Acid hydrolyzes non-reducing sucrose into reducing monosaccharides, and Benedict's copper(II) reduction requires an alkaline medium so residual HCl must first be neutralized."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t3_q3",
-                    scenario = "A clinical lab checks three test tubes containing boiled egg-white protein + Pepsin enzyme at 37 °C: Tube 1 at pH 2 (HCl), Tube 2 at pH 7 (water), Tube 3 at pH 9 (NaHCO₃). Only Tube 1 clears within 10 minutes.",
-                    question = "What biological principle does Tube 1 demonstrate?",
+                    scenario = "To investigate enzyme specificity and environment, a group sets up four tubes with 2 cm³ cloudy egg-white suspension + enzyme: Tube 1 (Pepsin + HCl, pH 2, 37 °C -> clears in 8 min); Tube 2 (Pepsin + NaHCO₃, pH 9, 37 °C -> stays cloudy); Tube 3 (Boiled Pepsin + HCl, pH 2, 37 °C -> stays cloudy); Tube 4 (Salivary amylase + HCl, pH 2, 37 °C -> stays cloudy).",
+                    question = "What distinct conclusion is proven by comparing Tube 1 against Tube 2, Tube 3, and Tube 4 respectively?",
                     options = listOf(
-                        "Pepsin is a stomach protease whose optimum activity occurs in acidic pH 2",
-                        "HCl alone digests protein without pepsin",
-                        "Pepsin works fastest in strong alkalis",
-                        "37 °C denatures human enzymes"
+                        "Tube 2 proves Pepsin requires acidic pH 2; Tube 3 proves boiling permanently DENATURES the enzyme's 3D active site; Tube 4 proves enzyme SUBSTRATE SPECIFICITY (amylase cannot digest protein)",
+                        "HCl digests egg white alone without any enzyme",
+                        "Pepsin works fastest at 90 °C and pH 9",
+                        "Amylase turns protein directly into maltose"
                     ),
                     correctIndex = 0,
-                    explanation = "Gastric pepsin has an acidic optimum around pH 1.5–2.5 (provided by stomach HCl) and is inactive at neutral/alkaline pH."
+                    explanation = "Together the four tubes demonstrate optimum pH (pH 2 vs 9), thermal denaturation of tertiary active-site shape (boiled control), and lock-and-key substrate specificity."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t3_q4",
-                    scenario = "A health worker visiting a rural clinic examines an 18-month-old child fed mainly watery maize porridge after weaning, showing swollen belly/oedema, thin discoloured hair, and poor wound healing.",
-                    question = "Which deficiency condition is shown, and which local Ugandan foods should supplement the child's diet?",
+                    scenario = "At a rural health outreach in Pallisa, two malnourished toddlers arrive: Child A (20 months, weaned onto plain cassava/maize porridge) has swollen belly/ankles (oedema), patchy skin, and sparse reddish hair; Child B (9 months, prolonged starvation) is severely wasted with wizened skin-and-bones face and NO oedema.",
+                    question = "Diagnose Child A and Child B accurately and prescribe sustainable local dietary recovery:",
                     options = listOf(
-                        "Scurvy; add dry white rice",
-                        "Kwashiorkor (protein deficiency); enrich porridge with groundnut paste, silverfish (mukene) powder, milk, or mashed beans",
-                        "Rickets; avoid sunlight",
-                        "Beriberi; feed pure sugar"
+                        "Child A has scurvy; Child B has goitre -> feed only citrus juice",
+                        "Child A has rickets; Child B has anaemia -> avoid sunlight",
+                        "Both have cholera -> give plain boiled water",
+                        "Child A has Kwashiorkor (severe protein deficiency); Child B has Marasmus (total energy + protein starvation) -> gradually introduce energy- and protein-rich local blends (milk, pounded mukene silverfish, groundnut paste, beans, mashed eggs)"
                     ),
-                    correctIndex = 1,
-                    explanation = "Oedema and hair/skin changes on a high-starch low-protein diet characterize Kwashiorkor, treated with protein-rich local foods like mukene, milk, eggs, and beans."
+                    correctIndex = 3,
+                    explanation = "Protein-poor high-starch weaning causes oedematous Kwashiorkor (Child A), whereas severe calorie-and-protein deficit causes wasted non-oedematous Marasmus (Child B)."
                 ),
                 QuizQuestion(
                     id = "bio_s1_t3_q5",
-                    scenario = "An experiment measures nitrate uptake by young barley roots under normal air vs roots bubbling nitrogen gas (zero oxygen). Nitrate uptake drops by 90% without oxygen.",
-                    question = "Why does oxygen deprivation halt root nitrate uptake?",
+                    scenario = "Physiologists measure root-hair uptake of nitrate ions (NO₃⁻) and water in young maize roots while varying dissolved oxygen: at 21% O₂, nitrate uptake is 4.5 mg/h; when oxygen is flushed out with pure N₂ (0% O₂), nitrate uptake drops to 0.4 mg/h while passive water uptake continues.",
+                    question = "Explain the sharp drop in nitrate uptake alongside continued water movement:",
                     options = listOf(
-                        "Osmosis needs oxygen gas directly",
-                        "Root hairs absorb nitrates against a concentration gradient via active transport, which requires ATP from aerobic respiration",
-                        "Nitrogen gas freezes root hairs",
-                        "Diffusion stops without oxygen"
+                        "Nitrate enters by osmosis, which needs oxygen",
+                        "Root hairs absorb nitrates against a concentration gradient via ACTIVE TRANSPORT requiring ATP from aerobic respiration, whereas water enters passively by OSMOSIS",
+                        "Nitrogen gas combines with water to plug xylem vessels",
+                        "Mitochondria dissolve when oxygen is absent"
                     ),
                     correctIndex = 1,
-                    explanation = "Active transport uses ATP energy generated during aerobic respiration; without O₂, ATP supply falls and active uptake ceases."
+                    explanation = "Depriving cells of oxygen halts aerobic ATP production needed by carrier proteins for active ion transport, while passive osmosis down a water-potential gradient needs no ATP."
+                ),
+                QuizQuestion(
+                    id = "bio_s1_t3_q6",
+                    scenario = "A student incubates three tubes of full-cream milk + universal indicator (initially green, pH 7.5) at 38 °C: Tube A (milk + pancreatic lipase + bile salts); Tube B (milk + pancreatic lipase + water); Tube C (milk + boiled lipase + bile salts). Tube A turns red fastest, Tube B slowly, Tube C stays green.",
+                    question = "Why does the indicator turn red, and why did bile salts make Tube A turn red MUCH faster than Tube B?",
+                    options = listOf(
+                        "Lipase converts lactose into HCl directly",
+                        "Bile salts digest proteins into amino acids",
+                        "Lipase hydrolyzes lipids into FATTY ACIDS and glycerol (lowering pH -> red); bile salts EMULSIFY large fat globules into tiny droplets, vastly increasing surface area for lipase collision",
+                        "Bile salts act as enzymes with a pH 2 active site"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Bile contains no enzymes—it emulsifies lipids physically so lipase breaks down triglycerides into acidic fatty acids far more rapidly."
+                ),
+                QuizQuestion(
+                    id = "bio_s1_t3_q7",
+                    scenario = "A patient loses 70% of her ileum (small intestine) after emergency surgery, leaving only the stomach and large intestine intact. Despite eating nutritious meals, she suffers rapid weight loss and vitamin deficiencies.",
+                    question = "Which structural features of the lost ileum villi normally maximize nutrient absorption into blood and lymph?",
+                    options = listOf(
+                        "Millions of folded villi + microvilli (huge surface area), 1-cell-thick epithelium (short diffusion path), dense capillary beds (absorbing glucose/amino acids via hepatic portal vein), and central lacteals (absorbing fats)",
+                        "Thick waterproof keratin walls and dead lignified xylem tubes",
+                        "Gastric pits secreting strong HCl and pepsin",
+                        "Muscular valve rings storing faeces before egestion"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Villi and microvilli give enormous surface area across a 1-cell epithelium closely backed by blood capillaries and lacteals for rapid passive/active absorption."
                 )
             )
         ),
@@ -351,63 +439,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s2_t1_q1",
-                    scenario = "An S2 student tests a destarched potted plant leaf that had part of it enclosed inside a sealed flask containing Potassium Hydroxide (KOH) pellets for 6 hours in bright sunlight, then tests it for starch.",
-                    question = "What result appears inside vs outside the flask, and why?",
+                    scenario = "After destarching a potted variegated Coleus plant (green centre, white margins) in darkness for 48 hours, an S2 student clips black foil across half of Leaf A and seals half of Leaf B inside a sunlit flask containing KOH pellets. After 6 hours in sunlight, she tests both leaves with iodine.",
+                    question = "Predict the iodine colours on (1) white margins of Leaf A, (2) green foil-covered band of Leaf A, and (3) green leaf tip inside Leaf B's KOH flask:",
                     options = listOf(
-                        "Inside stays brown (no starch) because KOH absorbed CO₂; outside turns blue-black",
-                        "Inside turns blue-black because KOH released extra oxygen",
-                        "Both parts stay brown because sunlight cannot enter glass",
-                        "Inside turns brick-red due to potassium uptake"
+                        "Only the green exposed parts turn blue-black; ALL THREE test areas stay yellowish-brown because they respectively lacked chlorophyll (white margin), light (foil strip), and CO₂ (absorbed by KOH)",
+                        "White margins turn blue-black because sucrose diffuses sideways",
+                        "The KOH tip turns blue-black because potassium boosts enzymes",
+                        "All leaf parts stay brown because 48 hours killed the plant"
                     ),
                     correctIndex = 0,
-                    explanation = "KOH absorbs CO₂, proving carbon dioxide is essential for photosynthesis to synthesize starch."
+                    explanation = "Photosynthesis cannot form starch if ANY single requirement—chlorophyll (variegated white edge), light (foil mask), or CO₂ (removed by KOH)—is missing."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t1_q2",
-                    scenario = "In a forestry demonstration in Mukono, a worker accidentally cuts a complete 3 cm ring of outer bark all the way around a young avocado tree trunk, removing the phloem while leaving central xylem wood untouched.",
-                    question = "What happens above the ring over the next few weeks, and why does the tree eventually die?",
+                    scenario = "In a Mukono orchard, a gardener accidentally rings (girdles) a 4 cm strip of outer bark completely around a mango branch, severing phloem sieve tubes while leaving the inner woody xylem intact. Over 3 weeks, fruits beyond the cut grow unusually sweet while bark directly ABOVE the cut swells, before the branch eventually weakens.",
+                    question = "Account for BOTH the bark swelling/fruit sweetness above the ring and why girdling a main trunk eventually kills the entire tree:",
                     options = listOf(
-                        "Leaves wilt immediately because xylem is cut",
-                        "Bark swells ABOVE the cut as sucrose accumulates in phloem, and roots eventually starve of sugars and die, cutting off water uptake",
-                        "Roots grow twice as fast from extra sunlight",
-                        "The cut turns into new chlorophyll"
+                        "Blocking phloem traps downward-moving sucrose above the ring (causing tissue swelling and concentrated sugars toward leaves/fruits above), while starving roots below of respiratory sugars until roots die and water uptake fails",
+                        "Cutting bark destroys xylem immediately so leaves wilt within 1 hour",
+                        "Xylem carries sucrose upward into the swollen ring",
+                        "Phloem transports mineral nitrates downward from sunlight"
                     ),
-                    correctIndex = 1,
-                    explanation = "Outer phloem carries sugars downward to roots; girdling blocks translocation, swelling tissue above the ring and starving roots of respiratory substrate."
+                    correctIndex = 0,
+                    explanation = "Outer phloem carries sucrose down to roots (ringing causes accumulation above and root starvation below); inner xylem keeps water flowing upward until dead roots stop absorbing water."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t1_q3",
-                    scenario = "Using a bubble potometer on a mango shoot, an S2 group records bubble movement of 12 mm/min in still classroom air, then turns on a desktop electric fan blowing across the leaves.",
-                    question = "How does the potometer bubble speed change, and why?",
+                    scenario = "An S2 group measures water uptake of four identical leafy hibiscus shoots in bubble potometers over 10 minutes: Shoot 1 (still room air: 12 mm/min); Shoot 2 (electric fan wind: 27 mm/min); Shoot 3 (covered in clear humid polythene bag: 3 mm/min); Shoot 4 (Vaseline smeared ONLY over lower leaf surface: 1.5 mm/min).",
+                    question = "Explain why Shoot 2 rose fastest while Shoot 4 dropped near zero even though its upper leaf surfaces remained completely uncovered:",
                     options = listOf(
-                        "Bubble moves slower because wind closes stomata instantly",
-                        "Bubble moves faster because wind sweeps away humid boundary-layer air around leaves, steepening the water-vapour diffusion gradient",
-                        "Bubble stops because water freezes in wind",
-                        "Bubble reverses backward into the leaf"
+                        "Fan wind freezes xylem; upper surfaces absorb rain",
+                        "Polythene bag stops sunlight entering chlorophyll",
+                        "Wind sweeps away moist air around leaves steepening the diffusion gradient (Shoot 2 = 27 mm/min), whereas dicot hibiscus stomata lie almost exclusively on the LOWER epidermis, so Vaseline on the underside sealed nearly all transpiration pores (Shoot 4)",
+                        "Vaseline on the lower epidermis blocked active sugar translocation"
                     ),
-                    correctIndex = 1,
-                    explanation = "Moving air removes moist air surrounding stomata, keeping the concentration gradient steep and increasing transpiration rate."
+                    correctIndex = 2,
+                    explanation = "Moving air maintains a steep water-vapour gradient outside stomata; dicot leaves pack stomata on the shaded underside, so smearing petroleum jelly below nearly halts water vapour loss."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t1_q4",
-                    scenario = "During a starch-test lab, a learner turns off the Bunsen flame BEFORE placing the test tube of ethanol holding a boiled green leaf into a hot water bath.",
-                    question = "Why is turning off the naked Bunsen flame mandatory when boiling ethanol?",
+                    scenario = "During a leaf starch test, a learner writes these four steps: (1) Dip leaf in boiling water 2 minutes; (2) Place leaf in ethanol tube inside a hot water bath with Bunsen burner turned OFF; (3) Rinse decolourized leaf in warm water; (4) Flood with iodine solution.",
+                    question = "State the exact biological/safety reason for Step 1, Step 2, and Step 3:",
                     options = listOf(
-                        "Ethanol turns starch purple if heated directly",
-                        "Ethanol is highly flammable with a low boiling point (78 °C) and its vapour can ignite from an open flame",
-                        "Hot water destroys iodine solution",
-                        "Flames dissolve the cellulose cell wall"
+                        "Step 1 extracts chlorophyll; Step 2 breaks cellulose; Step 3 dissolves starch",
+                        "Step 1 freezes stomata; Step 2 boils starch; Step 3 cools ethanol",
+                        "Step 1 removes iodine; Step 2 opens phloem; Step 3 kills fungi",
+                        "Step 1 kills cells and ruptures membranes/denatures enzymes; Step 2 extracts green chlorophyll safely without igniting flammable ethanol; Step 3 washes off ethanol and softens the brittle leaf for iodine penetration"
                     ),
-                    correctIndex = 1,
-                    explanation = "Ethanol vapour catches fire easily; using an electric water bath or extinguished burner hot water prevents lab fires."
+                    correctIndex = 3,
+                    explanation = "Boiling water halts reactions and makes membranes permeable; indirect water-bath heating prevents ethanol fire; warm water restores softness after ethanol dehydration."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t1_q5",
-                    scenario = "A bean plot in Masindi receives plenty of water and sunlight, yet leaves turn pale yellow between the veins while older leaves drop early.",
-                    question = "Which mineral ion deficiency most directly prevents chlorophyll synthesis?",
-                    options = listOf("Calcium ions", "Magnesium ions (Mg²⁺)", "Chloride ions", "Sodium ions"),
+                    scenario = "Hydroponic tomato plots in Wakiso receive different nutrient media: Plot 1 gets complete NPK+Mg; Plot 2 lacks Nitrogen (NO₃⁻); Plot 3 lacks Magnesium (Mg²⁺). Plot 2 stays severely stunted with uniformly pale yellow leaves; Plot 3 grows moderately tall but shows yellowing specifically between green leaf veins.",
+                    question = "Relate the distinct symptoms in Plot 2 and Plot 3 to the molecular roles of NO₃⁻ and Mg²⁺:",
+                    options = listOf(
+                        "NO₃⁻ builds chlorophyll ring directly; Mg²⁺ makes glucose",
+                        "NO₃⁻ supplies nitrogen for amino acids/proteins (lack -> severe stunting); Mg²⁺ forms the central atom of the chlorophyll molecule (lack -> interveinal chlorosis)",
+                        "Both ions are required only for opening stomata",
+                        "Mg²⁺ supplies energy ATP while NO₃⁻ forms cellulose walls"
+                    ),
                     correctIndex = 1,
-                    explanation = "Magnesium forms the central atom of every chlorophyll molecule; Mg²⁺ deficiency causes interveinal chlorosis."
+                    explanation = "Nitrates supply nitrogen needed for all proteins/enzymes and nucleic acids (stunted growth when scarce), whereas magnesium sits at the core of chlorophyll (yellowing between veins)."
+                ),
+                QuizQuestion(
+                    id = "bio_s2_t1_q6",
+                    scenario = "Inside a glasshouse in Entebbe, researchers measure Pondweed O₂ bubble rate while increasing CO₂ from 0.03% to 0.15%: at dim light (100 lux) bubble rate stays flat at 8 bubbles/min; at bright light (5,000 lux) bubble rate surges from 22 to 48 bubbles/min before levelling off.",
+                    question = "Interpret these curves using Blackman's Law of Limiting Factors:",
+                    options = listOf(
+                        "At 100 lux, LIGHT INTENSITY is the limiting factor so extra CO₂ cannot increase rate; at 5,000 lux, CO₂ initially limited the rate until another factor (e.g., temperature/light saturation) became limiting",
+                        "Carbon dioxide slows photosynthesis whenever light is bright",
+                        "At 100 lux, pondweed stops respiring completely",
+                        "Oxygen bubbles prove temperature is the only limiting factor"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Raising CO₂ boosts photosynthesis ONLY when light is sufficient; at 100 lux light bottlenecks the light-dependent stage regardless of CO₂ concentration."
+                ),
+                QuizQuestion(
+                    id = "bio_s2_t1_q7",
+                    scenario = "Botanists compare an Acacia/Euphorbia plant from semi-arid Karamoja with a water lily from Lake Kyoga. The Karamoja specimen shows tiny sunken stomata inside hairy pits, thick waxy cuticle, and green fleshy stems with needle-like spines.",
+                    question = "Explain how TWO of those Karamoja xerophyte adaptations specifically conserve water without stopping CO₂ uptake completely:",
+                    options = listOf(
+                        "Thick cuticle blocks photosynthesis; spines store rainwater outside",
+                        "Sunken stomata open only under water",
+                        "Sunken hairy pits trap a still humid microclimate around stomata (reducing vapour diffusion gradient while keeping pores open for CO₂), and thick waxy cuticle blocks cuticular water evaporation",
+                        "Fleshy stems pump water downward through phloem"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Trapping moist air inside sunken hairy stomatal pits narrows the water-vapour gradient while still letting CO₂ diffuse in, and reduced leaf surface + thick cuticle slash evaporation."
                 )
             )
         ),
@@ -454,68 +573,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s2_t2_q1",
-                    scenario = "During a Biology dissection of a sheep heart in Gulu, a learner compares the thickness of the four chambers and notices one lower chamber has a dramatically thicker muscular wall.",
-                    question = "Which chamber is thickest, and what physiological function requires this extra muscle?",
+                    scenario = "During a sheep-heart dissection in Gulu, learners measure the left ventricular wall at 15 mm thick vs the right ventricular wall at 5 mm thick, and trace chordae tendineae anchoring the two-flap bicuspid valve and three-flap tricuspid valve.",
+                    question = "Explain BOTH why the left ventricle wall is 3× thicker than the right ventricle AND what prevents valve flaps from inverting upward during systole:",
                     options = listOf(
-                        "Right atrium, to push blood into the vena cava",
-                        "Left ventricle, to generate high pressure needed to pump oxygenated blood through the aorta to the entire body",
-                        "Right ventricle, to pump blood upward to the brain",
-                        "Left atrium, to filter urea"
+                        "Left ventricle pumps into lungs at high speed; chordae tendineae pump extra blood",
+                        "Left ventricle must generate high pressure to pump blood around the ENTIRE body via the aorta (while right pumps gently to nearby delicate lung capillaries); tough chordae tendineae anchored to papillary muscles prevent AV valves flipping backward into atria",
+                        "Right ventricle lacks valves completely",
+                        "Left ventricle receives deoxygenated blood from the vena cava"
                     ),
                     correctIndex = 1,
-                    explanation = "The left ventricle drives systemic circulation across the whole body against high resistance, whereas the right ventricle only pumps nearby to the lungs."
+                    explanation = "Systemic circulation demands far higher pressure than pulmonary circulation (low pressure avoids rupturing thin alveolar capillaries), and tendinous cords prevent valve prolapse."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t2_q2",
-                    scenario = "After sprinting 400 m at Namboole Stadium, an athlete breathes rapidly and deeply for several minutes even while standing still.",
-                    question = "What physiological process explains this continued heavy breathing after the race ends?",
+                    scenario = "Blood lactate levels of a 400 m sprinter at Namboole Stadium jump from 10 mg/dL at the starting blocks to 115 mg/dL at the finish line, and she pants heavily for 8 minutes after stopping before lactate returns to baseline.",
+                    question = "Trace the biochemical cause of the lactate surge and explain how post-race panting clears it from the body:",
                     options = listOf(
-                        "Repaying the oxygen debt by supplying extra O₂ to the liver to break down lactic acid built up during anaerobic respiration",
-                        "Producing extra lactic acid for energy",
-                        "Cooling the vocal cords",
-                        "Storing nitrogen gas in red blood cells"
+                        "During the sprint, oxygen delivery cannot match muscle ATP demand so muscles switch partly to anaerobic respiration (Glucose -> Lactic acid + 2 ATP); post-race panting repays the oxygen debt, supplying O₂ to the liver to oxidize/convert lactic acid back into glucose/glycogen and CO₂ + H₂O",
+                        "Heavy panting converts carbon dioxide directly into muscle lactic acid",
+                        "Sprinters stop respiring completely during 400 m races",
+                        "Lactate is excreted unchanged through sweat glands only"
                     ),
                     correctIndex = 0,
-                    explanation = "During intense sprinting, muscle cells respire anaerobically forming lactic acid; post-exercise deep breathing provides oxygen to oxidize/convert lactic acid."
+                    explanation = "Anaerobic glycolysis yields quick ATP plus lactic acid debt; excess post-exercise oxygen consumption oxidizes/recycles accumulated lactate in the liver."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t2_q3",
-                    scenario = "A patient injured on a construction site is losing blood rapidly from a forearm vein, yet within minutes the blood thickens into a solid clot sealing the cut.",
-                    question = "Which sequence of blood components seals the wound?",
+                    scenario = "A builder cuts his forearm; initially blood oozes freely, then within 4 minutes a sticky dark mesh seals the cut. However, a hospital patient with severe Vitamin K deficiency and low platelet count bleeds dangerously from a tiny scratch.",
+                    question = "Trace the exact enzymatic clotting cascade that failed in the Vitamin K-deficient patient:",
                     options = listOf(
-                        "Red blood cells turn into white blood cells",
-                        "Platelets trigger conversion of prothrombin -> thrombin, which converts soluble fibrinogen into insoluble fibrin threads trapping blood cells",
-                        "Lymphocytes dissolve capillaries",
-                        "Plasma evaporates instantly"
+                        "Red blood cells fuse into bone tissue using calcium",
+                        "Antibodies clump plasma urea into a scab",
+                        "Damaged tissues/platelets release thromboplastin -> (with Ca²⁺ & Vitamin K-dependent factors) converts prothrombin to THROMBIN -> thrombin converts soluble FIBRINOGEN into insoluble FIBRIN threads trapping blood cells",
+                        "White blood cells evaporate water from plasma"
                     ),
-                    correctIndex = 1,
-                    explanation = "Damaged tissues & platelets release clotting factors (with Ca²⁺ & Vitamin K) turning soluble plasma fibrinogen into an insoluble fibrin mesh."
+                    correctIndex = 2,
+                    explanation = "Vitamin K is essential for liver synthesis of prothrombin and clotting factors; without prothrombin -> thrombin conversion, soluble fibrinogen cannot polymerize into a fibrin clot."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t2_q4",
-                    scenario = "A medical student draws two cross-sections of blood vessels: Vessel P has thick muscular elastic walls and a narrow lumen; Vessel Q has thin walls, wide lumen, and pocket valves.",
-                    question = "Which blood vessels do P and Q represent, and how does blood in the Pulmonary Artery compare to the Aorta?",
+                    scenario = "A physiology table compares four human vessels after a high-protein meal: Vessel W (thick elastic wall, narrow lumen, carries deoxygenated blood); Vessel X (thick muscular wall, high pulsatile O₂ pressure); Vessel Y (1-cell wall, slow flow); Vessel Z (thin wall, wide lumen, pocket valves, richest in urea & amino acids?).",
+                    question = "Match Vessel W and Vessel X correctly, and identify which vein carries the HIGHEST glucose/amino acid surge right after digestion vs the LOWEST urea concentration:",
                     options = listOf(
-                        "P = Artery, Q = Vein; Pulmonary Artery carries DEOXYGENATED blood while Aorta carries oxygenated blood",
-                        "P = Vein, Q = Artery; both carry oxygenated blood",
-                        "P = Capillary, Q = Artery; Pulmonary Artery carries oxygenated blood",
-                        "P = Vein, Q = Capillary; Aorta carries deoxygenated blood"
+                        "W = Aorta, X = Vena cava; Renal artery has lowest urea",
+                        "W = Vena cava, X = Pulmonary vein; Pulmonary vein has highest glucose",
+                        "W = Renal vein, X = Hepatic portal vein; Aorta has zero urea",
+                        "W = Pulmonary artery (thick elastic arterial wall yet deoxygenated blood), X = Aorta; Hepatic portal vein carries absorbed glucose/amino acids from gut to liver, while Renal vein leaves kidneys with the LOWEST urea"
                     ),
-                    correctIndex = 0,
-                    explanation = "Thick elastic walls belong to arteries (P); thin walls with valves belong to veins (Q). Pulmonary artery is the exception carrying deoxygenated blood from heart to lungs."
+                    correctIndex = 3,
+                    explanation = "Pulmonary artery is an artery carrying deoxygenated blood to lungs; hepatic portal vein transports gut-absorbed nutrients to the liver; renal vein carries blood cleaned of urea by the kidneys."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t2_q5",
-                    scenario = "During a thoracic mechanics model test, a rubber sheet at the bottom of a bell jar is pulled DOWNWARD, causing two balloons inside the sealed jar to inflate.",
-                    question = "In the human chest during inhalation, what real action corresponds to pulling the rubber sheet down?",
+                    scenario = "During a thoracic mechanics demonstration, pulling a rubber sheet DOWN at the bottom of a sealed glass bell jar inflates two balloons inside. A thoughtful student raises her hand to point out one anatomical flaw in comparing the glass jar wall to the human ribcage.",
+                    question = "State what muscle actions cause real inhalation AND identify the main structural limitation of the rigid glass bell jar model:",
                     options = listOf(
-                        "Diaphragm muscles relax and arch upward",
-                        "Diaphragm muscles contract and flatten downward while external intercostal muscles raise the ribcage, lowering internal pressure",
-                        "Internal intercostals push ribs inward",
-                        "Trachea closes tightly"
+                        "Diaphragm relaxes upward; balloons breathe in nitrogen",
+                        "In humans, BOTH the diaphragm contracts/flattens AND external intercostal muscles lift the ribcage UP & OUT to expand volume, whereas the rigid glass jar wall CANNOT move outward like the ribcage",
+                        "Air enters lungs only when abdominal muscles push upward",
+                        "Glass jars expand wider than human ribcages"
                     ),
                     correctIndex = 1,
-                    explanation = "Contraction flattens the diaphragm and lifts ribs, expanding thoracic volume and dropping lung pressure below air pressure outside."
+                    explanation = "Real inspiration actively recruits both diaphragm flattening and intercostal rib elevation; rigid glass walls illustrate pressure drop well but fail to model ribcage expansion."
+                ),
+                QuizQuestion(
+                    id = "bio_s2_t2_q6",
+                    scenario = "Ugandan long-distance runners spend 8 weeks training at high altitude (~2,100 m) in Kapchorwa on Mt. Elgon, where atmospheric partial pressure of oxygen is lower than at sea level, before flying down to compete at sea level.",
+                    question = "What haematological adaptation develops in their blood at Kapchorwa, and how does it boost sea-level race performance?",
+                    options = listOf(
+                        "Lower O₂ stimulates kidneys/erythropoietin to increase RED BLOOD CELL count and haemoglobin concentration, allowing higher oxygen-carrying capacity to working muscles at sea level",
+                        "High altitude shrinks lung alveoli permanently",
+                        "Runners stop producing white blood cells",
+                        "Cold mountain air turns lactic acid directly into ATP"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Altitude acclimatization increases red blood cell mass and haemoglobin content, raising aerobic oxygen delivery when competing back at lower altitude."
+                ),
+                QuizQuestion(
+                    id = "bio_s2_t2_q7",
+                    scenario = "An expectant mother who smokes heavily delivers an underweight baby, while an older heavy smoker develops persistent morning 'smoker's cough' packed with infected mucus and darkened lungs.",
+                    question = "Match the specific tobacco smoke toxins to (1) low fetal birth weight and (2) smoker's cough / chronic bronchitis:",
+                    options = listOf(
+                        "Nicotine paralyses trachea cilia; CO strengthens fetal haemoglobin",
+                        "Nitrogen gas burns alveoli; tar widens bronchioles",
+                        "Carbon monoxide (CO) + Nicotine deprive the fetus of O₂ and nutrients (carboxyhaemoglobin + placental vasoconstriction); TAR paralyses protective tracheal cilia causing mucus & bacteria buildup ('smoker's cough')",
+                        "Oxygen overload dries out respiratory mucus"
+                    ),
+                    correctIndex = 2,
+                    explanation = "CO reduces maternal/fetal O₂ transport and nicotine narrows placental blood vessels causing low birth weight, while sticky tar paralyzes cilia and irritates goblet cells."
                 )
             )
         ),
@@ -562,68 +707,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s2_t3_q1",
-                    scenario = "A patient in a Lira hospital undergoes a urine dipstick and Benedict's test. Results show NO protein, high UREA, and a strong BRICK-RED precipitate with Benedict's solution.",
-                    question = "Which organ/hormone defect is indicated by glucose appearing in the patient's urine?",
+                    scenario = "A clinical lab in Lira analyzes fluid samples (g/L): Blood Plasma (Protein 70, Glucose 1.0, Urea 0.3); Glomerular Filtrate (Protein 0, Glucose 1.0, Urea 0.3); Patient K Urine (Protein 0, Glucose 0, Urea 20.0); Patient M Urine (Protein 0, Glucose 12.0, Urea 18.0).",
+                    question = "Account for why Urea jumps ~67× from filtrate to urine in Patient K, and diagnose why Glucose appears in Patient M's urine:",
                     options = listOf(
-                        "Failure of liver to make bile",
-                        "Pancreas fails to produce enough Insulin (or cells fail to respond — Diabetes mellitus), so blood glucose exceeds the kidney's reabsorption threshold",
-                        "Excess ADH secretion",
-                        "Kidney glomerulus bursts"
+                        "Kidneys synthesize extra urea from glucose; Patient M has low ADH",
+                        "Active secretion removes proteins; Patient M lacks a Bowman's capsule",
+                        "Most water is reabsorbed along the nephron concentrating urea in Patient K (with 100% glucose actively reclaimed in the proximal tubule); Patient M has untreated DIABETES MELLITUS (insufficient insulin -> hyperglycaemia saturates proximal glucose transporters)",
+                        "Patient K drank too much pure water; Patient M ate too much salt"
                     ),
-                    correctIndex = 1,
-                    explanation = "Normally 100% of filtered glucose is reabsorbed in the proximal tubule; in untreated diabetes, blood glucose is so high that transporters saturate and glucose spills into urine."
+                    correctIndex = 2,
+                    explanation = "Water reabsorption concentrates remaining urea roughly 60–70×. Normally all filtered glucose is reabsorbed in the proximal convoluted tubule, but diabetic blood glucose exceeds transport capacity."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t3_q2",
-                    scenario = "After running a 10 km cross-country race in hot sunshine without drinking water, an athlete visits the washroom and passes a very small volume of dark yellow urine.",
-                    question = "Which hormonal mechanism produced this concentrated urine?",
+                    scenario = "Two hikers in Kidepo experience opposite hydration states: Hiker 1 sweats heavily for 4 hours without drinking water; Hiker 2 drinks 2 litres of plain water rapidly while resting in shade.",
+                    question = "Contrast the hypothalamic-pituitary ADH negative feedback responses and resulting urine outputs in Hiker 1 vs Hiker 2:",
                     options = listOf(
-                        "Increased ADH release from the pituitary made the kidney collecting ducts MORE permeable, reabsorbing maximum water back into blood",
-                        "Decreased ADH stopped all water reabsorption",
-                        "Insulin converted urine into glycogen",
-                        "Glomerular filtration completely shut down"
+                        "Hiker 1 (high blood solute) triggers MORE pituitary ADH -> collecting ducts become MORE permeable -> reabsorbs water giving small dark urine; Hiker 2 triggers LESS ADH -> ducts less permeable -> large volume of pale dilute urine",
+                        "Hiker 1 stops ADH completely -> large dilute urine; Hiker 2 raises ADH",
+                        "Both hikers release high insulin to reabsorb sodium",
+                        "ADH causes Bowman's capsule to filter proteins in Hiker 2"
                     ),
                     correctIndex = 0,
-                    explanation = "High blood osmotic pressure triggers ADH release, opening water channels in collecting ducts to conserve body water."
+                    explanation = "ADH acts via negative feedback on collecting duct water permeability: high osmolality boosts ADH to conserve water (Hiker 1), whereas excess hydration suppresses ADH (Hiker 2)."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t3_q3",
-                    scenario = "On a chilly misty morning in Kabale (11 °C), a student waiting for assembly starts shivering and notices his fingertips look pale.",
-                    question = "How do skin arterioles and skeletal muscles help keep his core temperature near 37 °C?",
+                    scenario = "On a 10 °C misty morning in Kabale, a student waiting outside shivers uncontrollably, looks pale on his cheeks, and produces goosebumps, whereas by 2:00 PM at 28 °C his skin flushes warm and beads with sweat.",
+                    question = "Compare the two involuntary skin and muscle mechanisms stabilizing his core body temperature at 37 °C at 7:00 AM vs 2:00 PM:",
                     options = listOf(
-                        "Arterioles vasodilate to dump heat; muscles relax completely",
-                        "Skin arterioles vasoconstrict (reducing blood flow and heat loss near skin surface) while rapid shivering contractions generate metabolic heat",
-                        "Sweat glands secrete extra water to warm the skin",
-                        "Hair erector muscles flatten hairs tightly"
+                        "At 7:00 AM arterioles vasodilate; at 2:00 PM shivering generates heat",
+                        "At 7:00 AM skin arterioles VASOCONSTRICT (pale, cuts surface heat radiation), hair erectors trap air, and shivering muscles respire rapidly for heat; at 2:00 PM arterioles VASODILATE (flushed, radiates heat) and sweat evaporation removes latent heat",
+                        "At 7:00 AM sweat glands freeze water; at 2:00 PM muscles contract violently",
+                        "Body temperature swings freely from 10 °C to 28 °C like a lizard"
                     ),
                     correctIndex = 1,
-                    explanation = "Vasoconstriction minimizes surface heat radiation (causing paleness), and shivering generates heat via muscle respiration."
+                    explanation = "Mammalian endothermy uses vasoconstriction + shivering to conserve/generate heat in cold, and vasodilation + latent-heat evaporative sweating in heat."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t3_q4",
-                    scenario = "Comparing fluid composition in a healthy kidney nephron, plasma proteins measure 72 g/L in the afferent arteriole, yet measure 0 g/L inside Bowman's capsule filtrate.",
-                    question = "Why are plasma proteins absent from the glomerular filtrate?",
+                    scenario = "Inspecting an electron micrograph of a kidney glomerulus, a learner notices the incoming AFFERENT arteriole has nearly twice the internal diameter of the outgoing EFFERENT arteriole, while the capillary endothelium contains tiny fenestrations.",
+                    question = "How does this diameter difference drive ultrafiltration, and which blood components are retained inside the capillary?",
                     options = listOf(
-                        "Proteins are digested inside the aorta",
-                        "Plasma protein molecules are too large to pass through the tiny basement-membrane pores of the glomerulus",
-                        "Proteins evaporate in the renal vein",
-                        "Insulin destroys plasma proteins before reaching kidneys"
+                        "Wider afferent -> narrower efferent lowers pressure to allow osmosis inward",
+                        "Glucose molecules are too large to enter Bowman's capsule",
+                        "Only urea passes into the capsule while water stays in blood",
+                        "Narrower efferent exit creates high hydrostatic pressure that forces water, glucose, urea, and mineral ions into Bowman's capsule, while retaining large plasma proteins and red/white blood cells"
                     ),
-                    correctIndex = 1,
-                    explanation = "Ultrafiltration acts as a molecular sieve: small molecules (glucose, urea, ions, water) pass through, while large plasma proteins and blood cells remain in the blood."
+                    correctIndex = 3,
+                    explanation = "Blood entering faster through a wide afferent vessel meets outflow resistance at the narrower efferent vessel, generating ultrafiltration pressure across the molecular sieve."
                 ),
                 QuizQuestion(
                     id = "bio_s2_t3_q5",
-                    scenario = "After eating a heavy meal of roasted beef and beans, excess amino acids cannot be stored in the human body.",
-                    question = "Which organ converts excess amino acids into urea, and what process removes the amino group?",
+                    scenario = "An adult eats an unbalanced high-protein meal of 400 g roasted beef with zero carbohydrates. Excess amino acids absorbed into the hepatic portal vein cannot be stored in muscles.",
+                    question = "Trace the exact liver chemical pathway that prevents toxic ammonia buildup and converts the remaining carbon skeleton into usable energy:",
                     options = listOf(
-                        "Kidney; ultrafiltration",
-                        "Liver; deamination",
-                        "Pancreas; emulsification",
-                        "Stomach; peristalsis"
+                        "Kidneys deaminate proteins directly into glycogen",
+                        "Liver DEAMINATES excess amino acids—stripping -NH₂ into toxic NH₃ and rapidly converting it (with CO₂) into less toxic UREA for kidney excretion, while converting the non-nitrogen residue into glycogen/glucose",
+                        "Stomach pepsin excretes excess amino acids in faeces",
+                        "Pancreas secretes bile to dissolve excess amino acids in plasma"
                     ),
                     correctIndex = 1,
-                    explanation = "The liver deaminates excess amino acids into ammonia -> urea (carried in plasma to kidneys) while converting the carbohydrate part for energy/glycogen."
+                    explanation = "The liver's deamination + ornithine urea cycle safely detoxifies excess amino groups as urea while salvaging the carbohydrate skeleton for respiration or glycogen storage."
+                ),
+                QuizQuestion(
+                    id = "bio_s2_t3_q6",
+                    scenario = "A nurse monitors blood glucose after two volunteers drink 75 g of glucose: Volunteer P peaks at 135 mg/dL at 30 min and drops smoothly back to 90 mg/dL by 2 hours; Volunteer Q spikes to 240 mg/dL and stays above 200 mg/dL even after 3 hours.",
+                    question = "Explain the pancreatic hormone action responsible for Volunteer P's recovery vs Volunteer Q's prolonged spike:",
+                    options = listOf(
+                        "In Volunteer P, high glucose stimulates pancreatic beta cells to secrete INSULIN, signaling liver and muscles to convert glucose into insoluble GLYCOGEN (plus increased cellular respiration); Volunteer Q lacks functional insulin response",
+                        "In Volunteer P, glucagon converts glycogen into glucose",
+                        "In Volunteer Q, ADH converted glucose into urea",
+                        "Volunteer P secreted adrenaline to lower blood glucose"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Insulin restores elevated blood glucose to the ~90 mg/dL norm via glycogenesis and cell uptake; failure causes persistent hyperglycaemia."
+                ),
+                QuizQuestion(
+                    id = "bio_s2_t3_q7",
+                    scenario = "In a UCE Biology discussion, a student writes: 'Passing stool (faeces) from the rectum is a form of excretion just like passing urine and breathing out carbon dioxide.'",
+                    question = "Correct the student's terminology by explaining the physiological boundary between EXCRETION and EGESTION:",
+                    options = listOf(
+                        "Urea is egestion because kidneys connect to the intestine",
+                        "Sweating and breathing out CO₂ are both forms of egestion",
+                        "EXCRETION removes toxic metabolic wastes produced INSIDE body cells (CO₂, urea, excess salts/bile pigments), whereas faeces consist mainly of undigested fibre/cellulose that never entered cells—its removal is EGESTION",
+                        "Both terms mean identical chemical reactions inside mitochondria"
+                    ),
+                    correctIndex = 2,
+                    explanation = "Excretion refers strictly to eliminating by-products of cellular metabolism; undigested food residues expelled from the alimentary canal undergo egestion (defecation)."
                 )
             )
         ),
@@ -671,68 +842,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s3_t1_q1",
-                    scenario = "While pruning a banana plantation in Bushenyi, a farmer's bare hand accidentally touches a sharp thorn and jerks back instantly BEFORE he even feels pain.",
-                    question = "Which exact sequence of neurones carries this protective spinal reflex?",
+                    scenario = "While clearing thorny bush along a banana plantation boundary in Bushenyi, a farmer accidentally grips a sharp acacia spine. Within milliseconds, his biceps snaps his forearm backward out of danger—BEFORE his brain registers sharp pain in the palm.",
+                    question = "Which exact neurone pathway executes this protective spinal reflex, and why is consciousness bypassed initially?",
                     options = listOf(
                         "Effector -> Motor neurone -> Brain -> Sensory neurone -> Receptor",
-                        "Pain receptor in skin -> Sensory neurone -> Relay neurone in spinal cord -> Motor neurone -> Arm biceps muscle",
+                        "Pain receptor in skin -> Sensory neurone -> Relay neurone in spinal cord -> Motor neurone -> Arm biceps muscle (faster path minimizing tissue damage)",
                         "Brain -> Spinal cord -> Sensory neurone -> Muscle",
                         "Adrenal gland -> Bloodstream -> Motor neurone -> Skin"
                     ),
                     correctIndex = 1,
-                    explanation = "Simple spinal reflex arcs bypass conscious brain deliberation for speed: Receptor -> Sensory -> Relay (spinal cord) -> Motor -> Effector."
+                    explanation = "Spinal reflex arcs route impulses across sensory, relay (spinal grey matter), and motor neurones directly to the effector for rapid survival."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t1_q2",
-                    scenario = "A student reading small textbook print looks up to read a signpost 50 metres away across the school compound.",
-                    question = "What changes occur in the student's ciliary muscles, suspensory ligaments, and eye lens to focus on the distant signpost?",
+                    scenario = "A Senior 3 candidate revising small biology textbook notes at 30 cm distance suddenly looks up across the compound to read a signpost 50 metres away, then squints because distant letters look blurry while near print is sharp.",
+                    question = "What lens accommodation should normally occur when shifting from book to signpost, and which defect/lens explains blurry distant vision?",
                     options = listOf(
-                        "Ciliary muscles contract -> ligaments slacken -> lens becomes thicker",
-                        "Ciliary muscles relax -> suspensory ligaments pull taut -> lens becomes thinner and flatter",
-                        "Circular iris muscles contract -> lens turns opaque",
-                        "Optic nerve moves backward"
+                        "Ciliary muscles contract -> lens thickens; correct distance blur with convex lens",
+                        "Ciliary muscles relax -> suspensory ligaments pull taut -> lens becomes thinner and flatter; distant blur indicates myopia (short-sightedness) corrected with concave diverging lenses",
+                        "Circular iris muscles contract -> lens turns opaque; astigmatism",
+                        "Optic nerve retracts backward; hypermetropia"
                     ),
                     correctIndex = 1,
-                    explanation = "Distant parallel rays need less refraction: ciliary muscles relax, tension in suspensory ligaments increases, stretching the lens thinner."
+                    explanation = "Distant rays need less refraction (ciliary relax, ligaments pull taut, lens flattens). In myopia, an elongated eyeball or overly curved lens focuses distant light in front of the retina, fixed by concave lenses."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t1_q3",
-                    scenario = "A potted maize seedling is placed horizontally inside a dark box for 48 hours. Afterwards, its shoot tip bends sharply UPWARD while its primary root bends DOWNWARD.",
-                    question = "How does auxin (IAA) cause opposite bending in the shoot vs the root?",
+                    scenario = "Students place a germinating maize seedling horizontally inside a completely dark sealed box for 48 hours. Upon opening, the shoot tip has curved sharply UPWARD toward the lid while the primary root has bent DOWNWARD.",
+                    question = "How does the single plant hormone auxin (IAA) produce completely opposite bending directions in the shoot and the root?",
                     options = listOf(
-                        "Auxin moves to the upper side of both organs",
-                        "Gravity accumulates auxin on the LOWER side of both: high auxin STIMULATES cell elongation in the shoot (bends up) but INHIBITS cell elongation in the root (bends down)",
-                        "Auxin is destroyed by darkness",
-                        "Roots lack cell walls"
+                        "Auxin accumulates on the upper side of both organs equally",
+                        "Gravity pools auxin on the LOWER side of both organs: high IAA concentration stimulates faster cell elongation in the shoot (upward bend) but inhibits elongation in the sensitive root (downward bend)",
+                        "Darkness destroys auxin in roots only",
+                        "Roots grow down solely because starch drops without hormones"
                     ),
                     correctIndex = 1,
-                    explanation = "Gravity pools IAA along the lower side; shoot cells elongate faster with high auxin (negative geotropism), whereas root cells are inhibited by high auxin (positive geotropism)."
+                    explanation = "Gravity redistributes IAA to the lower side; shoots elongate fastest at higher IAA (negative geotropism), whereas roots are inhibited by that same concentration (positive geotropism)."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t1_q4",
-                    scenario = "While lifting a 10 kg jerrycan of water at a borehole, a learner flexes (bends) his elbow upward toward his shoulder.",
-                    question = "Which muscle state and joint type operate during this upward lift?",
+                    scenario = "At a village borehole in Lira, a boy bends his elbow upward to lift a 10 kg jerrycan onto his shoulder, then later extends his arm straight downward to lower it gently onto a wooden stand.",
+                    question = "How do the antagonistic arm muscles, tendons, and elbow joint coordinate during the upward lift?",
                     options = listOf(
-                        "Biceps contracts while triceps relaxes; hinge joint at the elbow",
-                        "Triceps contracts while biceps relaxes; ball-and-socket joint at the elbow",
-                        "Both biceps and triceps contract equally; fixed joint",
-                        "Ligaments contract to shorten the humerus"
+                        "Biceps contracts while triceps relaxes, pulling the radius upward via inelastic tendons across a hinge joint",
+                        "Triceps contracts while biceps relaxes across a ball-and-socket elbow joint",
+                        "Both biceps and triceps shorten equally across a fixed joint",
+                        "Elastic ligaments contract actively to shorten the humerus"
                     ),
                     correctIndex = 0,
-                    explanation = "Elbow is a hinge joint; flexion is produced when the biceps contracts (pulling the radius via inelastic tendons) while the antagonistic triceps relaxes."
+                    explanation = "Muscle fibers only pull: during flexion at the elbow hinge joint, the biceps contracts as agonist while the triceps relaxes as antagonist."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t1_q5",
-                    scenario = "A runner in Kapchorwa suddenly encounters a stray barking dog on a forest trail. Instantly, her heart races, pupils widen, and blood glucose rises.",
-                    question = "Which hormone triggers this rapid 'fight-or-flight' preparation, and from which gland is it secreted?",
+                    scenario = "Jogging along a forest path in Kapchorwa, an athlete suddenly meets a barking stray dog. Instantly her heart pounds, bronchioles dilate, pupils widen, gut digestion pauses, and blood glucose rises sharply without any conscious choice.",
+                    question = "Which hormone triggers this rapid 'fight-or-flight' mobilization, and which organ converts stored glycogen to supply extra muscle fuel?",
                     options = listOf(
-                        "Insulin from pancreas",
-                        "Adrenaline from the adrenal glands",
-                        "Thyroxine from thyroid gland",
-                        "Oestrogen from ovaries"
+                        "Insulin from pancreas converting glucose into fat",
+                        "Adrenaline from the adrenal glands stimulating liver glycogenolysis into blood glucose",
+                        "Thyroxine from thyroid gland stopping breathing",
+                        "ADH from pituitary gland increasing urine volume"
                     ),
                     correctIndex = 1,
-                    explanation = "Adrenal medulla releases adrenaline into the bloodstream, raising heart rate, dilating bronchioles/pupils, and mobilizing liver glycogen to glucose."
+                    explanation = "Adrenaline prepares muscles for emergency action by boosting cardiac output, oxygen intake, and liver glycogen breakdown into glucose."
+                ),
+                QuizQuestion(
+                    id = "bio_s3_t1_q6",
+                    scenario = "A vegetable farmer in Wakiso sprays an organophosphate pesticide without protective gloves; the chemical blocks acetylcholinesterase, an enzyme that normally breaks down acetylcholine neurotransmitters inside synaptic clefts after each impulse.",
+                    question = "What neuromuscular symptom results when acetylcholine stays trapped inside synapses stimulating muscles continuously?",
+                    options = listOf(
+                        "Complete instant bone melting",
+                        "Uncontrolled continuous muscle spasms, tremors, and respiratory muscle paralysis because post-synaptic receptors keep firing without resetting",
+                        "Immediate lowering of resting heart rate to zero without nerve impulses",
+                        "Synapses permanently turn into cartilage"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Normal synaptic transmission requires rapid enzymatic breakdown of neurotransmitter; blocking it causes sustained over-stimulation and dangerous spasms."
+                ),
+                QuizQuestion(
+                    id = "bio_s3_t1_q7",
+                    scenario = "After spinning rapidly 12 times during a school sports game, a student stops still yet feels the entire field still whirling around him and struggles to walk along a straight white line.",
+                    question = "Which inner-ear structures continue sending motion signals immediately after his body stops spinning?",
+                    options = listOf(
+                        "The eardrum and Eustachian tube",
+                        "Endolymph fluid momentum still sloshing over sensory hair cells in the three semicircular canals",
+                        "The ossicles (hammer, anvil, stirrup) vibrating air",
+                        "The cochlear oval window detecting bass drum sound"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Semicircular canals detect rotational balance; inertia keeps endolymph fluid moving briefly after stopping, giving a temporary sensation of spinning."
                 )
             )
         ),
@@ -778,63 +975,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s3_t2_q1",
-                    scenario = "A tissue-culture laboratory in Kawanda multiplies disease-free banana plantlets from a single high-yielding mother Matooke plant, while a breeder also cross-pollinates two varieties using flowers to breed new hybrids.",
-                    question = "Which type of cell division drives tissue culture cloning vs pollen/ovule gamete formation?",
+                    scenario = "At Kawanda Agricultural Research Institute, scientists multiply thousands of clean banana plantlets from meristem tips of a single elite Matooke plant (2n = 22 chromosomes), while a maize breeder (2n = 20) cross-pollinates tassels and silks to breed drought-tolerant seeds.",
+                    question = "Which chromosome numbers will appear in a cloned Matooke leaf cell, a maize pollen generative nucleus, and a maize triploid endosperm cell respectively?",
                     options = listOf(
-                        "Mitosis for cloning (identical diploid 2n plantlets); Meiosis for gamete formation (varied haploid n cells)",
-                        "Meiosis for cloning; Mitosis for gametes",
-                        "Binary fission for both",
-                        "Mitosis reduces chromosomes by half"
+                        "Matooke leaf 11; maize pollen 20; maize endosperm 20",
+                        "Matooke leaf 22 (mitosis preserves 2n); maize pollen 10 (meiosis produces n); maize endosperm 30 (3n double fertilization)",
+                        "Matooke leaf 44; maize pollen 10; maize endosperm 10",
+                        "Matooke leaf 22; maize pollen 20; maize endosperm 30"
                     ),
-                    correctIndex = 0,
-                    explanation = "Cloning and vegetative growth rely on mitosis (genetically identical 2n clones), whereas sexual reproduction uses meiosis for genetic variation."
+                    correctIndex = 1,
+                    explanation = "Mitosis yields genetically identical diploid (2n) daughter cells for tissue culture; meiosis halves to haploid gametes (n = 10); double fertilization creates a 3n endosperm (30)."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t2_q2",
-                    scenario = "During a field walk around a school garden in Lira, learners examine maize tassels (dangling anthers, feathery stigmas, no scent) alongside bright red Hibiscus flowers (sticky pollen, nectar guides).",
-                    question = "How are maize flowers vs Hibiscus flowers adapted for their respective pollination agents?",
+                    scenario = "During a field walk around a school farm in Lira, learners log floral data: Plant X carries small green petals, zero nectar/scent, long dangling anthers, and feathery external stigmas; Plant Y has huge scarlet petals, basal nectaries, and sticky spiked pollen deep inside.",
+                    question = "Which pollination vectors and pollen quantities match Plant X and Plant Y?",
                     options = listOf(
-                        "Maize is wind-pollinated (light pollen easily blown, feathery stigmas trap airborne grains); Hibiscus is insect-pollinated (bright petals & nectar attract bees/butterflies)",
-                        "Maize is insect-pollinated; Hibiscus is water-pollinated",
-                        "Both depend strictly on nocturnal bats",
-                        "Feathery stigmas on maize produce sweet honey"
+                        "Plant X is insect-pollinated with tiny pollen output; Plant Y is wind-pollinated",
+                        "Plant X is wind-pollinated (producing massive lightweight pollen clouds easily snagged by feathery stigmas); Plant Y is insect-pollinated (bright petals & nectar guide bees efficiently with less pollen needed)",
+                        "Both require bats at midnight",
+                        "Feathery stigmas on Plant X secrete sweet honey for butterflies"
                     ),
-                    correctIndex = 0,
-                    explanation = "Grasses/maize produce abundant light pollen and feathery external stigmas for wind; Hibiscus invests energy in colour, scent, and nectar to attract insects."
+                    correctIndex = 1,
+                    explanation = "Wind pollination (e.g., maize/grasses) wastes much pollen so plants make huge light clouds; insect-pollinated flowers (e.g., Hibiscus) invest in colour/nectar for targeted bee delivery."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t2_q3",
-                    scenario = "In a 28-day menstrual cycle chart analyzed by an S3 class, a sharp spike in Luteinizing Hormone (LH) appears on Day 13–14, followed by rising Progesterone from Days 15–25.",
-                    question = "What key events do the LH spike and subsequent Progesterone rise accomplish?",
+                    scenario = "In a 28-day menstrual cycle hormone graph, FSH rises during Days 3–10, Oestrogen peaks on Day 12 triggering a sharp LH spike on Day 13–14, followed by rising Progesterone from Days 15–25—which suddenly stays high past Day 28 if fertilization occurred.",
+                    question = "What specific roles do the Day 14 LH surge and sustained post-Day 28 Progesterone play?",
                     options = listOf(
-                        "LH triggers ovulation (egg release); Progesterone maintains the thick blood-rich uterine lining for potential implantation",
-                        "LH triggers menstruation; Progesterone destroys the placenta",
-                        "LH lowers blood glucose; Progesterone digests the egg",
-                        "Both stop blood clotting"
+                        "LH sheds the uterine lining; Progesterone triggers immediate menstruation",
+                        "The LH surge triggers ovulation of the mature egg; sustained Progesterone (corpus luteum -> placenta) maintains the thick vascular endometrium and inhibits FSH/LH so no new egg matures",
+                        "LH raises stomach pH; Progesterone digests the zygote",
+                        "Both trigger milk ejection in newborns immediately"
                     ),
-                    correctIndex = 0,
-                    explanation = "LH surge induces ovulation around Day 14; the remaining follicle becomes the corpus luteum secreting progesterone to sustain the endometrium."
+                    correctIndex = 1,
+                    explanation = "LH causes ovulation on ~Day 14 and forms the corpus luteum; sustained progesterone preserves the nutrient-rich uterine lining throughout pregnancy."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t2_q4",
-                    scenario = "An expectant mother at an antenatal clinic asks how her unborn baby gets oxygen and food without her high-pressure blood bursting the baby's delicate capillaries.",
-                    question = "How does the placenta solve this physiological challenge?",
+                    scenario = "At an antenatal clinic in Mbarara, a mother with Blood Group O asks why her baby (Blood Group A) does not suffer fatal blood-clumping before birth, and why nurses warn her strictly against alcohol and smoking during pregnancy.",
+                    question = "How does the placenta handle maternal-fetal blood separation while still creating vulnerability to alcohol?",
                     options = listOf(
-                        "Maternal and fetal blood remain separated by thin villus membranes across which O₂, glucose, and CO₂ diffuse safely without mixing blood directly",
-                        "The baby breathes air through the umbilical cord",
-                        "The mother's heart pumps directly into the fetal aorta",
-                        "Amniotic fluid carries red blood cells into the baby's mouth"
+                        "Maternal red blood cells pump directly down the umbilical vein",
+                        "Thin villus membranes keep maternal and fetal bloodstreams separate (preventing agglutination and pressure damage) while letting small dissolved O₂, glucose, AND harmful small toxins like alcohol diffuse across",
+                        "The baby breathes air through the amniotic sac",
+                        "Amniotic fluid blocks all nutrients and toxins completely"
                     ),
-                    correctIndex = 0,
-                    explanation = "Placental villi create a large, thin diffusion barrier—keeping maternal high blood pressure and differing blood groups separate while transferring nutrients and gases."
+                    correctIndex = 1,
+                    explanation = "Placental capillaries never fuse directly—protecting fetal pressure and differing blood groups—yet small soluble molecules like ethanol, nicotine, and some viruses cross easily."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t2_q5",
-                    scenario = "At a youth health seminar, teenagers compare contraceptive options: oral contraceptive pills, IUDs, and latex condoms.",
-                    question = "Which method provides dual protection against BOTH unintended pregnancy AND sexually transmitted infections like HIV?",
-                    options = listOf("Oral contraceptive pill", "Copper IUD", "Consistent correct use of condoms", "Calendar rhythm counting"),
-                    correctIndex = 2,
-                    explanation = "Only barrier methods (male/female condoms) physically prevent exchange of infected bodily fluids as well as sperm."
+                    scenario = "During a youth reproductive-health forum in Jinja, a peer educator explains four contraceptive methods: combined hormonal pills, copper IUD, latex condoms, and permanent vasectomy.",
+                    question = "Which method prevents ovulation via hormone feedback vs which ONLY protects against BOTH unintended pregnancy and HIV/STIs?",
+                    options = listOf(
+                        "IUD stops ovulation; pills block HIV",
+                        "Hormonal pills inhibit pituitary FSH/LH to prevent ovulation; consistent correct condom use uniquely provides dual barrier protection against pregnancy and HIV/STIs",
+                        "Condoms alter FSH; vasectomy blocks chlamydia",
+                        "Calendar counting prevents HIV transmission"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Combined oestrogen/progesterone pills suppress FSH/LH preventing ovulation, while physical latex barriers uniquely stop exchange of HIV and STI fluids."
+                ),
+                QuizQuestion(
+                    id = "bio_s3_t2_q6",
+                    scenario = "After a bee deposits pollen onto a bean flower stigma, a pollen tube grows down the style into the ovule carrying two male haploid nuclei while the fertilized flower later develops into an edible green bean pod.",
+                    question = "How does double fertilization form the embryo and food store, and which floral parts become the bean seed vs pod?",
+                    options = listOf(
+                        "Both male nuclei fuse with the egg; petals become the pod",
+                        "One male nucleus fuses with the egg (diploid zygote -> embryo) and the second fuses with two polar nuclei (triploid endosperm); each ovule becomes a seed while the swollen ovary wall becomes the fruit pod",
+                        "Pollen tubes grow upward out of anthers; sepals become seeds",
+                        "One male nucleus forms roots directly without fertilization"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Flowering plant double fertilization yields a 2n embryo and 3n endosperm inside the maturing ovule (seed), enclosed by the developing ovary wall (fruit/pod)."
+                ),
+                QuizQuestion(
+                    id = "bio_s3_t2_q7",
+                    scenario = "A Senior 3 Biology learner draws a Venn diagram comparing Meiosis and Mitosis before UCE exams, listing number of divisions, daughter chromosome number, genetic variation, and chiasmata/crossing-over.",
+                    question = "Which single combination accurately summarizes Meiosis compared to Mitosis?",
+                    options = listOf(
+                        "1 division, 2 identical 2n cells, crossing-over occurs in anaphase",
+                        "2 sequential divisions yielding 4 genetically varied haploid (n) gametes after crossing-over in Prophase I and independent assortment in Metaphase I",
+                        "2 divisions producing 4 identical diploid skin cells",
+                        "1 division halving DNA without spindle fibres"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Meiosis executes two divisions (reductional Meiosis I + equational Meiosis II) creating 4 unique haploid gametes with recombination variation."
                 )
             )
         ),
@@ -880,63 +1108,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s3_t3_q1",
-                    scenario = "A young couple in Jinja undergoes genetic counselling before marriage. Both discover they are healthy carriers of the sickle-cell trait (genotype HbᴬHbˢ).",
-                    question = "What is the percentage probability that their first child will inherit full sickle-cell anaemia (HbˢHbˢ)?",
-                    options = listOf("0%", "25% (1 in 4)", "50% (1 in 2)", "75% (3 in 4)"),
+                    scenario = "At a pre-marital clinic in Jinja, a couple undergoes sickle-cell genotype screening. Both partners feel completely healthy and even note they rarely suffer severe malaria compared to neighbors, yet lab electrophoresis reveals both carry genotype HbᴬHbˢ.",
+                    question = "What percentage chance exists that their first child will inherit full sickle-cell anaemia (HbˢHbˢ), and why has the Hbˢ allele stayed common around Lake Victoria?",
+                    options = listOf(
+                        "0%; because Hbˢ always kills embryos",
+                        "25% (1 in 4) chance of HbˢHbˢ; carriers (HbᴬHbˢ, 50%) have selective survival advantage against severe Plasmodium falciparum malaria",
+                        "50% chance of HbˢHbˢ; mosquitoes inject Hbˢ alleles",
+                        "75% chance of HbˢHbˢ; Hbˢ is dominant over Hbᴬ"
+                    ),
                     correctIndex = 1,
-                    explanation = "Crossing HbᴬHbˢ × HbᴬHbˢ yields 1 HbᴬHbᴬ (25% normal) : 2 HbᴬHbˢ (50% trait carriers) : 1 HbˢHbˢ (25% sickle-cell anaemia)."
+                    explanation = "Crossing HbᴬHbˢ × HbᴬHbˢ gives 1 HbᴬHbᴬ : 2 HbᴬHbˢ : 1 HbˢHbˢ (25% anaemia). Heterozygote carriers gain partial malaria resistance, preserving Hbˢ via natural selection."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t3_q2",
-                    scenario = "At a maternity ward in Mbarara, a mother with Blood Group A and a father with Blood Group B give birth to a healthy baby whose blood tests as Group O.",
-                    question = "Is this genetically possible, and what MUST the parents' genotypes be?",
+                    scenario = "At Mbarara Regional Referral Hospital, a mother (Blood Group A) and father (Blood Group B) welcome a baby boy whose blood groups as Type O. Alarmed, the father suspects a maternity-ward baby swap until the Biology teacher draws a genetic cross.",
+                    question = "Can two parents of Groups A and B genuinely have a Group O child, and what exact probabilities govern their future children?",
                     options = listOf(
-                        "Impossible; Group A and B can only produce AB",
-                        "Yes, completely possible if BOTH parents are heterozygous (Iᴬi and Iᴮi), giving a 25% chance of ii (Group O)",
-                        "Possible only if the mother is IᴬIᴬ",
-                        "Impossible unless a blood transfusion occurred"
+                        "Impossible; Group A and B only ever produce AB children",
+                        "Completely possible if both parents are heterozygous (Iᴬi × Iᴮi)—yielding 25% AB (IᴬIᴮ), 25% A (Iᴬi), 25% B (Iᴮi), and 25% O (ii)",
+                        "Possible only if the mother is homozygous IᴬIᴬ",
+                        "Possible only through a maternal blood transfusion"
                     ),
                     correctIndex = 1,
-                    explanation = "Because allele i is recessive, heterozygous parents Iᴬi (Group A) and Iᴮi (Group B) each carry an i allele and can produce an ii (Group O) child."
+                    explanation = "Because i is recessive to both codominant alleles Iᴬ and Iᴮ, heterozygous Iᴬi × Iᴮi parents have an equal 25% chance of producing each of all four ABO blood groups."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t3_q3",
-                    scenario = "A couple has normal blood clotting, though the mother's father had haemophilia (making the mother a carrier XᴴXʰ and the father normal XᴴY).",
-                    question = "What is the probability that a SON born to this couple will have haemophilia (XʰY)?",
+                    scenario = "A couple exhibits completely normal blood clotting, yet the mother's father suffered from X-linked recessive haemophilia (XʰY) while the father has no family history of bleeding (XᴴY). They already have one healthy daughter.",
+                    question = "What must the mother's genotype be, and what is the probability that their NEXT child will be a haemophiliac boy?",
                     options = listOf(
-                        "0% of sons",
-                        "50% of sons (25% of all children)",
-                        "100% of sons",
-                        "50% of daughters will bleed severely"
+                        "Mother XᴴXᴴ; 0% chance",
+                        "Mother is an obligate carrier (XᴴXʰ); 50% of all sons (25% of all pregnancies) inherit XʰY and suffer haemophilia",
+                        "Mother XʰXʰ; 100% of children bleed",
+                        "Father passes Xʰ on his Y chromosome to 50% of daughters"
                     ),
                     correctIndex = 1,
-                    explanation = "A son receives Y from father and either Xᴴ or Xʰ (50% chance) from mother, so half of sons inherit XʰY (haemophilia)."
+                    explanation = "An affected father passes his single Xʰ to every daughter (making her carrier XᴴXʰ). With normal father XᴴY, offspring are 25% XᴴXᴴ, 25% XᴴXʰ, 25% XᴴY, 25% XʰY (half of sons)."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t3_q4",
-                    scenario = "A patient in Soroti stops taking prescribed amoxicillin after 2 days as soon as his cough improves. Three weeks later, the infection returns and amoxicillin no longer works.",
-                    question = "Which evolutionary mechanism explains why the medicine failed the second time?",
+                    scenario = "A patient in Soroti diagnosed with bacterial pneumonia stops taking prescribed amoxicillin after 48 hours as soon as his fever drops. Three weeks later, severe pneumonia relapses and standard amoxicillin fails completely.",
+                    question = "Which Darwinian sequence explains how incomplete antibiotic dosing bred drug-resistant bacteria?",
                     options = listOf(
-                        "The bacteria intentionally learned to dislike medicine",
-                        "Stopping early allowed mutant bacteria with higher natural tolerance to survive, reproduce, and replace the population by natural selection",
-                        "The patient's white blood cells turned into bacteria",
-                        "Amoxicillin mutated into sugar"
+                        "Antibiotics mutated the patient's lung cells into bacteria",
+                        "Variation existed (some mutant bacteria carried slight resistance); stopping early killed weak strains while allowing resistant mutants to survive, multiply, and pass resistance genes onward",
+                        "Bacteria intentionally decided to block amoxicillin molecules after sensing pills",
+                        "White blood cells stopped recognizing all oxygen"
                     ),
                     correctIndex = 1,
-                    explanation = "Incomplete treatment eliminates susceptible strains while positively selecting resistant mutants that pass resistance alleles to offspring."
+                    explanation = "Natural selection acts on pre-existing mutant variation: partial dosing removes susceptible bacteria and frees nutrients/space for resistant strains to dominate."
                 ),
                 QuizQuestion(
                     id = "bio_s3_t3_q5",
-                    scenario = "In a UCE survey of S3 learners across Uganda, learners plot a bar chart of ABO blood groups vs a smooth bell-shaped histogram of learners' heights.",
-                    question = "Why do the two traits produce completely different graph shapes?",
+                    scenario = "A Ugandan crop geneticist at Namulonge crosses two tall heterozygous F₁ bean plants (Tt × Tt, where T = tall dominant, t = dwarf recessive) and harvests exactly 800 F₂ offspring pods in an experimental plot.",
+                    question = "Approximately how many tall plants and dwarf plants should the geneticist expect among the 800 F₂ beans?",
                     options = listOf(
-                        "Blood group is discontinuous variation (single gene, distinct categories); height is continuous variation (many polygenes + nutrition/environment)",
-                        "Height is controlled by one allele only",
-                        "Blood group changes daily with diet",
-                        "Both are caused solely by rainfall"
+                        "400 tall : 400 dwarf",
+                        "600 tall (TT or Tt) : 200 dwarf (tt), matching the 3:1 Mendelian F₂ phenotypic ratio",
+                        "700 tall : 100 dwarf",
+                        "800 tall : 0 dwarf"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Tt × Tt gives 1 TT : 2 Tt : 1 tt = 3/4 tall (0.75 × 800 = 600) and 1/4 dwarf (0.25 × 800 = 200)."
+                ),
+                QuizQuestion(
+                    id = "bio_s3_t3_q6",
+                    scenario = "Senior 3 learners survey two traits across 200 students: Trait 1 (ABO blood groups A, B, AB, O) forms four separate bars with no intermediate values; Trait 2 (student height from 142 cm to 186 cm) forms a smooth bell-shaped histogram.",
+                    question = "What genetic and environmental differences produce these contrasting graph shapes?",
+                    options = listOf(
+                        "ABO blood group shows discontinuous variation (single gene locus, unaffected by diet); height shows continuous variation (polygenic + nutrition/health)",
+                        "Height is controlled by one dominant allele; blood group changes with exercise",
+                        "Both are governed purely by rainfall",
+                        "Blood group is polygenic; height is non-heritable"
                     ),
                     correctIndex = 0,
-                    explanation = "Discontinuous traits fall into discrete non-overlapping classes controlled by 1–2 genes; continuous traits show smooth intermediate ranges shaped by multiple genes and environment."
+                    explanation = "Discrete traits like ABO blood group depend on one gene with distinct phenotypes; continuous traits like height reflect many additive polygenes plus nutrition."
+                ),
+                QuizQuestion(
+                    id = "bio_s3_t3_q7",
+                    scenario = "Dairy farmers in Mbarara cross heat- and tick-tolerant indigenous Ankole long-horned cattle with high-milk-yielding European Friesian cows, selecting only top-producing healthy crossbred heifers over generations.",
+                    question = "How does this selective breeding resemble yet differ from Darwinian natural selection?",
+                    options = listOf(
+                        "Both invent brand-new chromosomes in one hour without reproduction",
+                        "Both select individuals with desirable traits to breed, but artificial selection relies on human farmer choice for milk/resilience rather than wild predator/climate survival alone",
+                        "Natural selection happens faster inside laboratories only",
+                        "Artificial selection eliminates all genetic inheritance"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Both processes shift population allele frequencies across generations via differential reproduction, directed by nature vs human breeding goals."
                 )
             )
         ),
@@ -984,58 +1243,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s4_t1_q1",
-                    scenario = "Ecology students in Entebbe estimate grasshoppers in a school pasture using mark-release-recapture. On Day 1 they mark 60 grasshoppers with harmless white paint dots and release them. On Day 2 they catch 45 grasshoppers, 9 of which have white dots.",
-                    question = "Using the Lincoln Index, what is the estimated grasshopper population in the pasture?",
-                    options = listOf("270", "300", "405", "540"),
+                    scenario = "Ecology learners in Entebbe estimate grasshoppers in a fenced pasture using capture-recapture. On Day 1 they mark 60 grasshoppers with small white paint dots and release them; on Day 2 they catch 45 grasshoppers, 9 bearing white dots. Heavy overnight rain actually washed paint off 3 marked grasshoppers before Day 2.",
+                    question = "What Lincoln Index estimate N do their raw counts give, and how did the washed-off paint bias that estimate?",
+                    options = listOf(
+                        "N = 270; washed-off paint made N look too small",
+                        "N = 300 grasshoppers ((60 × 45) / 9); because fewer marked individuals were counted in m, N was OVERESTIMATED above the true population",
+                        "N = 540; rain created new grasshoppers",
+                        "N = 405; washed-off paint does not affect m"
+                    ),
                     correctIndex = 1,
-                    explanation = "N = (n₁ × n₂) / m = (60 × 45) / 9 = 2,700 / 9 = 300 grasshoppers."
+                    explanation = "N = (60 × 45) / 9 = 300. If 3 tags washed off (true m would be 12 -> true N = 225), shrinking denominator m artificially inflates the population estimate."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t1_q2",
-                    scenario = "In a Kidepo Valley savanna food chain: Grass (200,000 kJ) -> Kob antelope -> Lion. Only 10% of energy transfers successfully from one trophic level to the next.",
-                    question = "How much energy reaches the Lion level, and why are food chains with 7 or 8 consumers impossible?",
+                    scenario = "In a Kidepo Valley savanna ecosystem, grass captures 200,000 kJ/m²/yr of solar energy as net primary production, supporting Kob antelopes and apex Lions with ~10% energy transfer between trophic levels.",
+                    question = "How much energy reaches the Lion trophic level, and what happens to the ~90% lost at each step (explaining why 8-link food chains cannot exist)?",
                     options = listOf(
                         "20,000 kJ; lions eat grass directly",
-                        "2,000 kJ; ~90% is lost at each step via respiration heat, waste, and uneaten parts, leaving too little energy past 4–5 levels",
-                        "200 kJ; energy increases going up",
-                        "2,000 kJ; decomposers destroy sunlight"
+                        "2,000 kJ/m²/yr; ~90% dissipates at every step via cellular respiration heat, indigestible faeces, urine, and uneaten bones/roots, starving higher links",
+                        "200 kJ; energy multiplies upward",
+                        "2,000 kJ; decomposers destroy solar radiation"
                     ),
                     correctIndex = 1,
-                    explanation = "200,000 -> 20,000 (Kob) -> 2,000 kJ (Lion). Rapid ~90% respiratory/waste energy loss restricts food chains to 4–5 levels."
+                    explanation = "200,000 (Grass) -> 20,000 (Kob) -> 2,000 kJ (Lion). Huge respiratory heat and excretory losses make pyramids of energy upright and limit chains to 4–5 levels."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t1_q3",
-                    scenario = "An industrial tannery discharges untreated organic waste into a slow river near Jinja. Sampling 200 m downstream shows bacteria booming, Biological Oxygen Demand (BOD) soaring, and dissolved O₂ dropping near zero.",
-                    question = "Which aquatic organisms disappear first just downstream of the pipe, and how do dissolved oxygen levels recover 5 km downstream?",
+                    scenario = "An agro-processing factory near Jinja leaks untreated organic effluent into a slow stream. Monitoring shows at 200 m downstream: bacteria count and BOD spike, dissolved O₂ plunges near zero, and ammonia peaks; by 5 km downstream, nitrates peak, green algae bloom, and dissolved O₂ climbs back to normal.",
+                    question = "Which organisms survive at 200 m vs disappearing, and what drives the oxygen recovery 5 km downstream?",
                     options = listOf(
-                        "Sensitive fish and mayfly larvae die from suffocation; further downstream, waste dilutes/finishes decaying and aquatic algae photosynthesis plus water aeration restore O₂",
-                        "Bacteria die immediately; O₂ reaches 100% at the pipe",
-                        "Papyrus roots consume all O₂",
-                        "Bloodworms suffocate while trout thrive in zero oxygen"
+                        "Nile perch thrive at 200 m; O₂ rises because bacteria stop existing",
+                        "Clean-water fish & mayfly nymphs suffocate at 200 m while red bloodworms/rat-tailed maggots survive; 5 km downstream organic waste finishes decaying so algal photosynthesis (fed by nitrates) and surface re-aeration restore O₂",
+                        "Papyrus roots consume 100% of river oxygen",
+                        "Water boils at 200 m releasing pure oxygen"
                     ),
-                    correctIndex = 0,
-                    explanation = "High BOD depletes dissolved O₂ killing clean-water fish/invertebrates; once organic matter is mineralized downstream, photosynthesis and surface re-aeration restore oxygen."
+                    correctIndex = 1,
+                    explanation = "High BOD from aerobic decomposers strips O₂ near the outfall; downstream mineralization yields nitrates feeding photosynthetic algae alongside atmospheric re-aeration."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t1_q4",
-                    scenario = "On a 50 m × 20 m (1,000 m²) pasture in Mbarara, learners toss a 0.5 m × 0.5 m (0.25 m²) quadrat randomly 10 times and count a total of 35 invasive tick-berry weeds.",
-                    question = "What is the estimated total number of weeds across the entire 1,000 m² pasture?",
-                    options = listOf("3,500", "14,000", "7,000", "350"),
+                    scenario = "On a 50 m × 20 m (1,000 m²) grazing paddock in Mbarara, learners throw a 0.5 m × 0.5 m square quadrat 10 times randomly—NOT selectively on dense patches—counting 4, 2, 5, 3, 6, 1, 4, 3, 5, and 2 invasive tick-berry weeds (total 35 weeds).",
+                    question = "What is the mean weed density per m² and the estimated total weed population across the entire 1,000 m² paddock?",
+                    options = listOf(
+                        "Mean 3.5 weeds/m²; total 3,500 weeds",
+                        "Mean 14.0 weeds/m² (35 / 2.5 m²); estimated total 14,000 weeds across 1,000 m²",
+                        "Mean 7.0 weeds/m²; total 7,000 weeds",
+                        "Mean 0.35 weeds/m²; total 350 weeds"
+                    ),
                     correctIndex = 1,
-                    explanation = "Total sampled area = 10 × 0.25 = 2.5 m². Mean density = 35 / 2.5 = 14 weeds/m². Total in 1,000 m² = 14 × 1,000 = 14,000 weeds."
+                    explanation = "Area of 10 quadrats = 10 × (0.5 × 0.5) = 2.5 m². Density = 35 / 2.5 = 14 weeds/m². Total = 14 × 1,000 = 14,000 weeds."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t1_q5",
-                    scenario = "A community near Kampala proposes draining a natural papyrus wetland to build an unpaved parking yard, arguing papyrus 'just wastes land'.",
-                    question = "Which critical ecological services would destroying the papyrus wetland eliminate?",
+                    scenario = "A Kampala suburb council proposes filling a natural Nakivubo-style papyrus wetland with murram soil to construct an open lorry park, arguing that 'papyrus is idle unproductive bush.'",
+                    question = "Which vital ecological and economic services would infilling the papyrus wetland destroy?",
                     options = listOf(
-                        "Natural flood-water storage, trapping of silt/heavy metals/sewage before entering Lake Victoria, and fish breeding nurseries",
-                        "Salt production and volcanic eruptions",
-                        "Solar eclipse formation",
-                        "Nitrogen gas elimination from the atmosphere"
+                        "Natural flood-sponge storage, heavy-metal/nitrate bio-filtration protecting Lake Victoria drinking water intakes, and fish/bird breeding nurseries",
+                        "Underground crude oil generation and desert formation",
+                        "Atmospheric nitrogen elimination",
+                        "Glacier accumulation on Kampala hills"
                     ),
                     correctIndex = 0,
-                    explanation = "Papyrus wetlands act as vital bio-filters, flood buffers, and biodiversity nurseries protecting Lake Victoria water quality."
+                    explanation = "Papyrus wetlands absorb stormwater surges, trap urban pollutants and sewage nitrates, and shelter native fish/biodiversity."
+                ),
+                QuizQuestion(
+                    id = "bio_s4_t1_q6",
+                    scenario = "Dense mats of invasive water hyacinth block landing sites along Lake Victoria, trapping fishing canoes, shutting out sunlight from submerged water plants, and collapsing dissolved oxygen beneath the mats.",
+                    question = "Which integrated biological and mechanical management plan controls water hyacinth without poisoning native Nile tilapia?",
+                    options = listOf(
+                        "Pouring concentrated diesel and copper sulfate across the whole bay",
+                        "Combining mechanical harvesting (turning harvested hyacinth into organic compost/briquettes) with host-specific biological control weevils (Neochetina)",
+                        "Dumping raw sewage onto the mats to sink them",
+                        "Draining Lake Victoria by 10 metres"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Host-specific Neochetina weevils weaken hyacinth growth sustainably alongside physical harvesting, avoiding toxic herbicides that kill fish."
+                ),
+                QuizQuestion(
+                    id = "bio_s4_t1_q7",
+                    scenario = "Smallholder farmers in Kabale intercrop climbing beans with maize without synthetic nitrogen fertilizer, yet soil tests show root-zone nitrate levels remain high—while an adjacent waterlogged swamp loses soil nitrates into N₂ gas.",
+                    question = "Which two contrasting soil bacteria explain nitrate enrichment in bean roots vs nitrate loss in the airless swamp?",
+                    options = listOf(
+                        "Anaerobic yeast adds nitrates; Rhizobium destroys them",
+                        "Symbiotic Rhizobium bacteria in bean root nodules fix N₂ gas into nitrates, whereas anaerobic denitrifying bacteria in waterlogged soil convert nitrates back to atmospheric N₂",
+                        "Fungi photosynthesize nitrogen directly from sunlight",
+                        "Earthworms convert phosphorus into nitrogen gas"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Aerobic Rhizobium fix nitrogen inside legume nodules, while waterlogged anoxic soils favor denitrifying bacteria that deplete usable soil nitrates."
                 )
             )
         ),
@@ -1082,68 +1377,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s4_t2_q1",
-                    scenario = "A mother in Masaka brings her newborn for UNEPI BCG and Polio vaccines while exclusively breastfeeding the infant on colostrum and breastmilk.",
-                    question = "What types of immunity do breastmilk antibodies vs the Measles/Polio vaccine provide?",
+                    scenario = "A mother in Masaka exclusively feeds her newborn on colostrum and breastmilk while faithfully taking her infant for UNEPI Measles-Rubella and Polio vaccines (including booster doses). A blood graph shows antibody levels after the booster rising twice as fast and 10× higher than after Dose 1.",
+                    question = "How do breastmilk vs vaccines confer immunity differently, and what explains the dramatic booster response?",
                     options = listOf(
-                        "Breastmilk provides natural PASSIVE immunity (immediate, temporary); vaccination induces artificial ACTIVE immunity (stimulates memory cells for lasting protection)",
-                        "Both provide permanent active immunity",
-                        "Breastmilk destroys memory cells",
-                        "Vaccines inject ready-made white blood cells"
+                        "Breastmilk provides permanent active immunity; vaccines inject maternal red cells",
+                        "Breastmilk gives natural PASSIVE immunity (temporary pre-made IgA antibodies); vaccines trigger artificial ACTIVE immunity producing long-lived memory B-lymphocytes that erupt rapidly on booster exposure",
+                        "Both destroy memory lymphocytes",
+                        "Boosters only neutralize antibiotics"
                     ),
-                    correctIndex = 0,
-                    explanation = "Maternal antibodies in breastmilk give temporary passive protection without baby making memory cells; vaccines train the baby's own lymphocytes for long-term active immunity."
+                    correctIndex = 1,
+                    explanation = "Maternal milk offers temporary passive protection without infant memory cells; vaccines generate antigen-specific memory cells responsible for the fast, huge secondary response."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t2_q2",
-                    scenario = "Following floods in a trading centre, several residents develop sudden painless rice-water diarrhoea and severe dehydration. Vibrio cholerae is diagnosed.",
-                    question = "What is the MOST urgent immediate life-saving treatment alongside antibiotics and sanitation?",
+                    scenario = "After flash floods overwhelm pit latrines in a fishing landing site, 18 residents develop sudden profuse painless 'rice-water' diarrhoea, sunken eyes, and low blood pressure. Lab swabs confirm Vibrio cholerae.",
+                    question = "What immediate life-saving treatment prevents fatal hypovolemic shock, and why does ORS include BOTH glucose and salt?",
                     options = listOf(
-                        "Give dry roasted maize only",
-                        "Administer Oral Rehydration Solution (ORS) or IV fluids immediately to replace lost water and mineral salts",
-                        "Vaccinate against tetanus",
-                        "Withhold all fluids until vomiting stops"
+                        "Withhold all water until vomiting stops",
+                        "Administer Oral Rehydration Solution (ORS) or IV Ringer's immediately—glucose triggers coupled Na⁺ co-transport in intestinal villi, drawing water osmotically back into blood",
+                        "Give tetanus antiserum only",
+                        "Feed dry roasted cassava exclusively"
                     ),
                     correctIndex = 1,
-                    explanation = "Cholera toxin triggers massive osmotic water and electrolyte loss across the gut; rapid ORS/IV rehydration prevents fatal hypovolemic shock."
+                    explanation = "Cholera toxin forces massive intestinal salt/water loss; ORS exploits sodium-glucose cotransporters so water is absorbed rapidly across the gut."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t2_q3",
-                    scenario = "A biotechnology team produces human insulin in large sterile steel fermenters containing genetically engineered E. coli bacteria. Halfway through a batch, the cooling-water jacket pump fails and temperature rises to 55 °C.",
-                    question = "Why does insulin production crash immediately at 55 °C?",
+                    scenario = "Inside a sterile industrial fermenter culturing recombinant E. coli for human insulin, paddles stir oxygen and glucose broth continuously. Halfway through the run, the cooling-water jacket pump fails, pushing broth temperature from 37 °C up to 55 °C, and insulin yield crashes to zero.",
+                    question = "Why does temperature climb inside sealed fermenters, and why did 55 °C halt insulin synthesis?",
                     options = listOf(
-                        "Bacteria convert insulin into glucose",
-                        "High temperature denatures bacterial metabolic enzymes and kills the E. coli culture",
-                        "Oxygen turns liquid at 55 °C",
-                        "DNA ligase speeds up 100×"
+                        "Paddles boil water mechanically; bacteria switch to photosynthesis",
+                        "Bacterial respiration releases metabolic heat; without cooling, 55 °C denatures bacterial enzymes and recombinant synthesis machinery, killing the culture",
+                        "Oxygen liquefies at 55 °C",
+                        "DNA ligase accelerates 100× at 55 °C"
                     ),
                     correctIndex = 1,
-                    explanation = "Bacterial respiration generates heat; without cooling, temperatures above ~45–55 °C denature essential bacterial enzymes and halt synthesis."
+                    explanation = "Dense microbial respiration generates steady heat; cooling jackets keep ~37 °C because temperatures above ~45–55 °C denature enzyme active sites."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t2_q4",
-                    scenario = "Two patients test HIV-positive: Patient A starts daily Antiretroviral Therapy (ART) immediately; Patient B refuses ART for years until CD4 T-helper lymphocyte counts drop critically low and opportunistic TB appears.",
-                    question = "Why does untreated HIV make Patient B vulnerable to opportunistic infections like TB?",
+                    scenario = "Two patients test HIV-positive: Patient A starts daily Antiretroviral Therapy (ART) suppressing viral load to undetectable; Patient B refuses ART for 6 years until CD4 lymphocyte counts drop below 150 cells/µL and disseminated Tuberculosis strikes.",
+                    question = "Which specific immune mechanism explains why untreated HIV opens the door to opportunistic TB?",
                     options = listOf(
-                        "HIV directly turns into Mycobacterium tuberculosis",
-                        "HIV destroys CD4 T-helper lymphocytes that coordinate antibody and cell-mediated immune defences",
-                        "HIV blocks red blood cell haemoglobin",
-                        "ART causes tuberculosis"
+                        "HIV mutates directly into Mycobacterium tuberculosis",
+                        "HIV selectively infects and destroys CD4 T-helper lymphocytes, crippling both antibody activation and cell-mediated macrophage killing of pathogens",
+                        "HIV dissolves all bone marrow erythrocytes immediately",
+                        "ART triggers latent tuberculosis bacteria"
                     ),
                     correctIndex = 1,
-                    explanation = "By infecting and depleting helper T-cells, untreated HIV disables adaptive immunity, allowing normally controlled microbes to cause AIDS-related infections."
+                    explanation = "CD4 T-helper cells orchestrate adaptive immunity; losing them in untreated AIDS leaves the patient defenseless against opportunistic infections."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t2_q5",
-                    scenario = "In a recombinant DNA lab, a student cuts out the human insulin gene with Restriction Enzyme EcoRI, then accidentally cuts the bacterial plasmid with a DIFFERENT enzyme, BamHI.",
-                    question = "Why will the insulin gene fail to join cleanly into the plasmid?",
+                    scenario = "A biotechnology student isolates the human insulin gene using restriction enzyme EcoRI, then accidentally opens the bacterial plasmid ring using a DIFFERENT enzyme, BamHI, before adding DNA ligase.",
+                    question = "Why will the recombinant plasmid fail to assemble cleanly?",
                     options = listOf(
-                        "Different restriction enzymes cut non-matching DNA base overhangs ('sticky ends'), preventing complementary base pairing before ligase seals",
-                        "EcoRI dissolves glass",
-                        "Plasmids contain RNA instead of DNA",
-                        "Ligase only works on plant cells"
+                        "EcoRI dissolves glass flasks",
+                        "Different restriction enzymes cut non-complementary sticky-end base sequences, preventing hydrogen-bond pairing before DNA ligase can seal the backbone",
+                        "Plasmids are single-stranded RNA",
+                        "Ligase functions only inside chloroplast stroma"
                     ),
-                    correctIndex = 0,
-                    explanation = "Using the same restriction enzyme creates complementary sticky ends so hydrogen bonding aligns the gene and plasmid for DNA ligase sealing."
+                    correctIndex = 1,
+                    explanation = "Matching restriction cuts produce complementary overhanging sticky ends so the human gene anneals cleanly into the plasmid vector."
+                ),
+                QuizQuestion(
+                    id = "bio_s4_t2_q6",
+                    scenario = "In a dairy-and-bakery school workshop in Mbarara, learners use Lactobacillus bacteria to thicken warm boiled-and-cooled milk into yoghurt (bongo), while next door bakers mix Saccharomyces yeast into wheat dough which rises double in size.",
+                    question = "Which distinct biochemical fermentation products cause milk thickening in yoghurt vs dough rising in bread?",
+                    options = listOf(
+                        "Yoghurt produces oxygen; bread produces lactic acid",
+                        "Lactobacillus ferments lactose into lactic acid (lowering pH to coagulate milk proteins); Yeast respires sugars anaerobically releasing CO₂ gas bubbles that expand dough (plus trace ethanol baked off)",
+                        "Both rely on photosynthesis",
+                        "Yeast produces methane; Lactobacillus produces starch"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Lactic acid fermentation curdles casein proteins in yoghurt, whereas alcoholic yeast fermentation traps CO₂ gas inside elastic gluten dough."
+                ),
+                QuizQuestion(
+                    id = "bio_s4_t2_q7",
+                    scenario = "In an urban parish where 95% of children received UNEPI Measles vaccinations, an unvaccinated newborn with cancer immunity risk stays protected from outbreaks—until vaccine rumors drop uptake to 55% and severe measles erupts.",
+                    question = "Which epidemiological concept explains why high coverage protects even vulnerable unvaccinated babies, and why dropping to 55% triggered outbreaks?",
+                    options = listOf(
+                        "Passive maternal osmosis",
+                        "Herd immunity—when enough immunized hosts block transmission chains, the pathogen cannot spread easily until susceptible host numbers climb above threshold",
+                        "Antibiotic resistance of measles virus",
+                        "Active vaccination of mosquitoes"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Herd immunity breaks pathogen transmission chains; falling below the herd-immunity threshold (~90–95% for measles) allows rapid epidemic spread."
                 )
             )
         ),
@@ -1190,68 +1511,94 @@ object BiologyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "bio_s4_t3_q1",
-                    scenario = "A student sets up four flasks to verify conditions needed for bean germination: Flask 1 (wet cotton, 25 °C, open air); Flask 2 (dry cotton, 25 °C, open air); Flask 3 (boiled cooled water + oil seal, 25 °C); Flask 4 (wet cotton, 2 °C fridge, open air).",
-                    question = "Which flask(s) germinate after 4 days, and what do Flasks 3 and 4 respectively prove?",
+                    scenario = "A candidate sets up four flasks with viable bean seeds to test germination requirements: Flask 1 (moist cotton, 25 °C, open air); Flask 2 (dry cotton, 25 °C, open air); Flask 3 (boiled cooled water + oil seal on top, 25 °C); Flask 4 (moist cotton, 2 °C refrigerator, open air).",
+                    question = "Which flask germinates successfully, and what specific factors do Flasks 3 and 4 independently prove?",
                     options = listOf(
-                        "Only Flask 1 germinates; Flask 3 proves Oxygen is required and Flask 4 proves Warmth (optimum temperature) is required",
-                        "Flasks 1 and 3 germinate; Flask 4 proves light is required",
-                        "Only Flask 2 germinates; Flask 3 proves oil helps growth",
-                        "All four germinate equally"
+                        "Only Flask 1 germinates; Flask 3 proves dissolved Oxygen is essential for aerobic germination respiration, and Flask 4 proves Warmth is needed for seed enzymes",
+                        "Flasks 1 and 3 germinate; Flask 4 proves light is mandatory",
+                        "Only Flask 2 germinates; Flask 3 proves oil feeds seeds",
+                        "All four flasks germinate identically"
                     ),
                     correctIndex = 0,
-                    explanation = "Germination requires Water (absent in 2), Oxygen (blocked in 3), and Warmth for enzyme activity (too cold in 4); only Flask 1 has all three."
+                    explanation = "Seeds lack chlorophyll so light isn't needed initially, but require Water (missing in 2), Oxygen (blocked in 3), and Warmth (too cold in 4)."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t3_q2",
-                    scenario = "During a UCE Biology practical on catalase enzyme in fresh liver/Irish potato, an examiner asks the candidate to set up a second tube with BOILED potato cubes + hydrogen peroxide.",
-                    question = "What is the scientific purpose of the boiled potato control tube?",
+                    scenario = "In a UCE enzyme practical using fresh Irish potato cubes + hydrogen peroxide (H₂O₂), brisk effervescence produces gas that relights a glowing splint. Tube B contains identical mass of BOILED-then-cooled potato cubes + H₂O₂ and shows zero bubbles.",
+                    question = "What gas was released in Tube A, and why was Tube B essential as an experimental control?",
                     options = listOf(
-                        "To show that once enzymes are denatured by boiling, no O₂ effervescence occurs—proving living enzyme catalysis caused the reaction",
-                        "To create more oxygen bubbles",
-                        "To measure the boiling point of hydrogen peroxide",
-                        "To sterilize the test tube rack"
+                        "CO₂ gas; Tube B proves starch reacts faster when boiled",
+                        "Oxygen gas from catalase breakdown of H₂O₂; Tube B proves living, undenatured enzyme structure—not non-living potato minerals or water—caused catalysis",
+                        "Hydrogen gas; Tube B heats the peroxide",
+                        "Nitrogen gas; Tube B measures glass volume"
                     ),
-                    correctIndex = 0,
-                    explanation = "The boiled control holds identical tissue mass and H₂O₂ without active enzyme, proving catalytic breakdown depends on intact protein enzyme."
+                    correctIndex = 1,
+                    explanation = "Catalase converts H₂O₂ -> H₂O + O₂ (relighting a glowing splint); boiling permanently denatures the protein enzyme, proving biological catalysis."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t3_q3",
-                    scenario = "Inspecting a candidate's drawing of a hibiscus flower longitudinal section, the Biology teacher praises the accurate proportions but deducts 2 marks for presentation.",
-                    question = "Which error violates standard UNEB biological drawing rules?",
+                    scenario = "A UCE Biology candidate examines a fresh Hibiscus flower measuring 2.4 cm wide across its ovary/calyx base and draws a neat longitudinal section whose drawing width measures 9.6 cm—yet loses 2 marks under UNEB drawing rules.",
+                    question = "What is the exact drawing magnification, and which drawing fault would cost those 2 marks?",
                     options = listOf(
-                        "Drawing with a sharp pencil on plain paper",
-                        "Shading the petals heavily with pencil and letting label lines cross each other with arrowheads",
-                        "Writing the title and magnification underneath",
-                        "Drawing single continuous clear outlines"
+                        "Magnification ×0.25; using a sharp HB pencil",
+                        "Magnification ×4.0 (9.6 ÷ 2.4); shading petals artistically, sketchy/broken outlines, or crossing label lines with arrowheads",
+                        "Magnification ×4.0; writing title and magnification underneath",
+                        "Magnification ×2.4; drawing continuous single outlines"
                     ),
                     correctIndex = 1,
-                    explanation = "Biological drawings must NEVER use artistic shading, sketchy hairy lines, or crossing label lines."
+                    explanation = "Magnification = Drawing ÷ Specimen = 9.6 / 2.4 = ×4.0. UNEB forbids pencil shading, hairy/sketchy lines, and crossing/arrowed label lines."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t3_q4",
-                    scenario = "UCE Integrated Scenario: Residents around a brick-making valley in Wakiso dump pit-latrine waste near stagnant clay pits, grow maize on bare steep slopes without terraces, and experience frequent cholera, malaria, and muddy river flooding.",
-                    question = "Which integrated biological action plan addresses ALL THREE problems simultaneously?",
+                    scenario = "UCE Integrated Scenario: Residents around a brick-making valley in Wakiso leave flooded clay pits open, place unlined pit latrines beside a shallow spring, and cultivate maize up bare steep hillsides without contours—suffering simultaneous malaria, cholera, and muddy flooding.",
+                    question = "Which integrated biological action plan breaks ALL THREE cycles simultaneously?",
                     options = listOf(
-                        "Drain/fill stagnant clay pits (halting Anopheles), boil water & cover latrines (halting cholera/houseflies), and plant contour grass/terraces/trees (stopping erosion & silting)",
-                        "Spray pure fertilizer into the river",
-                        "Cut down remaining valley trees to dry the mud",
-                        "Move brick kilns inside the school kitchen"
+                        "Pour excess NPK fertilizer into the flooded clay pits",
+                        "Drain/fill stagnant clay pits (removing Anopheles breeding), seal/relocate latrines + boil/chlorinate water (blocking Vibrio transmission), and build contour grass bunds/agroforestry (halting erosion & silting)",
+                        "Clear the remaining valley trees to dry the mud",
+                        "Distribute antibiotics only without fixing water or pits"
                     ),
-                    correctIndex = 0,
-                    explanation = "Combining vector habitat removal, sanitation/safe water hygiene, and vegetative contour conservation resolves malaria, cholera, and soil erosion together."
+                    correctIndex = 1,
+                    explanation = "Eliminating vector breeding habitats, interrupting faecal-oral water contamination, and anchoring steep soils solves all three linked community hazards."
                 ),
                 QuizQuestion(
                     id = "bio_s4_t3_q5",
-                    scenario = "In a seed-germination experiment comparing soaked maize grains vs boiled maize grains placed over alkaline pyrogallol (absorbs O₂) vs limewater in sealed respirometers.",
-                    question = "Which change occurs ONLY in the flask with living soaked germinating seeds + limewater?",
+                    scenario = "Students place 20 soaked living germinating maize seeds in Respirometer A over a small dish of Potassium Hydroxide (KOH) pellets (which absorb CO₂) attached to a capillary tube with an ink drop; Respirometer B holds 20 boiled dead seeds over KOH.",
+                    question = "Which direction will the ink drop move in Respirometer A vs Respirometer B after 30 minutes at 25 °C?",
                     options = listOf(
-                        "Limewater turns milky as aerobic respiration of stored starch releases CO₂",
-                        "Boiled seeds produce twice as much CO₂",
-                        "Temperature drops below freezing",
-                        "Seeds photosynthesize in darkness"
+                        "Moves away from seeds in A; moves toward seeds in B",
+                        "Moves steadily TOWARD the seeds in A (living seeds consume O₂ while KOH absorbs released CO₂, lowering gas pressure); stays stationary in B",
+                        "Stays stationary in both tubes",
+                        "Both ink drops shoot outward equally"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Because KOH absorbs all respired CO₂, any inward drop movement measures pure aerobic O₂ consumption by living germinating seeds."
+                ),
+                QuizQuestion(
+                    id = "bio_s4_t3_q6",
+                    scenario = "Using a bubble potometer fitted with a freshly cut hibiscus leafy shoot, learners record the air-bubble distance moved in 5 minutes under three conditions: Still dim room = 12 mm; Bright warm sun + electric fan = 44 mm; Clear polythene bag misted inside covering leaves = 4 mm.",
+                    question = "What transpiration rate (mm/min) occurs under bright sun + fan, and why did the misted polythene bag drop the rate to 0.8 mm/min?",
+                    options = listOf(
+                        "8.8 mm/min; trapped humid vapour eliminated the leaf-to-air water-vapour diffusion gradient",
+                        "4.4 mm/min; plastic blocked oxygen uptake",
+                        "220 mm/min; fan pushed water backward out of roots",
+                        "8.8 mm/min; polythene froze stomata closed"
                     ),
                     correctIndex = 0,
-                    explanation = "Living germinating seeds respire aerobically using O₂ and releasing CO₂ (turning limewater milky), whereas boiled seeds have dead/denatured enzymes."
+                    explanation = "44 mm ÷ 5 min = 8.8 mm/min. Wind sweeps humid boundary layers away raising transpiration, whereas trapped humidity in the bag flattens the diffusion gradient."
+                ),
+                QuizQuestion(
+                    id = "bio_s4_t3_q7",
+                    scenario = "During a UCE practical food-test on an unknown mashed seed extract, Tube 1 turns brick-red when heated with Benedict's solution; Tube 2 turns purple/violet with NaOH + 1% CuSO₄ (Biuret); Tube 3 turns deep blue-black with iodine.",
+                    question = "Which exact combination of nutrients is present in the seed extract?",
+                    options = listOf(
+                        "Sucrose, Vitamin C, and lipid only",
+                        "Reducing sugars (Benedict's brick-red), Proteins (Biuret violet), and Starch (iodine blue-black)",
+                        "Protein and cellulose only",
+                        "Starch and fat only"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Brick-red Benedict's precipitate = reducing sugars; Biuret purple = peptide bonds/protein; blue-black iodine = starch."
                 )
             )
         )

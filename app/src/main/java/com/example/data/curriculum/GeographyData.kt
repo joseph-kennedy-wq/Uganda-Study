@@ -47,53 +47,89 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s1_t1_q1",
-                    scenario = "On a 1:50,000 Uganda Survey map extract of Mukono, a Geography student measures a curving rural feeder road using a piece of thread and finds its total map length from the trading centre to a coffee factory is 9.6 cm.",
-                    question = "What is the actual ground distance along that winding road?",
-                    options = listOf("4.8 km", "9.6 km", "19.2 km", "0.48 km"),
+                    scenario = "On a 1:50,000 Uganda Survey topographic map extract of Mukono, a Geography student measures a curving rural feeder road from a trading centre to a coffee hulling factory using a piece of damp thread and reads 9.6 cm against a ruler. Meanwhile, her partner traces a forest reserve spanning 4 full 2 cm × 2 cm grid squares and 6 half-squares.",
+                    question = "What are the actual ground road distance and the approximate forest reserve area respectively?",
+                    options = listOf(
+                        "Road 4.8 km; Forest area 7.0 km²",
+                        "Road 9.6 km; Forest area 10.0 km²",
+                        "Road 19.2 km; Forest area 14.0 km²",
+                        "Road 2.4 km; Forest area 3.5 km²"
+                    ),
                     correctIndex = 0,
-                    explanation = "At 1:50,000, 1 cm = 0.5 km (or 2 cm = 1 km). Therefore 9.6 cm × 0.5 km/cm = 4.8 km."
+                    explanation = "At 1:50,000, 1 cm = 0.5 km, so 9.6 cm × 0.5 km/cm = 4.8 km. Each 2 cm × 2 cm grid square = 1 km², so 4 + (6 × 0.5) = 7.0 km²."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t1_q2",
-                    scenario = "While locating a rural borehole on a map extract, one student writes the grid reference as 184426 by reading the horizontal Northing line first, while her partner reads Easting 42 (6 tenths across) and Northing 18 (4 tenths up).",
-                    question = "Which 6-figure grid reference correctly follows map-reading convention?",
-                    options = listOf("184426", "426184", "421864", "642418"),
+                    scenario = "During a map-reading field exercise in Wakiso, one learner records the 6-figure grid reference of a sub-county borehole as 184426 after reading the horizontal Northing grid line first, whereas her teammate reads Easting 42 (plus 6 tenths east) followed by Northing 18 (plus 4 tenths north).",
+                    question = "Which 6-figure grid reference correctly locates the borehole, and what standard surveying rule justifies it?",
+                    options = listOf(
+                        "184426, because Northings always precede Eastings on Ugandan Survey sheets",
+                        "426184, because map-reading convention always states Eastings ('along the corridor') before Northings ('up the stairs')",
+                        "421864, because tenths are grouped together at the end",
+                        "642418, because coordinates are read from right to left"
+                    ),
                     correctIndex = 1,
-                    explanation = "Always read Eastings first (42 + 6 = 426), followed by Northings (18 + 4 = 184) → 426184."
+                    explanation = "Always quote Eastings first (42 + 6 = 426), followed by Northings (18 + 4 = 184) → 426184."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t1_q3",
-                    scenario = "A Ugandan student watching a live football match played in London (0° GMT) sees kick-off listed as 16:00 GMT, while Uganda operates on East Africa Standard Time (45°E).",
-                    question = "At what local time in Kampala should the student switch on the television for kick-off?",
-                    options = listOf("13:00 EAT", "16:00 EAT", "19:00 EAT", "20:00 EAT"),
-                    correctIndex = 2,
-                    explanation = "45°E is 45° ÷ 15° = 3 hours East of GMT. Using East Gain Add: 16:00 + 3 hours = 19:00 (7:00 PM) EAT."
+                    scenario = "A Ugandan scholar in Kampala (East Africa Standard Time, 45°E, UTC+3) needs to join an international live online debate broadcast from London (0° GMT) at 16:00 GMT, and simultaneously call a cousin studying in Dakar, Senegal (15°W) two hours before the London broadcast starts.",
+                    question = "At what EAT time in Kampala does the London debate air, and what local time is it in Dakar when the London broadcast begins?",
+                    options = listOf(
+                        "13:00 EAT in Kampala; 17:00 in Dakar",
+                        "19:00 EAT in Kampala; 15:00 in Dakar",
+                        "20:00 EAT in Kampala; 14:00 in Dakar",
+                        "16:00 EAT in Kampala; 16:00 in Dakar"
+                    ),
+                    correctIndex = 1,
+                    explanation = "45°E ÷ 15° = +3 hrs (East Gain Add) → 16:00 + 3 = 19:00 EAT. Dakar at 15°W is 1 hr West of GMT (West Lose Subtract) → 16:00 − 1 = 15:00."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t1_q4",
-                    scenario = "Inspecting a 1:50,000 contour map of Kapchorwa, an engineer notices brown contour lines at 1,400 m, 1,420 m, 1,440 m, and 1,460 m packed almost on top of each other on the northern edge of a plateau, while contours to the south are 3 cm apart.",
-                    question = "What landform feature do the tightly packed contours represent?",
+                    scenario = "Examining a 1:50,000 contour map of Kapchorwa (Vertical Interval 20 m), a civil engineer observes brown contours at 1,400 m, 1,420 m, 1,440 m, and 1,460 m packed tightly together along a northern ridge, while across the southern plateau consecutive 20 m contours sit 3 cm apart and V-shaped bends point uphill toward 1,500 m.",
+                    question = "Which paired relief features do the tightly packed northern contours and the uphill-pointing southern V-contours represent?",
                     options = listOf(
-                        "A flat seasonal papyrus swamp",
-                        "A very steep slope or fault escarpment/cliff",
-                        "A broad meandering river floodplain",
-                        "A dry flat desert pan"
+                        "A flat seasonal swamp in the north and a volcanic crater in the south",
+                        "A steep slope/escarpment in the north and a river valley draining downhill in the south",
+                        "A sand dune plateau in the north and an inselberg hilltop in the south",
+                        "A gentle floodplain in the north and a vertical cliff in the south"
                     ),
                     correctIndex = 1,
-                    explanation = "Closely packed contours indicate rapid elevation change over a short horizontal distance—a steep slope or escarpment."
+                    explanation = "Tightly crowded contours signify rapid elevation drop (steep escarpment), wide spacing indicates gentle slope, and V-contours always point upstream/uphill in valleys."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t1_q5",
-                    scenario = "Tourists visiting Kayabwe Equator Monument in Mpigi notice that midday shadows point almost straight beneath their feet on two specific days of the year when the Sun crosses the Equator vertically.",
-                    question = "Which two dates experience this vertical overhead equatorial Sun?",
+                    scenario = "Tourists standing at the Kayabwe Equator Monument (0° latitude) notice vertical midday shadows vanish completely beneath their feet on two specific calendar dates, whereas on 21 June shadows at Kayabwe lean slightly south at midday.",
+                    question = "Which astronomical dates experience the overhead vertical equatorial Sun, and why do June shadows lean southward at Kayabwe?",
                     options = listOf(
-                        "21 June and 22 December",
-                        "21 March and 23 September",
-                        "1 January and 9 October",
-                        "15 February and 15 August"
+                        "21 June and 22 December; Earth stops rotating in June",
+                        "21 March and 23 September (Equinoxes); on 21 June the overhead Sun shifts north to the Tropic of Cancer (23.5°N), casting midday shadows south at 0°",
+                        "1 January and 9 October; Lake Victoria tilts Earth's orbit",
+                        "21 March and 21 June; Tropic of Capricorn sits overhead in June"
                     ),
                     correctIndex = 1,
-                    explanation = "The Vernal (21 March) and Autumnal (23 September) Equinoxes occur when the Sun is directly overhead at 0° Equator."
+                    explanation = "On the Equinoxes (21 March & 23 September) the Sun sits overhead at 0°. On 21 June (Summer Solstice) the Sun is overhead at 23.5°N, casting equatorial shadows southward."
+                ),
+                QuizQuestion(
+                    id = "geo_s1_t1_q6",
+                    scenario = "Using a circular protractor on a 1:50,000 Entebbe map sheet, a scout measures the clockwise angle from Grid North (000°) at Kisubi Primary School (Grid 412510) to a ferry pier situated directly South-West of the school.",
+                    question = "What compass bearing must the scout record for the ferry pier from the school?",
+                    options = listOf("045°", "135°", "225°", "315°"),
+                    correctIndex = 2,
+                    explanation = "Three-figure bearings measure clockwise from North (000°): East = 090°, South = 180°, South-West = 180° + 45° = 225°."
+                ),
+                QuizQuestion(
+                    id = "geo_s1_t1_q7",
+                    scenario = "While studying Earth's movements in S1, learners notice that sunrise occurs ~35 minutes earlier in Moroto (eastern Uganda) than in Kisoro (southwestern Uganda), and that Uganda enjoys roughly 12 hours of daylight every month of the year unlike London or Oslo.",
+                    question = "Which pair of planetary motions explains Moroto's earlier sunrise and Uganda's uniform year-round day length respectively?",
+                    options = listOf(
+                        "Revolution around the Sun causes earlier sunrise; ocean tides cause equal days",
+                        "West-to-East axial rotation makes eastern longitudes meet sunrise first; equatorial location (4°N–1.5°S) on Earth's tilted orbit keeps day and night nearly 12 hours year-round",
+                        "East-to-West rotation makes Kisoro darker; Mt. Rwenzori blocks twilight",
+                        "Leap years cause early sunrises; high altitude creates 12-hour days"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Earth spins West-to-East so Moroto sees dawn before Kisoro, while proximity to 0° Equator avoids extreme summer/winter day-length swings."
                 )
             )
         ),
@@ -140,63 +176,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s1_t2_q1",
-                    scenario = "Geography learners compare rocks collected from Kasese's Rwenzori foothills (ancient folded gneiss and schist flanked by sharp fault scarps) with rocks from Bududa on Mt. Elgon (layered dark basalt, tuff, and volcanic ash surrounding an 8-km summit depression).",
-                    question = "Which geomorphic pair correctly accounts for the formation of Mt. Rwenzori and Mt. Elgon respectively?",
+                    scenario = "Geography learners compare field specimens collected at Kasese near Mt. Rwenzori's base (ancient folded Precambrian gneiss and schist flanked by towering fault scarps and U-shaped glacial valleys) against specimens from Bududa on Mt. Elgon (layered dark basalt, volcanic ash, and an 8-km summit caldera).",
+                    question = "Which endogenic rock-and-landform pairing correctly explains the origin of Mt. Rwenzori versus Mt. Elgon?",
                     options = listOf(
-                        "Both were formed by river deposition",
-                        "Mt. Rwenzori formed by faulting uplift (Block Mountain/Horst), whereas Mt. Elgon formed by volcanic eruption and caldera collapse",
-                        "Mt. Rwenzori is a lava volcano, whereas Mt. Elgon is a downwarped plateau",
-                        "Both are limestone caves"
+                        "Both mountains formed by river silt deposition over downwarped plains",
+                        "Mt. Rwenzori is a non-volcanic Block Mountain (Horst) uplifted between parallel fault zones, whereas Mt. Elgon is an extinct composite volcano built by eruptions and topped by a collapsed caldera",
+                        "Mt. Rwenzori is a basaltic shield volcano, whereas Mt. Elgon is a limestone cave block",
+                        "Both were formed simultaneously by wind abrasion from Lake Turkana"
                     ),
                     correctIndex = 1,
-                    explanation = "Mt. Rwenzori is a fault-uplifted Horst (non-volcanic), while Mt. Elgon is an extinct composite volcano crowned by a huge caldera."
+                    explanation = "Mt. Rwenzori is a fault-uplifted metamorphic Horst block; Mt. Elgon is an extinct volcano crowned by a summit caldera."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t2_q2",
-                    scenario = "Fishermen landing at Entebbe and Bukakata work on wide, shallow shores with dozens of bays and swampy inlets, whereas fishermen near Butiaba look straight up at towering 300-meter rocky escarpments rising abruptly from deep water.",
-                    question = "Why do Lake Victoria and Lake Albert differ so sharply in depth and shoreline shape?",
+                    scenario = "Boat captains operating at Entebbe and Bukakata navigate wide, shallow bays (~40–84 m max depth) edged by indented papyrus shorelines, whereas captains at Butiaba and Kibiro dock beneath towering 300-meter rocky fault escarpments plunging abruptly into deep, elongated Lake Albert.",
+                    question = "Why do Lake Victoria and Lake Albert exhibit such contrasting depths, shoreline geometries, and surrounding relief?",
                     options = listOf(
-                        "Lake Victoria was dug by humans",
-                        "Lake Victoria occupies a gently downwarped saucer basin, whereas Lake Albert sits inside a steep-walled fault graben of the Western Rift Valley",
-                        "Lake Albert was blocked by lava from Mt. Elgon",
-                        "Lake Victoria is an explosion crater"
+                        "Lake Victoria was excavated manually during colonial railway construction",
+                        "Lake Victoria occupies a gently downwarped saucer basin between uplifted rift shoulders, whereas Lake Albert lies inside a steep-walled tectonic graben floor of the Western Rift Valley",
+                        "Lake Albert was blocked by basalt lava flowing from Mt. Elgon",
+                        "Lake Victoria sits inside a volcanic explosion maar crater"
                     ),
                     correctIndex = 1,
-                    explanation = "Downwarping produced shallow, irregular Lake Victoria (~84 m max), while rifting created steep, deep, elongated Lake Albert."
+                    explanation = "Gentle crustal sagging created shallow, irregular Lake Victoria, while deep parallel faulting formed steep-sided, elongated Lake Albert."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t2_q3",
-                    scenario = "Looking at a cross-section of Rivers Katonga and Kafu in Western Uganda, geologists notice swamps sitting in broad middle valleys where water now drains partly east toward Lake Victoria and partly west toward Lakes George/Albert.",
-                    question = "What geological event caused those rivers to reverse direction in ancient Uganda?",
+                    scenario = "Hydrologists studying cross-sections of Rivers Katonga and Kafu in Western Uganda map broad central papyrus swamps acting as drainage divides from which water now flows sluggishly east into Lake Victoria/Kyoga and simultaneously west toward Lakes George and Albert.",
+                    question = "Which major regional tectonic event produced this unusual split river reversal across Uganda?",
                     options = listOf(
-                        "Glacial melting on Mt. Moroto",
-                        "Uplift of the Western Rift Valley shoulders and central crustal downwarping of the Victoria basin",
-                        "Construction of Owen Falls Dam in 1954",
-                        "Wind erosion from the Sahara"
+                        "Rapid melting of glaciers atop Mt. Moroto in Karamoja",
+                        "Uplift of the Western Rift Valley shoulders combined with central crustal downwarping of the Victoria–Kyoga plateau, ponding westward rivers backward",
+                        "Construction of Nalubaale (Owen Falls) Dam at Jinja in 1954",
+                        "Northeast trade wind erosion across Nakasongola"
                     ),
                     correctIndex = 1,
-                    explanation = "Western Rift uplift tilted westward-flowing rivers backward into the newly downwarped Lake Victoria/Kyoga basins."
+                    explanation = "Rising Western Rift margins tilted formerly westward-flowing rivers (Katonga, Kagera, Kafu) backward into the sagging Victoria and Kyoga basins."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t2_q4",
-                    scenario = "During fieldwork in Rubanda and Kabale, students sketch Lake Bunyonyi's steep finger-like inlets and 29 islands—noting nearby dormant Mufumbiro/Virunga cones to the south.",
-                    question = "How did Lake Bunyonyi originate?",
+                    scenario = "During fieldwork in Rubanda and Kabale, S1 students sketch Lake Bunyonyi's winding finger-like drowned inlets and 29 steep islands, noting fertile terraced slopes and nearby dormant Mufumbiro/Virunga volcanic peaks immediately to the south.",
+                    question = "Which specific geomorphic sequence created Lake Bunyonyi's branching coastline and flooded hills?",
                     options = listOf(
-                        "Wind deflation in a desert",
-                        "Volcanic lava flowed across a pre-existing river valley, damming water behind it",
-                        "Downwarping of Precambrian granite",
-                        "Ox-bow cutoff on the Nile"
+                        "Wind deflation hollowing dry desert pans",
+                        "Molten volcanic lava from the Virunga/Mufumbiro range flowed across a river valley, damming drainage water backward into tributary valleys whose hilltops became islands",
+                        "Downwarping of flat central Precambrian granites",
+                        "Meander cutoffs along an old alluvial floodplain"
                     ),
                     correctIndex = 1,
-                    explanation = "Lava flows from the Virunga volcanoes blocked a valley system, drowning tributary valleys to form winding Lake Bunyonyi."
+                    explanation = "Lava-dammed lakes form when volcanic flows block an existing dendritic valley, flooding side valleys while leaving ridge crests exposed as islands."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t2_q5",
-                    scenario = "Tourists standing on the rim of a circular bowl in Queen Elizabeth National Park look down at flat evaporation pans where miners harvest pink-white salt crystals without any inlet or outlet river.",
-                    question = "What type of lake is Lake Katwe?",
-                    options = listOf("Ox-bow lake", "Explosion crater lake (maar)", "Glacial tarn", "Man-made reservoir"),
+                    scenario = "Visitors standing on the steep circular rim of Lake Katwe inside Queen Elizabeth National Park look down upon shimmering evaporation pans where local workers harvest salt crystals despite the lake having neither an inlet river nor an outlet channel.",
+                    question = "How did Lake Katwe's basin form, and why does its water remain heavily saline?",
+                    options = listOf(
+                        "An ox-bow lake cut off by River Semliki fed by sea tides",
+                        "An explosion crater (maar) blasted by violent volcanic gas-steam eruptions, where intense Rift-floor evaporation concentrates dissolved mineral salts with no river outlet",
+                        "A glacial cirque tarn carved by Rwenzori ice sheets",
+                        "A downwarped freshwater basin linked directly to Lake Victoria"
+                    ),
                     correctIndex = 1,
-                    explanation = "Lake Katwe occupies a volcanic explosion crater formed by violent gas-steam eruptions, trapping mineral salts through high evaporation."
+                    explanation = "Lake Katwe is a volcanic explosion crater; closed drainage plus high Rift-valley evaporation steadily concentrates mineral salts."
+                ),
+                QuizQuestion(
+                    id = "geo_s1_t2_q6",
+                    scenario = "Comparing soil productivity and settlement across Uganda, geographers observe dense Arabica coffee and Irish potato farming around Mbale, Bududa, and Kisoro, versus scattered pastoralism over rounded bare granite domes (inselbergs) in Nakasongola and Mubende.",
+                    question = "Which geological difference accounts for the richer highland soils around Mt. Elgon and Kisoro compared to Mubende's inselbergs?",
+                    options = listOf(
+                        "Mt. Elgon and Kisoro sit inside saltwater coastal lagoons",
+                        "Weathered young volcanic basalt and ash around Elgon and Virunga release abundant mineral nutrients and moisture-retaining loams, whereas ancient weathered Precambrian granite shields yield thinner sandy/lateritic plateau soils",
+                        "Mubende experiences constant below-freezing snowfall",
+                        "Granite inselbergs formed only 100 years ago from ash"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Recent volcanic ejecta weathers into fertile mineral-rich soils supporting intensive farming, unlike ancient leached granite plateau shields."
+                ),
+                QuizQuestion(
+                    id = "geo_s1_t2_q7",
+                    scenario = "When planning feeder roads across the Albertine Rift Valley around Fort Portal, Bundibugyo, and Hoima–Butiaba, civil engineers face extreme steep hair-pin escarpments, landslide-prone fault slopes, and sudden altitude drops from 1,400 m plateaus down to 620 m lake shores.",
+                    question = "How do these tectonic rift landforms impact human infrastructure and economic activity in Western Uganda?",
+                    options = listOf(
+                        "They prevent any fishing or oil exploration along Lake Albert",
+                        "Steep fault escarpments raise road construction/maintenance costs and landslide risks, yet create scenic tourism, crater lakes, hot springs (Sempaya), and mineral/petroleum traps inside deep rift sediments",
+                        "Rift scarps keep temperatures colder on Lake Albert than atop Mt. Rwenzori",
+                        "Faulting eliminates all hydropower waterfalls in Western Uganda"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Rifting complicates transport across scarps while rewarding Uganda with Albertine oil traps, geothermal hot springs, fisheries, and dramatic tourism landscapes."
                 )
             )
         ),
@@ -243,63 +310,89 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s1_t3_q1",
-                    scenario = "On a calm, hot sunny afternoon in Entebbe, geography learners observe warm moist air rising rapidly off Lake Victoria, towering dark anvil-shaped cumulonimbus clouds forming by 3:00 PM, followed by heavy rain and thunder.",
-                    question = "Which rainfall formation mechanism did the learners observe?",
+                    scenario = "On a calm, hot sunny afternoon along Entebbe peninsula, learners observe moist air warming rapidly over Lake Victoria and rising vertically into towering dark anvil-shaped cumulonimbus clouds by 3:00 PM, followed by heavy localized downpours and thunder.",
+                    question = "Which specific rainfall formation mechanism occurred, and what atmospheric cooling process triggers the cloud droplets?",
                     options = listOf(
-                        "Relief (orographic) rainfall",
-                        "Convectional rainfall",
-                        "Temperate frontal cyclonic rain",
-                        "Glacial condensation"
+                        "Relief rainfall triggered by mountain barriers blocking ocean winds",
+                        "Convectional rainfall; intense surface solar heating drives warm humid air upward to expand and cool adiabatically to dew point",
+                        "Temperate frontal rain along cold Arctic fronts",
+                        "Glacial condensation over Lake Kyoga"
                     ),
                     correctIndex = 1,
-                    explanation = "Intense surface heating over Lake Victoria causes warm moist air to rise in convection currents, cool, and condense into afternoon thunderstorms."
+                    explanation = "Intense tropical solar heating causes humid lake-breeze air to rise in convection currents, expand, cool adiabatically, and condense into afternoon storms."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t3_q2",
-                    scenario = "A school meteorological club in Gulu constructs a new weather station. One member wants to paint the Stevenson Screen dark green to blend with trees and place it directly beneath a tall mango tree.",
-                    question = "Why does the Geography teacher reject both suggestions?",
+                    scenario = "A school meteorological club in Gulu constructs a new weather station. One member suggests painting the wooden Stevenson Screen dark green to match surrounding hedges, placing it beneath a leafy mango tree, and sinking the rain gauge rim flush at ground level.",
+                    question = "Why must the Geography teacher reject all three design suggestions?",
                     options = listOf(
-                        "Green paint makes mercury freeze",
-                        "Dark paint absorbs heat and tree shade blocks normal airflow/rain—distorting true open-grass shade air readings",
-                        "Thermometers work only indoors",
-                        "Stevenson screens must sit inside swamps"
+                        "Green paint freezes mercury inside Six's thermometer",
+                        "Dark paint absorbs solar heat, tree shade blocks free airflow and intercepts rain, and a flush rain-gauge rim admits ground splash-in—all corrupting true standard measurements",
+                        "Stevenson screens belong indoors near chalkboards",
+                        "Rain gauges must stand 3 metres high atop trees"
                     ),
                     correctIndex = 1,
-                    explanation = "A Stevenson Screen must be painted white to reflect radiant heat and placed over open short grass away from trees or buildings."
+                    explanation = "A white louvered screen 1.2 m over open short grass reflects radiant heat and measures true shade air, while a 30 cm raised rain-gauge rim prevents splash-in."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t3_q3",
-                    scenario = "Climatic data shows Jinja (1,150 m above sea level) averages 23.0°C, while a weather post higher up Mt. Elgon sits at 3,150 m above sea level.",
-                    question = "Using the standard environmental lapse rate (6.5°C per 1,000 m), what approximate mean temperature should climbers expect at 3,150 m?",
+                    scenario = "Meteorological records show Jinja (1,150 m above sea level) averages a mean temperature of 23.0°C, whereas a highland research post higher up Mt. Elgon sits at 3,150 m above sea level (and Wagagai summit rises to 4,321 m).",
+                    question = "Applying the standard Environmental Lapse Rate (6.5°C per 1,000 m), what approximate mean temperature should climbers expect at the 3,150 m research post?",
                     options = listOf("36.0°C", "16.5°C", "10.0°C", "2.0°C"),
                     correctIndex = 2,
-                    explanation = "Altitude gain = 3,150 − 1,150 = 2,000 m. Cooling = 2 × 6.5°C = 13.0°C. Expected temperature = 23.0°C − 13.0°C = 10.0°C."
+                    explanation = "Altitude gain = 3,150 − 1,150 = 2,000 m. Cooling = (2,000 ÷ 1,000) × 6.5°C = 13.0°C. Expected mean = 23.0°C − 13.0°C = 10.0°C."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t3_q4",
-                    scenario = "An agricultural officer compares planting calendars: farmers in Masaka plant beans twice a year (March and September), whereas farmers in Moroto (Karamoja) prepare fields for a single main wet season centered mid-year.",
-                    question = "What atmospheric factor explains Masaka's bimodal rainfall versus Karamoja's unimodal regime?",
+                    scenario = "An agricultural officer compares planting calendars across Uganda: farmers in Masaka sow beans twice a year (March and September), whereas farmers in Moroto (Karamoja) prepare fields for one main mid-year rainy season between April and September followed by a prolonged Nov–March dry spell.",
+                    question = "What global atmospheric circulation explains Masaka's bimodal rainfall versus Moroto's unimodal regime?",
                     options = listOf(
-                        "Ocean tides from the Atlantic",
-                        "The seasonal north–south migration of the ITCZ, which crosses equatorial southern Uganda twice a year",
-                        "Karamoja's volcanic glaciers",
-                        "High-pressure ice sheets over Lake Victoria"
+                        "Cold Atlantic ocean currents hitting Masaka twice yearly",
+                        "The seasonal north–south oscillation of the Inter-Tropical Convergence Zone (ITCZ) following the overhead Sun, crossing equatorial Masaka twice a year while reaching northern Moroto only around mid-year",
+                        "Volcanic glaciers atop Moroto blocking December clouds",
+                        "High-pressure ice sheets sitting permanently over Lake Victoria"
                     ),
                     correctIndex = 1,
-                    explanation = "As the Inter-Tropical Convergence Zone (ITCZ) follows the overhead Sun north and south, equatorial Uganda experiences two rainy peaks."
+                    explanation = "The ITCZ passes equatorial Uganda twice (March–May & Sept–Nov) giving bimodal peaks, whereas northern districts see a single merged rainy season when the ITCZ reaches its northern limit."
                 ),
                 QuizQuestion(
                     id = "geo_s1_t3_q5",
-                    scenario = "Before traveling to investigate limestone quarrying in Tororo, S1 learners draft clear objectives, write structured questions for quarry workers, and walk around the site to test whether roads are passable.",
-                    question = "Which specific pre-fieldwork activity is walking around the site beforehand to check access and hazards?",
+                    scenario = "Before traveling to investigate limestone quarrying in Tororo, S1 students draft measurable study objectives, prepare questionnaires for quarry supervisors, obtain permission letters, and send two scouts ahead to inspect quarry access roads and safety rules.",
+                    question = "How is that advance site visit classified in fieldwork methodology, and why is it essential?",
                     options = listOf(
-                        "Line transect sampling",
-                        "Pilot study / Reconnaissance survey",
-                        "Panorama sketching",
-                        "Bar-graph tabulation"
+                        "Line transect sampling; used solely for sketching rocks",
+                        "Pilot study / Reconnaissance survey; verifies site accessibility, safety hazards, permission, and refines data-collection tools beforehand",
+                        "Panorama sketching; replaces interviewing",
+                        "Divided bar-graph tabulation; summarizes final numbers"
                     ),
                     correctIndex = 1,
-                    explanation = "A reconnaissance (pilot survey) familiarizes researchers with site layout, safety, and logistics before actual data collection."
+                    explanation = "A pre-fieldwork reconnaissance (pilot survey) confirms logistics, safety, and tool suitability before the full class visits."
+                ),
+                QuizQuestion(
+                    id = "geo_s1_t3_q6",
+                    scenario = "Examining wet-and-dry bulb hygrometer readings at Entebbe Weather Station after morning rain, a student reads Dry Bulb = 24°C and Wet Bulb = 23°C (tiny 1°C depression), whereas at 3:00 PM in dry Moroto Dry Bulb = 33°C and Wet Bulb = 21°C (12°C depression).",
+                    question = "What do those hygrometer depressions reveal about relative humidity and evaporation rates at the two stations?",
+                    options = listOf(
+                        "Entebbe has dry desert air; Moroto has saturated humid air",
+                        "Entebbe's tiny depression indicates very high relative humidity (nearly saturated air slowing evaporation from the wet muslin), whereas Moroto's wide depression shows dry air and rapid evaporation",
+                        "Both stations have 0% relative humidity",
+                        "Dry bulbs measure rainfall in millimetres"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Little cooling of the wet bulb means surrounding air already holds high moisture (high RH); rapid cooling (large depression) signals dry air."
+                ),
+                QuizQuestion(
+                    id = "geo_s1_t3_q7",
+                    scenario = "During a market fieldwork survey in Mbale, S1 students encounter three obstacles: elderly vendors speak only Lugisu, some traders suspect students are URA tax spies, and a sudden afternoon downpour threatens paper questionnaires.",
+                    question = "Which practical fieldwork mitigation steps solve all three problems professionally?",
+                    options = listOf(
+                        "Invent imaginary prices in class and run back to the bus",
+                        "Pair with a trusted local interpreter, present the school's official introductory letter politely clarifying pure academic purpose, and carry waterproof clipboards/folders and rain gear",
+                        "Force reluctant vendors to answer using school prefects",
+                        "Cancel all interviews whenever clouds appear"
+                    ),
+                    correctIndex = 1,
+                    explanation = "UNEB fieldwork rubrics credit realistic field problems matched directly with respectful, practical solutions."
                 )
             )
         ),
@@ -347,58 +440,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s2_t1_q1",
-                    scenario = "During a Geography excursion along the lower River Semliki in Bundibugyo, students notice wide muddy plains with crescent-shaped standing pools separated from the main curving channel by low banks of deposited sand.",
-                    question = "Which geomorphic process formed those crescent-shaped standing pools?",
+                    scenario = "During a Geography field excursion along the broad lower River Semliki plain in Bundibugyo, students map wide muddy bends where fast outer-bank undercutting narrowed a meander loop until a wet-season flood cut straight across the neck, leaving isolated crescent-shaped standing pools sealed by deposited silt.",
+                    question = "Which fluvial process and landform sequence created those crescent pools?",
                     options = listOf(
-                        "Volcanic explosion craters",
-                        "Lateral erosion narrowed a meander neck until floodwaters cut straight through and deposited silt sealing off an ox-bow lake",
-                        "Vertical glacial plucking on a mountain",
-                        "Crustal downwarping of Precambrian rocks"
+                        "Explosive volcanic gas eruptions forming maar craters",
+                        "Lateral erosion on outer concave banks followed by flood neck-cutoff and alluvial levee sealing, isolating an ox-bow lake",
+                        "Vertical glacial plucking across Rwenzori ridges",
+                        "Tectonic block faulting along the eastern plateau"
                     ),
                     correctIndex = 1,
-                    explanation = "Mature/old rivers erode outer meander banks until the neck breaks during floods, cutting off curved ox-bow lakes."
+                    explanation = "Mature/old-stage lateral erosion narrows meander necks until floodwater breaks through and silt seals off curved ox-bow lakes."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t1_q2",
-                    scenario = "On a 1:50,000 drainage sketch around Mount Elgon, streams flow outward in every direction—Sipi northwest toward Lake Kyoga, Manafwa southwest, and Suam northeast toward Turkana.",
-                    question = "Which drainage pattern is illustrated around Mount Elgon?",
-                    options = listOf("Trellis", "Radial", "Centripetal", "Dendritic"),
+                    scenario = "On a 1:50,000 drainage map centered on Mount Elgon, streams descend outward in every direction—Sipi northwest toward Lake Kyoga, Manafwa southwest toward River Mpologoma, and Suam northeast toward Turkana—while on Uganda's central granite plateau, River Kafu tributaries join at acute branching angles like tree twigs.",
+                    question = "Which pair of drainage patterns do Mount Elgon and River Kafu respectively illustrate?",
+                    options = listOf(
+                        "Trellis and Centripetal",
+                        "Radial (radiating off a conical volcanic peak) and Dendritic (tree-like branching over uniform plateau rock)",
+                        "Centripetal and Parallel",
+                        "Braided and Annular"
+                    ),
                     correctIndex = 1,
-                    explanation = "Rivers flowing outward down all sides of a conical volcanic mountain form a radial drainage pattern."
+                    explanation = "Streams radiating off central cones form radial patterns, whereas uniform gentle slopes produce branching dendritic networks."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t1_q3",
-                    scenario = "At Sipi Falls in Kapchorwa, learners observe dark resistant volcanic rock forming a ledge above rapidly crumbling softer rock below, where swirling boulders have carved a deep basin at the base of the falls.",
-                    question = "Which river feature and dominant erosive process created the deep basin beneath the waterfall?",
+                    scenario = "At Sipi Falls in Kapchorwa, learners sketch a resistant dark volcanic basalt cap overlying softer crumbling rock below. Falling water churns loose boulders into a deep circular pool at the base while gradually carving backward into an upstream gorge.",
+                    question = "Which river feature sits at the base of the falls, and which erosive processes drive its upstream retreat?",
                     options = listOf(
-                        "Point bar created by deposition",
-                        "Plunge pool carved by hydraulic action and abrasion of swirling pebbles",
-                        "Levee created by wind",
-                        "Delta formed in calm ocean water"
+                        "Slip-off point bar formed solely by silt deposition",
+                        "Plunge pool carved by hydraulic action and swirling pebble abrasion undercutting softer rock until the overhanging hard ledge collapses",
+                        "Natural flood levee built by wind deflation",
+                        "Estuarine delta formed in calm coastal seawater"
                     ),
                     correctIndex = 1,
-                    explanation = "Falling water and churning boulders grind out a plunge pool via hydraulic action and abrasion, undermining the hard rock ledge."
+                    explanation = "Hydraulic action and pebble abrasion hollow out a plunge pool beneath the resistant caprock, causing successive collapses and gorge retreat."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t1_q4",
-                    scenario = "A private developer begins dumping murram soil into Kampala's Lubigi Wetland to build a petrol station and warehouse without consulting environmental authorities.",
-                    question = "What immediate ecological consequence and legal failure make this project illegal?",
+                    scenario = "A private developer begins tipping murram soil into Kampala's Lubigi papyrus wetland to construct a petrol station and warehouse without conducting an environmental study or consulting NEMA.",
+                    question = "What vital ecosystem services are destroyed by infilling Lubigi, and which statutory rule did the developer breach?",
                     options = listOf(
-                        "Wetlands increase desert storms; violates URSB rules",
-                        "Destroys natural flood absorption and sewage filtration, worsening Kampala floods; violates NEMA buffer-zone and EIA regulations",
-                        "Creates too much hydroelectric power",
-                        "Violates the 1900 Buganda Mailo clause"
+                        "Desert storm generation; breached URSB company naming rules",
+                        "Floodwater sponge storage and biological filtration of urban stormwater/sewage before reaching Lake Victoria; breached mandatory NEMA Environmental Impact Assessment (EIA) and wetland buffer-zone laws",
+                        "Overproduction of hydroelectricity; breached 1900 Mailo land tenure",
+                        "Glacial meltwater regulation; breached mining royalties"
                     ),
                     correctIndex = 1,
-                    explanation = "Infilling wetlands destroys Kampala's flood buffer and natural water filter; under the National Environment Act, projects require NEMA EIA clearance."
+                    explanation = "Kampala wetlands absorb torrential runoff and bio-filter pollutants; under Uganda's National Environment Act, wetland encroachment without NEMA EIA clearance is illegal."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t1_q5",
-                    scenario = "Examining an atlas map of East Africa, S2 students trace rivers Kagera (from west), Mara and Nzoia (from east), and Katonga converging from multiple sides into one broad central basin.",
-                    question = "What type of drainage pattern do rivers flowing inward into Lake Victoria demonstrate?",
-                    options = listOf("Radial", "Centripetal", "Braided", "Annular"),
+                    scenario = "Examining an East African drainage atlas, S2 learners trace Rivers Kagera (from southwest), Katonga (from west), and Mara/Nzoia (from east) converging from surrounding higher terrain into one shallow central depression.",
+                    question = "What drainage pattern is demonstrated by rivers feeding Lake Victoria, and what single major outlet drains that basin northward?",
+                    options = listOf(
+                        "Radial drainage; drained by River Tana",
+                        "Centripetal drainage (converging inward into a downwarped basin); drained northward at Jinja by the Victoria Nile",
+                        "Trellis drainage; drained by River Congo",
+                        "Parallel drainage; no outlet exists"
+                    ),
                     correctIndex = 1,
-                    explanation = "Rivers flowing inward from surrounding higher rim lands into a central depression form centripetal drainage."
+                    explanation = "Inward-flowing tributaries form centripetal drainage into Lake Victoria, which exits northward via the Victoria Nile."
+                ),
+                QuizQuestion(
+                    id = "geo_s2_t1_q6",
+                    scenario = "At Murchison (Kabalega) Falls, the wide Victoria Nile accelerates through a narrow 7-metre rock cleft, plunges 43 metres into a turbulent cauldron, and then slows across a wide alluvial valley entering Lake Albert at a branching marshy mouth.",
+                    question = "How does the river's dominant work shift from the gorge above Murchison Falls to its mouth on Lake Albert?",
+                    options = listOf(
+                        "Deposition dominates inside the 7-metre gorge; vertical rock cutting dominates at the calm lake mouth",
+                        "Vigorous vertical erosion (hydraulic action/abrasion) dominates at the rocky falls/gorge, shifting to silt deposition and braided delta/marsh formation where gradient flattens into Lake Albert",
+                        "Solution alone carves the gorge; wind builds the lake mouth",
+                        "Glacial plucking carries silt into Lake Victoria"
+                    ),
+                    correctIndex = 1,
+                    explanation = "High-energy steep drops drive vertical cutting, whereas abrupt deceleration entering still Lake Albert forces sediment deposition."
+                ),
+                QuizQuestion(
+                    id = "geo_s2_t1_q7",
+                    scenario = "Rice farmers near Doho Wetland in Butaleja and brickmakers along Nakivubo edge argue that wetlands are 'idle wasteland mosquitoes' that should be completely drained into dry farmland and industrial plots.",
+                    question = "Which sustainable 'wise-use' management strategy balances community livelihoods with wetland conservation?",
+                    options = listOf(
+                        "Excavating deep brick pits across every square metre of swamp",
+                        "Enforcing intact central papyrus bio-filter cores and 30–100 m river buffers while zoning peripheral regulated rice paddies, sustainable papyrus mat harvesting, and mudfish ponds",
+                        "Spraying heavy crude oil across swamp channels",
+                        "Paving over all wetlands with tarmac roads"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Uganda's wetland wise-use policy protects core hydrological filtration zones while permitting regulated non-destructive harvesting, aquaculture, and zoned perimeter farming."
                 )
             )
         ),
@@ -445,58 +574,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s2_t2_q1",
-                    scenario = "A farming cooperative in Bududa (1,850 m above sea level on Mt. Elgon) wants to expand export tree-crop production on deep, cool, well-drained volcanic slopes.",
-                    question = "Which cash crop is ecologically best suited to Bududa's altitude and climate?",
-                    options = listOf("Robusta coffee", "Arabica coffee", "Sisal", "Oil palm"),
+                    scenario = "A farming cooperative in Bududa District (1,850 m above sea level on Mt. Elgon's fertile volcanic slopes) compares proposals for an export tree-crop expansion. One faction wants to plant Robusta coffee seedlings bought from Mukono, while the agricultural officer insists on Arabica coffee seedlings suited to cool 16–21°C mountain conditions.",
+                    question = "Why is the agricultural officer's recommendation ecologically and economically superior for Bududa?",
+                    options = listOf(
+                        "Robusta coffee requires volcanic altitudes above 2,500 m",
+                        "Arabica coffee thrives between 1,400–2,200 m on cool, deep, well-drained volcanic slopes like Mt. Elgon, producing high-aroma specialty beans suited to mountain smallholder terraces",
+                        "Sisal and oil palm yield higher export margins at 1,850 m frost risk",
+                        "Robusta beans cannot grow anywhere below 1,500 m in Uganda"
+                    ),
                     correctIndex = 1,
-                    explanation = "Arabica coffee thrives at high altitudes (1,400–2,200 m) with cool temperatures and rich volcanic soils like Mt. Elgon."
+                    explanation = "Arabica coffee needs higher cool volcanic elevations (1,400–2,200 m), whereas Robusta thrives in the warmer, lower Lake Victoria crescent (1,000–1,400 m)."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t2_q2",
-                    scenario = "Smallholder farmers living around Kakira in Jinja District plant two hectares of sugarcane on their own family plots, receiving improved seed canes, tractor ploughing on credit, and guaranteed truck transport to the central factory.",
-                    question = "Which commercial agricultural model are these Jinja smallholders participating in?",
-                    options = listOf("Shifting cultivation", "Nucleus estate and outgrower scheme", "Nomadic pastoralism", "Hydroponics"),
+                    scenario = "Smallholder farmers living around Kakira in Jinja District plant two hectares of sugarcane on their own family plots, receiving improved disease-free seed canes, tractor ploughing on credit, agronomic extension visits, and guaranteed haulage trucks to the central crushing mill.",
+                    question = "Which commercial agricultural organization model are these Jinja smallholders operating within, and what dual benefit does it create?",
+                    options = listOf(
+                        "Nomadic pastoralism; eliminates all fixed land boundaries",
+                        "Nucleus estate and outgrower scheme; links independent family smallholders to guaranteed industrial markets, credit, and technical inputs while expanding mill cane supply",
+                        "Shifting slash-and-burn cultivation; abandons fields after one season",
+                        "Urban hydroponics; grows sugarcane indoors without soil"
+                    ),
                     correctIndex = 1,
-                    explanation = "Outgrower schemes link independent smallholder growers with a core nucleus processing estate (like Kakira or Kinyara)."
+                    explanation = "Outgrower schemes pair a central nucleus plantation/factory (Kakira, Lugazi, Kinyara) with surrounding contract smallholders sharing inputs and reliable purchase."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t2_q3",
-                    scenario = "In Kiruhura District, herders who once walked cattle 40 km daily during dry seasons now divide land into fenced paddocks, excavate rainwater valley tanks, plant Bracharia grass, and deliver chilled milk every morning to a cooperative cooler.",
-                    question = "How has this modernization transformed Uganda's Cattle Corridor?",
+                    scenario = "In Kiruhura District inside Uganda's Cattle Corridor, pastoralists who once trekked Ankole cattle 40 km daily in dry seasons now fence paddocks, excavate rainwater valley tanks, plant high-protein Brachiaria and Rhodes grass, crossbreed with Friesians, and chill milk daily at solar-powered cooperative coolers.",
+                    question = "How has this ranching modernization transformed productivity and environmental sustainability across Kiruhura?",
                     options = listOf(
-                        "It lowered daily milk output per cow",
-                        "It reduced overgrazing and tick-borne disease while raising steady dairy incomes and soil cover",
-                        "It ended all dairy processing",
-                        "It forced cattle out of Mbarara"
+                        "It lowered daily milk yield per cow while spreading tick-borne East Coast Fever",
+                        "Controlled paddock grazing, permanent water tanks, improved fodder, and cold-chain marketing cut trekking weight loss, curbed pasture degradation/erosion, and boosted steady commercial dairy incomes",
+                        "It ended dairy processing factories in Mbarara",
+                        "It forced all cattle exports to cease across East Africa"
                     ),
                     correctIndex = 1,
-                    explanation = "Paddocking, water harvesting, pasture improvement, and cooling chains turned traditional herding into productive commercial dairy farming."
+                    explanation = "Paddock rotation, valley tanks, improved pastures, crossbreeding, and milk coolers protect rangeland soils while multiplying dairy output."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t2_q4",
-                    scenario = "A secondary school in Wakiso cuts down three truckloads of indigenous forest firewood weekly to cook posho and beans for 900 boarding students, worrying local environmental clubs.",
-                    question = "Which pair of practical interventions most effectively lowers the school's deforestation footprint?",
+                    scenario = "A large boarding secondary school of 950 students in Wakiso burns three full truckloads of natural forest firewood weekly over open three-stone hearths to cook posho and beans, triggering complaints from NFA rangers and heavy smoke inside the kitchen.",
+                    question = "Which paired energy and forestry interventions most sustainably cut the school's deforestation footprint and fuel bill?",
                     options = listOf(
-                        "Cooking outdoors over open three-stone fires",
-                        "Installing institutional energy-saving rocket/briquette stoves and establishing a school eucalyptus/Calliandra woodlot",
-                        "Buying timber from Mabira Forest",
-                        "Draining nearby swamps for charcoal"
+                        "Cooking in wider outdoor trenches using wet green timber",
+                        "Installing insulated institutional rocket/briquette stoves (cutting fuelwood use by 50–70%) and planting a fast-growing school eucalyptus/Calliandra woodlot",
+                        "Clearing nearby Mabira Forest reserve buffers secretly at night",
+                        "Draining surrounding papyrus swamps to fire brick charcoal kilns"
                     ),
                     correctIndex = 1,
-                    explanation = "Energy-efficient institutional stoves cut firewood consumption by 50–70%, while planted woodlots stop harvesting natural forests."
+                    explanation = "Efficient institutional rocket stoves slash fuel demand sharply while dedicated fast-growing school woodlots supply renewable poles/fuel without raiding natural forests."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t2_q5",
-                    scenario = "Farmers on steep Kabale hillsides suffer sheet erosion washing fertilizer downhill while also lacking stakes for climbing beans and fodder for stall-fed dairy goats.",
-                    question = "Which single integrated farming practice solves all three challenges simultaneously?",
+                    scenario = "Smallholder farmers on steep Kabale slopes face three simultaneous problems: intense rain washes topsoil and fertilizer down bare bean beds, families lack strong wooden stakes for climbing beans, and zero-grazed dairy goats run short of protein fodder.",
+                    question = "Which single integrated land-use practice directly resolves soil loss, bean-staking, and goat nutrition together?",
                     options = listOf(
-                        "Burning crop residues before rain",
-                        "Planting agroforestry hedgerows (e.g., Calliandra/Grevillea) along contour bunds",
-                        "Ploughing straight up and down the steepest slope",
-                        "Applying double chemical herbicide"
+                        "Burning dry grass before rains and ploughing straight down the slope",
+                        "Planting agroforestry hedgerows (such as Calliandra and Grevillea) along contour bunds to anchor terraces, supply protein fodder leaves, and yield strong stakes/firewood",
+                        "Spraying double doses of chemical herbicide across every hillside",
+                        "Replacing all terraces with smooth bare cattle tracks"
                     ),
                     correctIndex = 1,
-                    explanation = "Contour agroforestry strips trap eroding soil, yield protein-rich goat fodder, and provide strong bean stakes/firewood."
+                    explanation = "Contour agroforestry strips trap eroding soil behind root barriers while pruned branches yield climbing-bean stakes and protein-rich fodder."
+                ),
+                QuizQuestion(
+                    id = "geo_s2_t2_q6",
+                    scenario = "Maize growers in Masindi and Iganga lose up to 30% of their harvest income every season because they sell wet grain cheaply at harvest gate to avoid weevil damage and dangerous aflatoxin mold during damp rainy-season storage.",
+                    question = "Which post-harvest infrastructure and cooperative practices solve both quality loss and forced low-price selling?",
+                    options = listOf(
+                        "Piling undried cobs directly onto damp earth floors under tarpaulins",
+                        "Drying maize cleanly to <13.5% moisture on raised tarps/solar dryers, storing in airtight hermetic PICS bags or community silos, and selling collectively under warehouse-receipt cooperatives",
+                        "Exporting moldy grain rapidly before inspection",
+                        "Harvesting green maize stalks weeks before cob maturity"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Proper solar/raised drying prevents carcinogenic aflatoxin, hermetic storage kills weevils without toxins, and collective bulking secures fair prices."
+                ),
+                QuizQuestion(
+                    id = "geo_s2_t2_q7",
+                    scenario = "In Bunyoro's Bugoma and Hoima forest landscapes, tensions escalate between local farmers needing fuelwood/grazing land and NFA guards patrolling shrinking natural tropical forest boundaries.",
+                    question = "Which participatory forestry model used by NFA reduces encroachment conflicts more sustainably than armed eviction alone?",
+                    options = listOf(
+                        "Dividing the entire natural forest reserve into permanent individual charcoal plots",
+                        "Collaborative Forest Management (CFM)—signing agreements granting organized border communities legal regulated access to deadwood, honey/medicinal plants, and boundary-tree seedlings in return for joint wildfire and illegal-logging protection",
+                        "Replacing ancient mahogany forest completely with monoculture concrete factories",
+                        "Removing all boundary pillars so limits remain unmarked"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Collaborative Forest Management gives neighboring villages a concrete stake in forest survival, combining legal non-destructive benefits with community patrolling."
                 )
             )
         ),
@@ -543,68 +708,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s2_t3_q1",
-                    scenario = "Demographers present a bar-graph pyramid for a Ugandan district: the bottom three bars (ages 0–14) stretch very wide on both male and female sides, while bars above age 60 shrink sharply to a thin point.",
-                    question = "Which immediate planning challenge must the District Council prioritize based on this pyramid?",
+                    scenario = "UBOS population census statisticians present a district age–sex pyramid: the bottom three horizontal bars (ages 0–14) stretch exceptionally wide on both male and female sides, representing 48% of residents, whereas bars above age 60 taper sharply to a narrow tip.",
+                    question = "Which immediate socio-economic dependency pressure must the District Council plan for based on this population structure?",
                     options = listOf(
-                        "Closing primary schools due to lack of children",
-                        "High dependency burden requiring rapid expansion of primary/secondary classrooms, immunization clinics, and future youth vocational jobs",
-                        "Shortage of young labor for decades",
-                        "Empty maternity wards"
+                        "Closing primary schools and converting maternity clinics into retirement hostels",
+                        "A heavy youth dependency burden requiring rapid expansion of UPE/USE classrooms, child immunization clinics, clean water, and future vocational job creation",
+                        "Severe shortage of school-age youth entering the workforce over the next twenty years",
+                        "Immediate population decline requiring immigration subsidies"
                     ),
                     correctIndex = 1,
-                    explanation = "A wide-based pyramid reflects high birth rates and a large dependent youth population demanding education, healthcare, and job creation."
+                    explanation = "A broad-based expansive pyramid signals high birth rates and a huge dependent youth cohort requiring education, healthcare, and productive employment."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t3_q2",
-                    scenario = "Hikers ascending Mount Elgon from Bududa (1,200 m) to Wagagai Peak (4,321 m) pass first through banana gardens and dense tropical trees, then tall hollow bamboo thickets, then giant lobelia/heather moorland, and finally bare frost-shattered rock.",
-                    question = "What causes these distinct horizontal bands of vegetation up the mountain?",
+                    scenario = "Geography hikers ascending Mount Elgon from Bududa (1,200 m) toward Wagagai Peak (4,321 m) record four distinct ecological belts in order: cultivated banana/tropical forest, dense hollow bamboo thickets, giant lobelia/heath moorland, and finally bare frost-shattered volcanic rock.",
+                    question = "Which primary climatic driver explains this vertical succession of plant communities up East Africa's high peaks?",
                     options = listOf(
-                        "Changes in longitude",
-                        "Decrease in temperature and changes in rainfall/wind exposure with increasing altitude (montane zonation)",
-                        "Saltwater tides from the Indian Ocean",
-                        "Human charcoal burning only"
+                        "East-to-west changes in planetary longitude across Uganda",
+                        "Steady temperature decline (~6.5°C per 1,000 m) coupled with changing orographic rainfall, wind exposure, and thinner soils with rising altitude",
+                        "Daily saltwater tides pushing inland from the Indian Ocean",
+                        "Human charcoal burning restricted solely to summit craters"
                     ),
                     correctIndex = 1,
-                    explanation = "As altitude rises, temperature drops (~6.5°C/1,000 m), creating successive montane ecological zones."
+                    explanation = "Falling temperature, shifting moisture zones, and harsher mountain winds with altitude produce vertical montane vegetation zonation."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t3_q3",
-                    scenario = "Young people from Kisoro and Mbale leave family plots that have been subdivided among six siblings until each plot is barely half an acre, moving to Wakiso District hoping to find factory or boda-boda income.",
-                    question = "In migration geography, how is the shrinking family plot in Kisoro/Mbale classified?",
+                    scenario = "In Kisoro and Mbale, inherited family farms have been subdivided among six or seven siblings across generations until many plots measure barely half an acre, pushing thousands of young adults toward Wakiso and Kampala hoping for factory, construction, or boda-boda wages.",
+                    question = "In East African migration analysis, how are shrinking ancestral plots versus Wakiso factory jobs respectively classified?",
                     options = listOf(
-                        "An urban pull factor",
-                        "A rural push factor (land fragmentation forcing out-migration)",
-                        "A demographic dividend",
-                        "Counter-urbanization"
+                        "Urban pull factor versus rural push factor",
+                        "Rural push factor (acute land fragmentation and low farm earnings) versus urban pull factor (perceived non-farm employment and services)",
+                        "Demographic dividend versus counter-urbanization",
+                        "Stepwise seasonal pastoralism versus international brain drain"
                     ),
                     correctIndex = 1,
-                    explanation = "Land scarcity and sub-division push rural youths to leave home villages in search of non-farm wages in towns."
+                    explanation = "Land scarcity and falling rural returns push youths off the land, while urban wages, training colleges, and amenities pull them into towns."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t3_q4",
-                    scenario = "Data for two Ugandan districts shows: District X covers 2,500 km² with 1,000,000 residents around Lake Victoria; District Y covers 4,000 km² in semi-arid northeast with 160,000 residents.",
-                    question = "How do their population densities compare mathematically?",
+                    scenario = "Census data compares two Ugandan sub-regions: District X around the Lake Victoria crescent covers 2,500 km² with 1,000,000 residents, whereas semi-arid District Y in the northeast covers 4,000 km² with 160,000 residents.",
+                    question = "What are the exact population densities of District X and District Y, and which geographical factors best account for the gap?",
                     options = listOf(
-                        "District X = 40/km², District Y = 400/km²",
-                        "District X = 400 persons/km², District Y = 40 persons/km²",
-                        "Both have 100 persons/km²",
-                        "District X = 250 persons/km², District Y = 80 persons/km²"
+                        "District X = 40/km², District Y = 400/km² due to higher rainfall in District Y",
+                        "District X = 400 persons/km², District Y = 40 persons/km²—reflecting District X's bimodal rainfall, fertile soils, fishing/trade hubs versus District Y's drier unimodal pastoral climate",
+                        "Both districts average 100 persons/km² across equal rainfall",
+                        "District X = 250 persons/km², District Y = 80 persons/km² due to Rift volcanoes"
                     ),
                     correctIndex = 1,
-                    explanation = "Density = Population ÷ Area. District X: 1,000,000 ÷ 2,500 = 400/km². District Y: 160,000 ÷ 4,000 = 40/km²."
+                    explanation = "Population Density = Population ÷ Area. X: 1,000,000 ÷ 2,500 = 400/km²; Y: 160,000 ÷ 4,000 = 40/km², shaped by rainfall reliability, soils, and economic hubs."
                 ),
                 QuizQuestion(
                     id = "geo_s2_t3_q5",
-                    scenario = "Every rainy season, unplanned neighborhoods built over former drainage wetlands in Kampala flood after two hours of downpour, trapping commuters and contaminating shallow wells.",
-                    question = "Which sustainable urban policy addresses both this flooding and over-concentration in Kampala?",
+                    scenario = "Every rainy season in Kampala, crowded unplanned settlements erected inside former drainage valleys (such as Bwaise and Kisenyi) flood waist-deep after two hours of downpour, contaminating shallow pit latrines and trapping commuters in gridlocked taxis.",
+                    question = "Which dual urban-planning strategy tackles both Kampala's localized floods and Uganda's over-concentration in one primate city?",
                     options = listOf(
-                        "Paving over the remaining wetlands completely",
-                        "Strict physical planning, restoring urban wetland channels, and investing in regional cities like Mbarara, Gulu, and Mbale",
-                        "Banning all buses in Kampala",
-                        "Allowing unregulated factories in swamps"
+                        "Concreting over the remaining Lubigi and Nakivubo wetlands for extra parking lots",
+                        "Enforcing physical zoning and restoring choked drainage wetlands alongside investing in serviced industrial parks and universities in regional cities (Gulu, Mbarara, Mbale, Jinja, Arua)",
+                        "Prohibiting public buses while promoting single-passenger taxis",
+                        "Relocating all rural farmers directly into Kisenyi"
                     ),
                     correctIndex = 1,
-                    explanation = "Enforcing wetland zoning, expanding storm drains, and decentralizing jobs to regional cities ease urban flood and overcrowding risks."
+                    explanation = "Restoring urban storm-drain wetlands prevents flash floods, while decentralizing industry and services to regional cities eases migration pressure on Kampala."
+                ),
+                QuizQuestion(
+                    id = "geo_s2_t3_q6",
+                    scenario = "A Ugandan district records 180,000 children aged 0–14, 200,000 economically active adults aged 15–64, and 20,000 elderly residents aged 65+. Officials want to quantify the strain placed on working-age taxpayers.",
+                    question = "What is the district's age dependency ratio, and what strategic investment converts a large youth cohort into a future 'Demographic Dividend'?",
+                    options = listOf(
+                        "50 dependents per 100 workers; achieved by cutting secondary education budgets",
+                        "100 dependents per 100 working-age adults [(180,000 + 20,000) ÷ 200,000 × 100]; converted into a dividend via quality STEM/vocational education, healthcare, lower fertility, and job creation",
+                        "20 dependents per 100 workers; achieved by raising early marriage rates",
+                        "200 dependents per 100 workers; solved by stopping industrial parks"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Dependency Ratio = [(Pop 0–14 + Pop 65+) ÷ Pop 15–64] × 100 = (200,000 ÷ 200,000) × 100 = 100. Educated, healthy youths entering decent jobs drive rapid growth."
+                ),
+                QuizQuestion(
+                    id = "geo_s2_t3_q7",
+                    scenario = "Comparing East African natural vegetation maps, students observe dense salt-tolerant mangrove forests along the tidal creeks of Mombasa and Lamu, broad grassy Acacia savanna across Queen Elizabeth National Park, and thorny drought-adapted scrub across northern Turkana and eastern Karamoja.",
+                    question = "Which environmental variable primarily governs the stark contrast between coastal mangroves and Karamoja's thorny scrub?",
+                    options = listOf(
+                        "Tidal brackish coastal estuaries with silt waterlogging versus inland rain-shadow semi-aridity (<500 mm rainfall) with high evaporation",
+                        "Glacial ice caps melting over Mombasa Port",
+                        "Identical 2,000 mm annual rainfall across both zones",
+                        "Volcanic lava flows covering all of Kenya's coast"
+                    ),
+                    correctIndex = 0,
+                    explanation = "Mangroves specialize in salty/brackish tidal mudflats, whereas Karamoja/Turkana semi-arid scrub adapts to low erratic rainfall (<500 mm) and intense heat."
                 )
             )
         ),
@@ -652,68 +843,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s3_t1_q1",
-                    scenario = "Artisanal miners in Mubende clear hillside vegetation, dig deep open pits near a seasonal stream, and use liquid mercury to separate fine gold dust from river silt before abandoning the flooded pits.",
-                    question = "Which pair of environmental hazards and sustainable remedies applies to this mining site?",
+                    scenario = "In Mubende District, unregulated artisanal gold miners strip hillside trees, excavate 8-metre open pits beside a seasonal stream, and pour liquid mercury into pans to amalgamate fine gold before leaving flooded pits behind.",
+                    question = "Which interrelated environmental hazards result from these practices, and which sustainable engineering fixes remedy them?",
                     options = listOf(
                         "Excess glacier formation; remedy by burning coal",
-                        "Stream mercury poisoning, siltation, and malaria-breeding pits; remedy via mercury-free gravity sluices, backfilling pits, and tree planting",
-                        "Ozone depletion; remedy by deeper open pits",
+                        "Mercury bioaccumulation poisoning downstream food chains, stream siltation, and Anopheles malaria-breeding pits; remedy via mercury-free gravity sluices/retorts, pit backfilling, and native tree reclamation",
+                        "Ozone layer thickening; remedy by deeper trenches",
                         "Soil salinization; remedy by draining Lake Victoria"
                     ),
                     correctIndex = 1,
-                    explanation = "Artisanal mercury pollutes water food chains and open pits breed mosquitoes; gravity concentration, backfilling, and revegetation restore land safely."
+                    explanation = "Mercury is a persistent neurotoxin entering fish and drinking water, while abandoned open pits breed mosquitoes; gravity concentration and land reclamation eliminate both."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t1_q2",
-                    scenario = "An energy investor comparing East African power generation notes that Uganda relies mostly on Nile River cascades (including 600 MW Karuma), while Kenya produces nearly half its grid power from superheated steam wells near Naivasha.",
-                    question = "Which two renewable energy sources do these countries rely on respectively?",
+                    scenario = "An East African Energy Summit compares electricity profiles: Uganda draws >85% of grid power from Nile River turbines (Karuma 600 MW, Isimba 183 MW, Bujagali 250 MW) plus bagasse cogeneration, whereas Kenya produces nearly half its electricity from superheated steam wells at Olkaria near Naivasha.",
+                    question = "Which geological and hydrological advantages explain Uganda's hydropower strength vs Kenya's geothermal specialization?",
                     options = listOf(
-                        "Tidal power in Uganda and coal in Kenya",
-                        "Hydropower in Uganda and geothermal energy in Kenya's Rift Valley (Olkaria)",
-                        "Nuclear fission in Uganda and peat in Kenya",
-                        "Diesel generators in both"
+                        "Uganda uses ocean tides; Kenya burns imported peat",
+                        "Uganda utilizes steady Lake Victoria Nile outflow over hard-rock cascades, whereas Kenya taps tectonic heat and volcanic steam along the Eastern Rift Valley",
+                        "Uganda runs nuclear plants; Kenya burns brown coal",
+                        "Both depend 100% on diesel generators"
                     ),
                     correctIndex = 1,
-                    explanation = "Uganda harnesses the Nile's flow (Karuma, Isimba, Bujagali), while Kenya exploits tectonic Rift Valley steam at Olkaria."
+                    explanation = "Steady Nile head/flow anchors Uganda's hydro grid (supplemented by Kakira sugarcane bagasse), while active Rift magmatism fuels Kenya's geothermal wells."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t1_q3",
-                    scenario = "A beverage and food-processing firm evaluates whether to build its new bottling factory inside Kampala-Namanve Industrial Park or in a remote valley 80 km from any tarmac road or three-phase power line.",
-                    question = "Which combination of industrial location factors favors Namanve Industrial Park?",
+                    scenario = "A juice and food-processing firm evaluates two sites: Site A inside Kampala–Namanve Industrial Park (three-phase grid power, Northern Corridor tarmac/rail link, effluent treatment plant, dense urban buyers) vs Site B in a steep remote valley 80 km from paved roads or grid lines.",
+                    question = "Beyond Namanve's clear power and market advantages, what additional factor makes Site A environmentally safer for Lake Victoria?",
                     options = listOf(
-                        "Snowfall, steep slopes, and absence of workers",
-                        "Three-phase grid power, Kampala consumer market, paved Mombasa highway/rail access, and serviced industrial plots",
-                        "Strict ban on transport trucks",
-                        "Deep open-cast copper mines"
+                        "Remote valleys lack sunlight for juice",
+                        "Serviced industrial parks provide centralized effluent pre-treatment, tarmac transport efficiency, and flat planned plots avoiding ad-hoc wetland pollution",
+                        "Namanve forbids delivery lorries",
+                        "Site B sits on top of open copper mines"
                     ),
                     correctIndex = 1,
-                    explanation = "Reliable power, transport corridors, flat serviced land, and market proximity minimize factory operating costs."
+                    explanation = "Planned industrial parks cut unit logistics/power costs while clustering factories into monitored waste-treatment infrastructure."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t1_q4",
-                    scenario = "Villagers bordering Bwindi Impenetrable National Park complain that forest elephants destroy their banana gardens at night, tempting some youths to assist illegal snares.",
-                    question = "Which sustainable conservation strategy gives local residents both crop protection and economic benefits from wildlife?",
+                    scenario = "Smallholder farmers bordering Bwindi Impenetrable and Queen Elizabeth National Parks suffer night crop raids by elephants destroying banana and maize gardens, tempting some frustrated youths to guide illegal poachers.",
+                    question = "Which integrated UWA conservation strategy protects crops simultaneously while turning wildlife into local parish wealth?",
                     options = listOf(
-                        "Clearing Bwindi forest completely",
-                        "Building elephant trenches/beehive fences alongside UWA's 20% park-fee revenue sharing for parish schools and clinics",
-                        "Arresting all farmers in Kanungu",
-                        "Exporting all mountain gorillas overseas"
+                        "Clearing natural forest around park borders",
+                        "Digging deep elephant barrier trenches + installing beehive fences (yielding honey income!) + sharing 20% of UWA park-entry revenue with bordering parish schools/clinics",
+                        "Arresting all farmers in Kanungu and Rubirizi",
+                        "Relocating all elephants out of East Africa"
                     ),
                     correctIndex = 1,
-                    explanation = "Physical deterrents (trenches/beehives) protect crops while revenue sharing gives communities tangible returns from ecotourism."
+                    explanation = "Physical/biological deterrents cut crop loss while 20% revenue sharing gives border communities direct economic incentives to report poachers."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t1_q5",
-                    scenario = "Drilling rigs operate in Buliisa District near Murchison Falls National Park's delta wetlands to extract waxy crude oil that requires heating to stay fluid during long-distance pipeline transport.",
-                    question = "Why do PAU and NEMA mandate strict zero-discharge waste pits, wildlife buffer zones, and heated pipeline monitoring here?",
+                    scenario = "Oil rigs in Buliisa's Tilenga and Kikuube's Kingfisher fields sit beside sensitive Lake Albert fisheries and Murchison Falls delta wetlands, extracting waxy crude oil that solidifies at ambient temperatures unless kept warm inside the EACOP pipeline.",
+                    question = "Why do PAU and NEMA enforce insulated heated pipelines, zero-discharge lined waste pits, and strict buffer zones around the Albertine Graben?",
                     options = listOf(
-                        "To stop all tourism in Uganda",
-                        "To prevent toxic crude spills from contaminating Lake Albert fisheries and sensitive wildlife habitats",
-                        "To freeze crude oil solid inside pipes",
-                        "To replace Nile hydropower immediately"
+                        "To freeze crude oil solid before it reaches Tanga",
+                        "To maintain crude viscosity safely without ruptures while preventing toxic drilling mud or oil spills from devastating Lake Albert fish and wildlife tourism",
+                        "To stop all Nile hydropower production immediately",
+                        "To prevent local Ugandans from training as engineers"
                     ),
                     correctIndex = 1,
-                    explanation = "Because the Albertine Graben holds both fisheries and biodiversity hotspots, strict spill containment and monitoring are essential."
+                    explanation = "Waxy crude requires controlled heating for safe flow, while zero-discharge containment protects shared fisheries and biodiversity."
+                ),
+                QuizQuestion(
+                    id = "geo_s3_t1_q6",
+                    scenario = "At Tororo and Hima, large quarries blast limestone rock to feed rotary kilns making cement, while nearby Sukulu Hills holds huge phosphate deposits suitable for agricultural superphosphate fertilizers.",
+                    question = "How does processing Tororo limestone and Sukulu phosphates domestically benefit Uganda's wider economy?",
+                    options = listOf(
+                        "It forces farmers to import more cement from overseas",
+                        "It lowers construction and fertilizer import bills (import substitution), creates local industrial jobs, and boosts crop yields across Uganda",
+                        "It eliminates the need for environmental dust filters",
+                        "It converts limestone into volcanic oil"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Domestic mineral beneficiation reduces foreign-exchange drain on imported cement and fertilizers while supporting infrastructure and agriculture."
+                ),
+                QuizQuestion(
+                    id = "geo_s3_t1_q7",
+                    scenario = "In Kasese District, closed historic copper-cobalt mining left huge heaps of sulfide-rich Kilembe tailings beside River Nyamwamba, where rainwater leaching can wash copper, iron, and acidic runoff toward Queen Elizabeth wetlands.",
+                    question = "Which sustainable mine-rehabilitation measure best stabilizes the Kilembe tailings against water pollution?",
+                    options = listOf(
+                        "Dumping tailings directly into River Nyamwamba during floods",
+                        "Capping/re-grading dumps with lined drainage channels, phytoremediation planting (heavy-metal-absorbing grasses/shrubs), and safe mineral re-processing",
+                        "Setting fire to the rocky tailings",
+                        "Expanding open pits without retention walls"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Containment drainage, protective vegetation cover (phytoremediation), and regulated cobalt/copper recovery prevent toxic metal leaching."
                 )
             )
         ),
@@ -760,63 +977,89 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s3_t2_q1",
-                    scenario = "A Ugandan horticulture company in Wakiso harvests 4 tonnes of fresh roses at dawn that must reach flower auctions in the Netherlands within 24 hours before petals wilt.",
-                    question = "Which transport mode and terminal in Uganda must the company use?",
+                    scenario = "A Ugandan floriculture exporter in Wakiso cuts 4 tonnes of fresh roses at dawn and chilled Nile perch fillets from Entebbe that must reach European auctions within 24 hours before wilting or spoiling.",
+                    question = "Which multimodal cold-chain link MUST the exporter use despite higher freight tariffs per kilogram?",
                     options = listOf(
-                        "Lake Victoria barge via Port Bell",
-                        "Cold-chain refrigerated truck to Entebbe International Airport for air freight",
-                        "Meter-gauge cargo train via Malaba",
-                        "River Nile wooden canoe"
+                        "Lake Victoria barge via Port Bell to Mwanza then rail",
+                        "Refrigerated trucks directly to Entebbe International Airport for rapid international air freight",
+                        "Unrefrigerated meter-gauge cargo wagons via Malaba",
+                        "Wooden canoes down the Victoria Nile"
                     ),
                     correctIndex = 1,
-                    explanation = "Perishable, high-value exports like fresh flowers and chilled fish fillets depend on rapid air transport through Entebbe Airport."
+                    explanation = "Ultra-perishable high-value exports (fresh flowers, chilled fish fillets) justify air freight speed through Entebbe to preserve shelf life."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t2_q2",
-                    scenario = "Heavy overloaded fuel tankers and 40-tonne clinker lorries crack asphalt roads along the Malaba–Jinja–Kampala highway, costing UNRA billions in annual repairs and causing long traffic jams.",
-                    question = "Which transport shift offers the most economical long-term solution for bulk non-perishable cargo?",
+                    scenario = "Along the Malaba–Jinja–Kampala highway, overloaded 40-tonne clinker trucks and petrol tankers tear up asphalt surfaces, cause deadly tailbacks, and cost UNRA billions in annual repairs.",
+                    question = "Which long-term freight shift lowers cost per tonne-kilometre for heavy non-perishable bulk cargo while saving Uganda's tarmac roads?",
                     options = listOf(
-                        "Using smaller motorcycles for cement",
-                        "Shifting bulk fuel and containers onto modernized railway/SGR lines and Lake Victoria wagon ferries",
-                        "Closing Mombasa port",
-                        "Shipping cement by helicopter"
+                        "Splitting cement bags onto motorcycles",
+                        "Transferring bulk containers, cement clinker, and fuel onto Standard Gauge / upgraded railways, pipelines, and Lake Victoria wagon ferries",
+                        "Closing Mombasa port permanently",
+                        "Transporting steel bars by passenger airplane"
                     ),
                     correctIndex = 1,
-                    explanation = "Rail and lake wagon ferries haul heavy bulk goods at far lower cost per tonne-kilometre while sparing national highways."
+                    explanation = "Rail, pipelines, and inland wagon ferries carry massive bulk tonnages cheaply with far lower road wear and carbon emissions."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t2_q3",
-                    scenario = "Landlocked Switzerland exports precision chemicals and machinery via barges loaded at Basel Port that travel unhindered through France, Germany, and the Netherlands straight to ocean ships at Rotterdam.",
-                    question = "Which key lesson from the Rhine Waterway can Uganda and EAC neighbors apply to Lake Victoria and cross-border rail?",
+                    scenario = "Landlocked Switzerland loads precision industrial chemicals onto multi-barge push-tows at Basel Port that glide smoothly through France, Germany, and the Netherlands directly into deep-sea container ships at Rotterdam Europort.",
+                    question = "Which combined legal and engineering lessons from the Rhine Waterway can East Africa apply to Lake Victoria and cross-border rail?",
                     options = listOf(
-                        "Charging high transit blockades at every border",
-                        "Multi-country treaty cooperation (like the Mannheim Convention), dredged ports, and seamless barge-rail-road transfers",
-                        "Building waterfalls across rivers",
-                        "Banning containerized cargo"
+                        "Charging punitive customs blockades at every border bridge",
+                        "Binding multi-country free-navigation treaties (like the 1868 Mannheim Convention), deep dredged ports, and seamless barge-rail-road container transfers",
+                        "Constructing artificial rapids across channels",
+                        "Banning standardized steel shipping containers"
                     ),
                     correctIndex = 1,
-                    explanation = "Cooperative treaties, mechanized container ports, and multimodal integration let landlocked Switzerland compete globally."
+                    explanation = "Cooperative riparian agreements, mechanized multimodal terminals, and channel maintenance let landlocked states compete globally."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t2_q4",
-                    scenario = "Explorers trying to sail a single cargo vessel uninterrupted from Lake Victoria all the way to the Mediterranean Sea encounter impassable rocky gorges near Masindi/Pakwach and vast tangled papyrus channels in South Sudan.",
-                    question = "Which physical obstacles prevent continuous ocean-to-source navigation along the Nile unlike the Rhine?",
+                    scenario = "Geographers comparing the Rhine and Nile note that cargo vessels travel uninterrupted ~800 km from Basel to the North Sea, whereas no single ocean barge can sail straight from Lake Victoria to Cairo.",
+                    question = "Which natural physical obstacles break continuous long-distance navigation along the Nile unlike the Rhine?",
                     options = listOf(
-                        "Frozen winter sea ice",
-                        "Waterfalls/rapids (Owen, Bujagali, Murchison, cataracts) and dense Sudd swamp vegetation",
-                        "Absence of water in Lake Victoria",
-                        "Coral reefs inside Lake Kyoga"
+                        "Seasonal winter sea ice across Lake Victoria",
+                        "Steep rocky waterfalls/cataracts (Owen, Bujagali, Murchison, Khartoum–Aswan) and dense floating Sudd papyrus swamps in South Sudan",
+                        "Complete lack of river water south of Aswan",
+                        "Coral atolls inside Lake Kyoga"
                     ),
                     correctIndex = 1,
-                    explanation = "Steep falls/cataracts and the marshy Sudd block continuous long-distance shipping along the Nile."
+                    explanation = "Tectonic waterfalls/rapids and vast choking Sudd marshes confine Nile shipping to isolated navigable reaches (e.g., Lake Albert, Lake Victoria)."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t2_q5",
-                    scenario = "During a dry year, an upstream Nile nation announces plans to divert huge volumes of river water for desert irrigation without consulting Uganda, Kenya, or downstream neighbors.",
-                    question = "Which regional body based in Entebbe provides the diplomatic forum to negotiate fair basin-wide water sharing?",
-                    options = listOf("UNBS", "The Nile Basin Initiative (NBI)", "NEMA", "Civil Aviation Authority"),
+                    scenario = "During an El Niño drought year, an upstream Nile basin country proposes diverting massive river volumes for desert irrigation without notifying Uganda or downstream Sudan and Egypt, risking severe water-level drops.",
+                    question = "Which intergovernmental organization headquartered in Entebbe exists specifically to mediate equitable, cooperative Nile management?",
+                    options = listOf("Uganda National Bureau of Standards", "The Nile Basin Initiative (NBI)", "NEMA", "Civil Aviation Authority"),
                     correctIndex = 1,
-                    explanation = "The Nile Basin Initiative (headquartered in Entebbe) coordinates equitable water use and joint projects among Nile riparian states."
+                    explanation = "The 10-nation Nile Basin Initiative (secretariat in Entebbe) coordinates shared hydro, irrigation, and environmental planning peacefully."
+                ),
+                QuizQuestion(
+                    id = "geo_s3_t2_q6",
+                    scenario = "An importer in Kampala brings 50 containers from Asia. She compares Route 1: Mombasa → Nairobi → Malaba → Kampala (Northern Corridor, ~1,150 km) vs Route 2: Dar es Salaam → Mwanza → Lake Victoria wagon ferry MV Kaawa → Port Bell (Central Corridor).",
+                    question = "Why is maintaining BOTH the Northern and Central Corridors strategically vital for landlocked Uganda?",
+                    options = listOf(
+                        "Because Dar es Salaam lies inside Uganda",
+                        "Diversifying sea routes prevents economic strangulation if one corridor faces port congestion, border strikes, or floods while spurring competitive transit tariffs",
+                        "Central Corridor requires zero border clearance",
+                        "Northern Corridor carries only air freight"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Alternate access through both Kenyan and Tanzanian corridors gives landlocked Uganda supply security and competitive freight pricing."
+                ),
+                QuizQuestion(
+                    id = "geo_s3_t2_q7",
+                    scenario = "Before the Eldoret–Kisumu pipeline extensions and Lake Victoria oil-jetty upgrades, hundreds of fuel tankers queued weekly on narrow highways through eastern Uganda, causing frequent fiery road crashes.",
+                    question = "Which specific transport advantages make pipelines superior to road tankers for refined petroleum transport?",
+                    options = listOf(
+                        "Pipelines carry bulky timber and bananas alongside petrol",
+                        "Continuous underground flow reduces highway crashes, fuel pilferage, road damage, and weather delays once high upfront capital is laid",
+                        "Pipelines require zero electricity or pumping stations",
+                        "Road tankers are completely immune to traffic jams"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Despite high initial construction cost, pipelines transport liquid fuel continuously, safely, and cheaply without tearing up national roads."
                 )
             )
         ),
@@ -863,68 +1106,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s3_t3_q1",
-                    scenario = "On steep volcanic slopes of Bududa District, families cut down deep-rooted trees to grow crops right up to vertical cliff edges; after three days of torrential El Niño rain, saturated topsoil collapses down the valley burying homes.",
-                    question = "Which combination of human factor and long-term adaptation solution explains and prevents such Bududa disasters?",
+                    scenario = "On steep volcanic ridges of Bududa District, families clear deep-rooted trees to cultivate right up to vertical slopes; after three days of torrential El Niño downpour, saturated topsoil liquefies and collapses onto lower homesteads.",
+                    question = "Which combined physical trigger and human factor caused the landslide, and what sustainable intervention reduces future deaths?",
                     options = listOf(
-                        "Earthquakes from oil drilling; solve by deeper ploughing",
-                        "Deforestation removed binding tree roots on steep slopes; solve via hillside agroforestry, stone terraces, and relocating homes to safer lower ground",
-                        "Glacial melting; solve by paving all slopes",
-                        "River meanders; solve by building ox-bow lakes"
+                        "Deep earthquakes from oil drilling; solve by steeper ploughing",
+                        "Deforestation removed binding tree roots on steep unstable slopes soaked by intense rain; solve via hillside agroforestry, stone terraces, and OPM planned resettlement off high-risk scarps",
+                        "Glacial meltwater from Lake Victoria; solve by paving slopes",
+                        "River ox-bow cutoffs; solve by burning grass"
                     ),
                     correctIndex = 1,
-                    explanation = "Tree roots anchor steep hillside regolith; removing vegetation lets rain-saturated soil slide, requiring afforestation, terracing, and planned resettlement."
+                    explanation = "Removing stabilizing tree roots lets saturated volcanic regolith slide; reforestation, terracing, and moving settlements off scarps save lives."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t3_q2",
-                    scenario = "A community development committee in Nakasongola drafts two projects: Project A distributes solar-powered drip-irrigation kits and drought-tolerant NARO cassava cuttings; Project B replaces diesel town generators with solar mini-grids and plants 20,000 trees.",
-                    question = "How are Project A and Project B classified in climate science?",
+                    scenario = "A district council in Nakasongola funds two climate projects: Project A distributes solar drip-irrigation kits and drought-tolerant early cassava cuttings; Project B replaces town diesel generators with solar mini-grids and plants 20,000 indigenous trees.",
+                    question = "How do climate scientists classify Project A vs Project B?",
                     options = listOf(
                         "Project A is Mitigation; Project B is Adaptation",
-                        "Project A is Climate Adaptation; Project B is Climate Mitigation",
-                        "Both increase greenhouse emissions",
-                        "Both are purely geological weathering"
+                        "Project A is Climate Adaptation (helping farmers cope with dry spells); Project B is Climate Mitigation (cutting root CO₂ emissions and expanding carbon sinks)",
+                        "Both increase atmospheric greenhouse gases",
+                        "Both are physical weathering processes"
                     ),
                     correctIndex = 1,
-                    explanation = "Drip irrigation and drought crops help farmers adapt to dry spells (Adaptation), while solar mini-grids and trees cut atmospheric CO₂ (Mitigation)."
+                    explanation = "Adaptation reduces vulnerability to existing/expected climate impacts, whereas Mitigation cuts root greenhouse gas accumulation."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t3_q3",
-                    scenario = "Examining a station's weather data: Jan 25°C (15 mm), Feb 26°C (25 mm), Mar 25°C (90 mm), Apr 24°C (190 mm), May 23°C (160 mm), Jun 22°C (70 mm), Jul 22°C (55 mm), Aug 23°C (80 mm), Sep 24°C (120 mm), Oct 24°C (175 mm), Nov 24°C (130 mm), Dec 25°C (40 mm).",
-                    question = "What is the annual temperature range, and which Ugandan region matches this bimodal rainfall pattern?",
+                    scenario = "A Ugandan weather station records monthly means: Jan 25°C (15 mm), Feb 26°C (25 mm), Mar 25°C (90 mm), Apr 24°C (190 mm), May 23°C (160 mm), Jun 22°C (70 mm), Jul 22°C (55 mm), Aug 23°C (80 mm), Sep 24°C (120 mm), Oct 24°C (175 mm), Nov 24°C (130 mm), Dec 25°C (40 mm).",
+                    question = "What are the station's Annual Temperature Range and Total Annual Rainfall, and which Ugandan climate zone does it represent?",
                     options = listOf(
-                        "Range 14°C; Karamoja semi-desert",
-                        "Range 4°C (26°C − 22°C); Southern / Lake Victoria Basin bimodal regime",
-                        "Range 22°C; Alpine glacier summit",
-                        "Range 1°C; Sahara Desert"
+                        "Range 14°C; Total 650 mm; Karamoja semi-arid",
+                        "Range 4°C (26°C − 22°C); Total 1,150 mm; Southern / Lake Victoria Basin bimodal regime (peaks in Apr and Oct)",
+                        "Range 22°C; Total 2,400 mm; Alpine glacier zone",
+                        "Range 1°C; Total 150 mm; Sahara Desert"
                     ),
                     correctIndex = 1,
-                    explanation = "Highest (26°C) minus lowest (22°C) = 4°C; two rainfall peaks (Apr & Oct) characterize Uganda's Lake Victoria bimodal climate."
+                    explanation = "26°C − 22°C = 4°C range; summing all 12 monthly rainfall totals = 1,150 mm with classic Apr/Oct equatorial bimodal peaks."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t3_q4",
-                    scenario = "In Kasese Town, heavy mountain storms cause River Nyamwamba to burst its banks every few years, sweeping boulders across bridges and destroying homes built close to the riverbank.",
-                    question = "Which structural flood-risk reduction measure reinforces unstable riverbanks while respecting the river buffer?",
+                    scenario = "In Kasese Municipality, torrential mountain storms repeatedly swell River Nyamwamba until boulder-laden floods smash bridges and flood homes erected close to the banks.",
+                    question = "Which engineered structural measure stabilizes eroding riverbanks while pairing safely with land-use rules?",
                     options = listOf(
-                        "Dumping plastic sacks inside the channel",
-                        "Constructing wire-mesh stone gabion walls along vulnerable bends and enforcing settlement-free buffer zones",
-                        "Deforesting the upper Rwenzori valley",
-                        "Blocking the river with mud"
+                        "Dumping loose plastic sacks inside the riverbed",
+                        "Constructing wire-mesh stone gabion walls along vulnerable curves, desilting channels, and enforcing settlement-free riverbank buffers",
+                        "Clearing upper Rwenzori forests to speed runoff",
+                        "Blocking the river mouth with clay bricks"
                     ),
                     correctIndex = 1,
-                    explanation = "Stone-filled gabion baskets dissipate flood energy against bank erosion, paired with clearing buildings out of the flood zone."
+                    explanation = "Flexible stone-filled gabion baskets absorb flood-boulder impact and protect banks while buffer zoning keeps homes out of flood paths."
                 ),
                 QuizQuestion(
                     id = "geo_s3_t3_q5",
-                    scenario = "Satellite photos taken in 1906, 1990, and 2023 show the white ice caps atop Margherita Peak on Mount Rwenzori shrinking from ~6.5 km² to less than 0.4 km².",
-                    question = "What global environmental trend is directly confirmed by this 117-year retreat of equatorial glaciers?",
+                    scenario = "Comparing colonial expedition maps from 1906 with 2023 satellite imagery, glaciologists measure Mount Rwenzori's equatorial ice caps shrinking from ~6.5 km² to less than 0.4 km².",
+                    question = "Which global atmospheric trend explains this 117-year glacial retreat, and what downstream effect threatens Kasese farmers?",
                     options = listOf(
-                        "Rapid global cooling",
-                        "Long-term atmospheric warming driven by rising greenhouse gas concentrations",
-                        "Sudden drop in Uganda's altitude",
-                        "Increased snowfall over Kasese"
+                        "Rapid global cooling increasing ice volume",
+                        "Rising global temperatures from accumulating greenhouse gases (CO₂, CH₄), eventually reducing dry-season glacial meltwater feeding Rwenzori rivers like Mubuku",
+                        "Sudden sinking of Mt. Rwenzori below sea level",
+                        "Increasing snowfall across western Uganda"
                     ),
                     correctIndex = 1,
-                    explanation = "Rising global and regional temperatures accelerate melting of tropical mountain glaciers faster than snowfall can replenish them."
+                    explanation = "Tropical mountain glaciers are sensitive thermometers of atmospheric warming; losing them disrupts steady dry-season river flow."
+                ),
+                QuizQuestion(
+                    id = "geo_s3_t3_q6",
+                    scenario = "When drawing a climograph for Moroto (unimodal 740 mm rain peaking May–Aug, Nov–Feb <15 mm/month) during a UCE practical, a learner draws temperature as vertical bars and rainfall as a jagged line both sharing one scale.",
+                    question = "What standard graphical convention must the learner correct on her climograph?",
+                    options = listOf(
+                        "Put years instead of Jan–Dec on the X-axis",
+                        "Plot monthly rainfall (mm) as vertical bars on one Y-axis and monthly mean temperature (°C) as a smooth continuous line on the opposite dual Y-axis",
+                        "Omit the dry-season months",
+                        "Draw both rainfall and temperature as pie slices"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Standard climographs use dual Y-axes: bar columns for rainfall totals (mm) and a smooth line curve for mean temperature (°C)."
+                ),
+                QuizQuestion(
+                    id = "geo_s3_t3_q7",
+                    scenario = "Record rainfall in 2020–2024 pushed Lake Victoria's water level higher than the 1964 peak, submerging beaches, hotels, and informal settlements built inside low-lying shoreline reserves near Entebbe, Ggaba, and Jinja.",
+                    question = "What key urban-planning lesson must lakeside councils enforce as lake levels fluctuate under climate change?",
+                    options = listOf(
+                        "Grant permanent land titles inside submerged reed beds",
+                        "Strictly enforce NEMA's shoreline buffer zone (100–200 m above high-water mark), elevate port piers, and preserve lakeside papyrus buffers",
+                        "Drain Lake Victoria down by 20 metres",
+                        "Build brick houses closer to open waves"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Respecting high-water shoreline setbacks and intact papyrus buffers protects communities and infrastructure during natural wet-decade surges."
                 )
             )
         ),
@@ -971,68 +1240,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s4_t1_q1",
-                    scenario = "A single farming family in Saskatchewan, Canada cultivates 800 hectares of flat black soil using GPS-guided seed drills and combine harvesters, storing grain in tall railway-side silos for St. Lawrence Seaway bulk ships.",
-                    question = "Which geographical factors explain why Canadian Prairies achieve high output per worker despite sparse rural labor?",
+                    scenario = "On a comparative study tour in Saskatchewan, Canada, a single family enterprise cultivates 950 hectares of flat black Chernozem prairie using GPS-steered seed drills, combine harvesters, and pneumatic augers loading grain directly into towering rail-side elevators bound for Thunder Bay on Lake Superior. Meanwhile, a smallholder family in Kabale cultivates 1.2 hectares across four fragmented hillside terraces using hand hoes and ox-ploughs.",
+                    question = "Which geographical and socio-economic combination explains why the Canadian Prairies achieve far higher output per worker while East African highlands require an alternative mechanization strategy?",
                     options = listOf(
-                        "Terraced steep volcanic slopes",
-                        "Vast flat topography, fertile Chernozem soils, full mechanization, and bulk rail-to-seaway transport",
-                        "Year-round equatorial convectional thunderstorms",
-                        "Intensive hand-hoe weeding by thousands of laborers"
+                        "Saskatchewan farms lie on terraced volcanic craters requiring hand labor",
+                        "Vast glacial plains, unified large landholdings, sparse rural labor, high capital access, and integrated rail-seaway bulk logistics favor giant machinery in Canada, whereas Uganda's steep hills and small plots suit shared mini-tractors, ox-traction, and contour soil conservation",
+                        "Canada experiences year-round equatorial rainfall allowing six wheat harvests annually",
+                        "Kabale lacks fertile volcanic and humic soils needed for highland crop growth"
                     ),
                     correctIndex = 1,
-                    explanation = "Flat expansive plains allow giant machinery to operate efficiently, backed by fertile soils and integrated rail/waterway exports."
+                    explanation = "Gentle topography, large consolidated acreage, scarce labor, capital investment, and St. Lawrence bulk transport allow Prairie economies of scale, whereas Ugandan highlands require appropriate small-scale mechanization."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t1_q2",
-                    scenario = "In the 1930s, severe drought and relentless monoculture wheat ploughing turned US Great Plains topsoil into choking black dust storms ('Dust Bowl') that ruined thousands of farms.",
-                    question = "Which soil conservation practices restored Prairie productivity and also benefit dry Ugandan rangelands?",
+                    scenario = "During the 1930s on the US Great Plains, farmers ploughed under deep-rooted native prairie grasses across millions of acres to plant continuous monoculture wheat, exposing loose topsoil to fierce dry winds that blew black dust storms ('Dust Bowl') all the way to the Atlantic coast. Several Ugandan pastoral-agricultural transitions in Nakasongola and Karamoja now risk similar bare-soil wind erosion when bush is cleared indiscriminately.",
+                    question = "Which integrated set of agronomic soil-conservation techniques restored the North American Prairies and directly protects dry Ugandan farm corridors?",
                     options = listOf(
-                        "Continuous deep ploughing of bare soil in dry winds",
-                        "Planting tree shelterbelts, strip cropping, crop rotation, and zero/minimum tillage mulching",
-                        "Draining all rivers",
-                        "Burning grass every month"
+                        "Deep annual disc ploughing followed by burning all crop stalks after harvest",
+                        "Planting windbreak tree shelterbelts perpendicular to prevailing winds, strip cropping alternating wheat with hay, crop rotation with legumes, and zero/minimum tillage leaving protective surface stubble",
+                        "Draining all seasonal wetlands and eliminating livestock completely",
+                        "Applying heavy synthetic nitrates without organic mulch or cover crops"
                     ),
                     correctIndex = 1,
-                    explanation = "Windbreak shelterbelts, crop rotation, and leaving protective stubble cover prevent wind erosion and retain soil moisture."
+                    explanation = "Shelterbelts break wind speed near ground level, while zero-tillage stubble and strip/legume rotations bind soil moisture and organic humus against deflation."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t1_q3",
-                    scenario = "Before 1933, the Tennessee River flooded towns every spring while stripped hillsides washed red clay downstream; today a chain of dams powers rural factories, controls floods, and supports busy river barges.",
-                    question = "What core planning principle from the Tennessee Valley Authority (TVA) applies directly to Uganda's river basins?",
+                    scenario = "Before 1933, the Tennessee River Valley suffered devastating spring floods that washed stripped hillside red clay into reservoirs, left rural farms without electricity, and disrupted river barges—until the Tennessee Valley Authority (TVA) built 30+ dams alongside mass hillside reforestation, contour farming, malaria-drainage works, and fertilizer extension across seven states.",
+                    question = "What critical watershed-governance principle from the TVA must Uganda apply across the River Rwizi, Manafwa, and Upper Victoria Nile basins to protect Isimba and Karuma dams?",
                     options = listOf(
-                        "Treating power dams separately from forest conservation",
-                        "Multi-purpose basin planning integrating hydropower, watershed reforestation, flood control, and community agriculture",
-                        "Prohibiting all dams globally",
-                        "Exporting water by airplane"
+                        "Construct concrete dam walls without consulting upstream hillside farmers",
+                        "Treat each river basin as one integrated unit linking hydropower engineering with upper-catchment reforestation, terraced soil conservation, flood control, and rural livelihood support so silt never chokes reservoirs",
+                        "Evict every farmer within 100 km of any river tributary permanently",
+                        "Allow unrestricted sand mining immediately upstream of power turbines"
                     ),
                     correctIndex = 1,
-                    explanation = "TVA showed that dams last longest when paired with upper-catchment reforestation, soil care, navigation, and rural electrification."
+                    explanation = "TVA succeeded because hydroelectric reservoirs were protected by aggressive upstream reforestation, contour farming, and community economic revitalization—preventing reservoir siltation."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t1_q4",
-                    scenario = "When deep underground coal mines in Germany's Ruhr Valley became uneconomic in the late 20th century, planners did not abandon cities like Essen and Dortmund; instead, they funded technical universities, clean logistics, and parkland restoration.",
-                    question = "What strategic lesson does the Ruhr transition teach Ugandan industrial towns like Jinja or Kasese?",
+                    scenario = "When deep Ruhr coal seams in Germany grew expensive and Asian steelmakers outcompeted traditional blast furnaces around Essen, Duisburg, and Dortmund in the late 20th century, regional authorities resisted abandoning the cities. Instead, they converted slag heaps into landscaped parks, built technical universities, subsidized robotics and clean logistics hubs along the Rhine–Ruhr canal network, and retrained laid-off miners.",
+                    question = "What strategic industrial-planning lesson does the Ruhr restructuring offer Ugandan industrializing hubs such as Jinja, Tororo, and Kasese (post-Kilembe copper)?",
                     options = listOf(
-                        "Rely permanently on one declining raw mineral",
-                        "Diversify into skilled technical education, modern manufacturing, clean tech, and multi-sector services",
-                        "Demolish railways when mines close",
-                        "Ban foreign engineering training"
+                        "Concentrate an entire town's employment permanently on a single raw mineral extraction plant",
+                        "Reinvest early extractive wealth into technical/STEM education, clean infrastructure, and high-value diversified manufacturing and logistics before primary deposits deplete",
+                        "Dismantle railways and ports whenever commodity prices fluctuate downward",
+                        "Ignore environmental remediation of abandoned mines and industrial effluents"
                     ),
                     correctIndex = 1,
-                    explanation = "Economic resilience comes from retraining labor and diversifying beyond a single extractive resource."
+                    explanation = "Industrial resilience requires upgrading workforce STEM skills, rehabilitating post-mining land, and diversifying into clean high-value industries before single-resource shocks hit."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t1_q5",
-                    scenario = "A local developer argues that because the Netherlands successfully drained Dutch polders for lucrative dairy and flower farms, Wakiso District should drain all remaining Lake Victoria papyrus swamps for estates.",
-                    question = "Why is this geographical comparison flawed for Uganda?",
+                    scenario = "A private real-estate syndicate cites the Netherlands' famous Zuiderzee and Flevoland polders—reclaimed behind the 32-km Afsluitdijk seawall for high-yield horticulture and stall-fed dairy—as justification to backfill Kampala's Nakivubo and Lubigi freshwater papyrus swamps with murram for residential warehouses.",
+                    question = "Why is citing Dutch polder reclamation to justify draining Kampala's inland papyrus wetlands geographically and ecologically flawed?",
                     options = listOf(
-                        "Papyrus swamps contain too much gold",
-                        "Holland reclaimed coastal saltwater bays due to extreme land scarcity behind sea dykes, whereas Uganda's inland wetlands are essential freshwater filters and flood buffers",
-                        "Uganda lacks sunshine for grass",
-                        "Dutch polders lie 3,000 m above sea level"
+                        "Uganda lacks sufficient rainfall to sustain grass growth on drained swamp soil",
+                        "The densely populated Netherlands enclosed shallow coastal saltwater bays behind sea dykes out of acute territorial scarcity, whereas Uganda's inland freshwater wetlands act as irreplaceable flood buffers and natural bio-filters purifying urban runoff before Lake Victoria drinking-water intakes",
+                        "Dutch polders lie at 2,500 m above sea level inside volcanic calderas",
+                        "Papyrus wetlands in Uganda generate commercial crude oil reserves"
                     ),
                     correctIndex = 1,
-                    explanation = "Draining Uganda's inland freshwater wetlands destroys flood control, fisheries, and clean-water filtration needed by cities around Lake Victoria."
+                    explanation = "Dutch coastal sea reclamation solved extreme land scarcity while carefully preserving inland water storage; draining Kampala's urban wetlands destroys flood attenuation and sewage filtration."
+                ),
+                QuizQuestion(
+                    id = "geo_s4_t1_q6",
+                    scenario = "Before the St. Lawrence Seaway opened in 1959, ocean vessels sailing up the St. Lawrence River halted at Montreal because fierce rapids and a 183-metre elevation jump up to Lake Superior blocked passage to steel mills in Chicago, Cleveland, and Hamilton. Engineers constructed deep dredged channels, series of hydraulic locks (such as the Welland Canal bypassing Niagara Falls), and river ice-control booms.",
+                    question = "How does the St. Lawrence Seaway illustrate the overcoming of physical transport barriers compared to river navigation challenges in East Africa?",
+                    options = listOf(
+                        "Locks and bypassed canals permanently eliminated winter freezing across North America",
+                        "Engineering locks and bypass canals overcame steep gradient breaks and waterfalls to link landlocked continental industrial hubs directly to ocean shipping—paralleling why rapids like Murchison Falls historically fragmented continuous Nile navigation",
+                        "It proved inland waterways only work in tropical equatorial lakes",
+                        "It replaced all freight trains across Canada with passenger ferries"
+                    ),
+                    correctIndex = 1,
+                    explanation = "River rapids, falls, and elevation drops break continuous navigation; engineered lock canals overcame them on the St. Lawrence (though seasonal winter ice still closes it ~3 months annually), whereas East Africa relies on rail/road bypasses around Nile falls."
+                ),
+                QuizQuestion(
+                    id = "geo_s4_t1_q7",
+                    scenario = "Following the 1953 North Sea storm surge that killed over 1,800 people in Zeeland, Dutch engineers combined rigid concrete seawalls with movable storm-surge barriers (like the Maeslantkering) and later shifted toward 'Room for the River' projects—widening floodplains and lowering dykes selectively rather than simply building higher concrete embankments everywhere.",
+                    question = "Which flood-resilience lesson from modern Dutch 'Room for the River' planning applies directly to flood-prone zones like Kasese's River Nyamwamba and Mbale's River Nabuyonga?",
+                    options = listOf(
+                        "Narrow river channels as tightly as possible with concrete shops right on the banks",
+                        "Pair structural protection around critical infrastructure with wide vegetated floodplain buffers and setback zones that give seasonal floodwaters safe space to spread and slow down",
+                        "Remove all upstream mountain vegetation to speed peak runoff into Lake Kyoga",
+                        "Build hospitals inside dry seasonal riverbeds because floods occur infrequently"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Giving rivers room via wide vegetated floodplains and strict encroachment setbacks reduces peak flood velocity far more safely than squeezing channels between walls."
                 )
             )
         ),
@@ -1079,68 +1374,94 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s4_t2_q1",
-                    scenario = "Egyptian farmers along the Nile Valley harvest three irrigated crops per year instead of one flood crop, yet agronomists complain they must buy costly chemical nitrates while Mediterranean seawater creeps slowly into coastal delta rice fields.",
-                    question = "How did the Aswan High Dam create both the farming gain and the delta drawback?",
+                    scenario = "Since the Aswan High Dam impounded Lake Nasser in 1970, Egyptian farmers along the Nile Valley cultivate three irrigated crops annually instead of one seasonal flood crop and tap 2,100 MW of hydroelectricity. However, coastal engineers report Mediterranean seawater encroaching into shrinking Nile Delta rice fields while farmers spend millions importing synthetic nitrate fertilizers.",
+                    question = "How did a single river-engineering project produce both these agricultural gains and ecological drawbacks?",
                     options = listOf(
-                        "It dried up Lake Victoria completely",
-                        "Lake Nasser stores water for year-round perennial irrigation, but traps natural nutrient-rich river silt behind the dam",
-                        "It turned Nile water into crude oil",
-                        "It reversed the Nile into Ethiopia"
+                        "Lake Nasser dried up Lake Victoria completely while cooling Mediterranean waters",
+                        "Regulated perennial storage behind Aswan eliminated seasonal droughts and powered industry, yet trapped fertile alluvial silt in Lake Nasser—starving downstream floodplains of natural nutrients and reducing delta sediment deposition against sea waves",
+                        "The dam reversed the Nile southward into Ethiopia's highlands",
+                        "Egyptian cotton crops consumed all underground crude oil reserves"
                     ),
                     correctIndex = 1,
-                    explanation = "Aswan stabilized water supply for perennial irrigation while trapping natural silt in Lake Nasser, eroding delta fertility and coastal balance."
+                    explanation = "Trapping silt behind Aswan enabled reliable perennial irrigation and hydro power, but deprived downstream soils of natural silt fertility and accelerated coastal delta erosion and salinization."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t2_q2",
-                    scenario = "While touring coastal port factories near Tokyo and Osaka, students are surprised to find giant steelworks and car assembly plants operating in a country with almost no domestic iron ore or oilfields.",
-                    question = "Which strategic combination explains Japan's industrial success despite poor domestic mineral reserves?",
+                    scenario = "During a comparative geography seminar, students examine industrial trade statistics for Japan's Tokyo–Yokohama (Keihin) and Osaka–Kobe–Kyoto (Hanshin) belts: mountainous volcanic islands with almost no domestic iron ore, bauxite, or petroleum nevertheless export high-value automobiles, robotics, precision optics, and ships worldwide.",
+                    question = "Which strategic combination enabled Japan to overcome acute domestic mineral scarcity?",
                     options = listOf(
-                        "Banning foreign trade completely",
-                        "Deep coastal ports importing bulk raw materials cheaply + highly skilled technical workforce adding high precision value for global export",
-                        "Mining gold under Mount Fuji",
-                        "Focusing solely on subsistence rice"
+                        "Closing all seaports and prohibiting international raw-material imports",
+                        "Building deep-water coastal ports on reclaimed bays to import bulk ores cheaply by supertanker, backed by abundant hydro/nuclear power, disciplined STEM education, 'Kaizen' quality control, and high-value export engineering",
+                        "Converting steep mountain peaks into vast mechanized wheat prairies",
+                        "Depending solely on raw timber exports to Europe"
                     ),
                     correctIndex = 1,
-                    explanation = "Coastal deep-water logistics, reliable energy, and superior engineering/education let Japan turn imported inputs into high-value exports."
+                    explanation = "Coastal bulk-import logistics, reliable industrial power, skilled human capital, and continuous precision innovation turn low-cost imported inputs into high-value exports."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t2_q3",
-                    scenario = "In the 1980s, Shenzhen was a small fishing town; after planners provided serviced land, reliable power, deep container berths, and export tax incentives, thousands of electronics and textile factories clustered there creating millions of jobs.",
-                    question = "Which Chinese development tool transformed Shenzhen, and what is Uganda's closest parallel?",
+                    scenario = "In 1980, Shenzhen on China's Pearl River Delta was a modest fishing settlement of ~30,000 people; within four decades it grew into a multi-million global electronics and logistics powerhouse after Beijing designated it a Special Economic Zone (SEZ) with serviced factory parks, deep container ports, tax holidays, and fast customs clearance.",
+                    question = "How are Uganda's industrial parks at Namanve, Mbale, and Kapeeka adapting China's SEZ concept, and what complementary bottlenecks must still be solved?",
                     options = listOf(
-                        "Nomadic herding; parallel to Karamoja pastures",
-                        "Special Economic Zones (SEZs); parallel to Uganda's serviced industrial parks like Namanve, Mbale, and Kapeeka",
-                        "Closed isolationism; parallel to 1970s magendo",
-                        "Monoculture plantations; parallel to Mabira Forest"
+                        "By replacing all paved roads with footpaths and banning foreign investment",
+                        "By clustering serviced land, dedicated electricity substations, and tax incentives to attract factories—while needing reliable affordable power, skilled vocational technicians, and efficient Standard Gauge Rail/port links to Mombasa to match SEZ export competitiveness",
+                        "By exporting exclusively unprocessed wet coffee cherries through Entebbe Airport",
+                        "By abandoning domestic food production to focus only on fishing"
                     ),
                     correctIndex = 1,
-                    explanation = "SEZs concentrated infrastructure and investor incentives to ignite manufacturing—a model Uganda adapts through serviced industrial parks."
+                    explanation = "SEZs succeed when serviced parks pair with low-cost reliable energy, skilled labor, streamlined bureaucracy, and cheap freight corridors to seaports."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t2_q4",
-                    scenario = "Fishermen in Nigeria's Rivers State abandon ruined creeks coated in black crude oil slicks while continuous gas flares light up the night sky, sparking local protests despite billions in national oil revenue.",
-                    question = "Which critical policy safeguard must Uganda's Albertine oil development enforce to avoid repeating this tragedy?",
+                    scenario = "In Nigeria's Niger Delta, decades of unmonitored oil spills, pipeline sabotage, and continuous routine gas flaring have blackened mangrove creeks, killed artisanal fisheries, caused acid rain over cassava plots, and fueled local militancy despite massive national petroleum earnings.",
+                    question = "Which concrete regulatory and economic safeguards must govern Uganda's Albertine Graben oil and refinery operations (Tilenga, Kingfisher, Kabaale) to avoid the Niger Delta 'resource curse'?",
                     options = listOf(
-                        "Allowing unmonitored waste dumping",
-                        "Zero routine gas flaring, strict pipeline leak detection, water-treatment facilities, and transparent local community benefits",
-                        "Closing all schools in Hoima",
-                        "Refusing environmental audits"
+                        "Exempting oil multinationals from Environmental Impact Assessments to speed extraction",
+                        "Strictly banning routine gas flaring (capturing LPG/power), enforcing double-walled pipeline monitoring and produced-water treatment, funding transparent local content/community royalties, and investing revenues in agriculture, education, and roads",
+                        "Closing Murchison Falls National Park and relocating all fishermen permanently",
+                        "Shipping 100% of oil wealth abroad without developing domestic value addition"
                     ),
                     correctIndex = 1,
-                    explanation = "Strict environmental monitoring, banning routine gas flaring, and transparent community investment prevent the 'resource curse'."
+                    explanation = "Strict environmental enforcement (zero routine flaring, oil-spill containment), transparent revenue management, and reinvesting finite oil earnings into durable sectors prevent resource-curse decay."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t2_q5",
-                    scenario = "Economists compare Uganda's dependence on raw coffee beans with Ghana's cocoa sector: whenever global London commodity prices dip by 30%, thousands of rural growers lose expected income even after a good harvest.",
-                    question = "Which structural economic step protects both Uganda and Ghana from raw-commodity price shocks?",
+                    scenario = "Economists comparing Uganda's coffee-led export structure with Ghana's Cocoa Triangle (Kumasi–Sunyani) observe that when international futures prices fall by 35% due to bumper harvests in Brazil or Côte d'Ivoire, smallholder incomes crash—whereas European chocolate and roasted-coffee brands earn stable high retail margins from the very same beans.",
+                    question = "Which structural economic transformation protects both Uganda and Ghana from volatile raw-commodity price shocks?",
                     options = listOf(
-                        "Cutting down all coffee and cocoa trees",
-                        "Local agro-processing (roasting coffee, making chocolate/cocoa butter) and diversifying exports across EAC/AfCFTA markets",
-                        "Exporting wet unprocessed beans faster",
-                        "Stopping agricultural cooperatives"
+                        "Uprooting perennial coffee and cocoa trees to import refined sugar",
+                        "Investing in domestic agro-processing (roasting, instant coffee, cocoa butter/chocolate manufacture), strict quality grading, and intra-African regional trade under EAC and AfCFTA",
+                        "Exporting ungraded wet beans faster at spot farm-gate prices",
+                        "Dismantling farmer marketing cooperatives so middlemen set prices individually"
                     ),
                     correctIndex = 1,
-                    explanation = "Value addition and export diversification reduce vulnerability to volatile raw-commodity world markets."
+                    explanation = "Local agro-value addition captures higher margins and jobs while diversified regional AfCFTA/EAC markets cushion global commodity price swings."
+                ),
+                QuizQuestion(
+                    id = "geo_s4_t2_q6",
+                    scenario = "South Africa's Witwatersrand / Gauteng (Johannesburg–Pretoria–Vereeniging) industrial belt initially grew around deep gold reefs and nearby coal basins, then expanded into iron-and-steel works, Sasol synthetic fuels, mining machinery, banking, and railways—yet today faces power blackouts, acid mine drainage contaminating streams, and mine closures.",
+                    question = "What dual lesson does South Africa's PWV/Gauteng industrial experience highlight for East Africa's emerging mining and manufacturing corridors (e.g., Tororo phosphates/steel, Kilembe cobalt tailings, Karamoja marble/gold)?",
+                    options = listOf(
+                        "Mineral wealth automatically eliminates power grid planning and water pollution risks",
+                        "Backward and forward linkages (turning minerals into machinery, chemicals, and steel) multiply urban jobs, but neglecting energy diversification and acid-mine-drainage remediation creates severe long-term ecological and economic costs",
+                        "Coal mining cannot coexist with railway construction",
+                        "Gold reefs permanently regenerate within five years of excavation"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Industrial linkages turn extraction into broad manufacturing capacity, yet sustainable growth requires clean energy investment and strict mine-water remediation."
+                ),
+                QuizQuestion(
+                    id = "geo_s4_t2_q7",
+                    scenario = "Over the past two decades, rapid coal-powered industrialization in northern and eastern China caused severe urban smog and river pollution, prompting Beijing to mandate strict factory emissions caps and become the world's largest installer of solar panels, wind turbines, electric vehicles, and mega-hydropower like the Three Gorges Dam.",
+                    question = "Why does China's industrial-environmental pivot offer a vital 'leapfrogging' opportunity for Uganda's clean energy and transport planning?",
+                    options = listOf(
+                        "Uganda should first build heavy coal power plants across Wakiso before adopting hydro or solar",
+                        "Because Uganda already generates most electricity from hydropower and enjoys high equatorial solar potential, it can power industrial parks, electric buses/motorcycles, and agro-processing cleanly from the outset rather than repeating costly fossil-fuel smog cycles",
+                        "Three Gorges Dam proved hydropower produces zero electricity",
+                        "Solar panels cannot generate current near the Equator"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Clean hydropower and solar energy let Uganda industrialize and electrify urban mobility without suffering severe coal-era air pollution."
                 )
             )
         ),
@@ -1186,63 +1507,84 @@ object GeographyData {
             quizQuestions = listOf(
                 QuizQuestion(
                     id = "geo_s4_t3_q1",
-                    scenario = "On a 1:50,000 topographic map extract, a sub-county health clinic lies at elevation 1,180 m while a hilltop water reservoir tank 3.0 cm away on the map sits at elevation 1,330 m.",
-                    question = "What is the average slope gradient of the gravity water pipe running from the reservoir to the clinic?",
-                    options = listOf("1 in 5", "1 in 10", "1 in 20", "1 in 50"),
+                    scenario = "On a 1:50,000 Uganda Survey topographic map extract of Kapchorwa, a sub-county health clinic stands at Grid 314582 on the 1,240 m contour, while a gravity-fed water reservoir tank at Grid 350606 sits on the 1,420 m contour. A student measures the straight-line pipeline route between the two points on paper as 4.5 cm.",
+                    question = "What is the average slope gradient along the proposed pipeline from the reservoir down to the health clinic?",
+                    options = listOf("1 in 8", "1 in 12.5", "1 in 25", "1 in 125"),
                     correctIndex = 1,
-                    explanation = "Vertical Interval = 1,330 − 1,180 = 150 m. Horizontal Equivalent = 3.0 cm × 500 m/cm = 1,500 m. Gradient = 150 / 1,500 = 1 in 10."
+                    explanation = "Vertical Interval (VI) = 1,420 m − 1,240 m = 180 m. Horizontal Equivalent (HE) = 4.5 cm × 500 m/cm = 2,250 m. Gradient = 180 / 2,250 = 1 / 12.5 (1 in 12.5)."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t3_q2",
-                    scenario = "An engineering team receives a photograph of Jinja City taken directly from an aircraft flying vertically overhead: every street intersection forms true right angles, rooftops are clear, no sky or horizon appears, and building heights cannot be seen.",
-                    question = "Which type of photograph are the engineers analyzing, and why is it ideal for town mapping?",
+                    scenario = "Urban planners in Jinja examine a photograph captured directly downward at 90° from a survey aircraft: every street intersection forms crisp right angles, corrugated iron rooftops and roundabouts appear at uniform scale, no sky or horizon line is visible, and side walls of buildings are hidden.",
+                    question = "Which photograph type are the planners analyzing, and what specific advantage and limitation does it pose compared to a ground photograph?",
                     options = listOf(
-                        "Ground portrait photograph; shows side wall heights best",
-                        "Vertical aerial photograph; provides a distortion-minimal plan view suitable for measuring road grids and land plots",
-                        "Low oblique photograph; includes skyline mountains",
-                        "Underwater bathymetrical photo"
+                        "Ground general-view photograph; advantage is showing vertical crop heights, limitation is blocking distant valleys",
+                        "Vertical aerial photograph; advantage is minimal perspective distortion making it ideal for scaled town-plan mapping, while its limitation is hiding building heights and vertical cliff profiles",
+                        "Low oblique photograph; advantage is showing horizon clouds clearly",
+                        "Panoramic ground sketch; usable only for identifying soil colors"
                     ),
                     correctIndex = 1,
-                    explanation = "A 90° vertical aerial photograph lacks horizon distortion, functioning almost directly like a scaled planimetric map."
+                    explanation = "A vertical aerial photo lacks horizon perspective distortion so distances/angles map accurately, though heights and vertical profiles are concealed."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t3_q3",
-                    scenario = "During a UCE photograph section, a student writes: 'There are dark volcanic rocks and cows.' without specifying where in the photograph those features appear.",
-                    question = "How must the student rewrite the observation to score full UCE geography marks?",
+                    scenario = "During a UCE Geography Paper 1 mock exam, a candidate looks at a scenic photograph of terraced Kigezi hills and writes: 'There are lush green crops, houses, and steep dark mountains.' The examiner awards only 1 out of 6 marks because no spatial zoning or crop/landform evidence was cited.",
+                    question = "How must the candidate systematically locate and describe features to earn full UCE photograph-interpretation marks?",
                     options = listOf(
-                        "Use Eastings and Northings on the photograph",
-                        "Specify the exact 3×3 zone—such as 'in the left foreground, Friesian cattle graze' and 'in the central background, a steep volcanic cone rises'",
-                        "Guess the district name without describing features",
-                        "Skip sketching the skyline"
+                        "Assign 6-figure Eastings and Northings directly onto the camera print",
+                        "Divide the frame into a 3×3 grid (Foreground, Middleground, Background × Left, Centre, Right), identify specific observable features (e.g., terraced banana/Irish potato strips in the right middleground, nucleated homesteads in the left foreground), and deduce climate/relief from visible clues",
+                        "Write district population statistics memorized from textbooks instead of visual observations",
+                        "Draw a pie chart in place of a framed landscape sketch"
                     ),
                     correctIndex = 1,
-                    explanation = "Photographs have no map grid coordinates; accurate answers reference Foreground, Middleground, Background and Left, Centre, Right."
+                    explanation = "Photographs have no map grid coordinates; UCE examiners award marks for precise 3×3 zone referencing and visual evidence-based deduction."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t3_q4",
-                    scenario = "Inspecting a Ugandan map extract, planners want to build a new boarding secondary school. Site A (Grid 412584) sits on blue papyrus-swamp symbols beside a winding river; Site B (Grid 446602) sits on widely spaced brown contours 1.5 km from a murram road and trading centre.",
-                    question = "Which site should planners recommend and why?",
+                    scenario = "District engineers reviewing a 1:50,000 map sheet of Wakiso must select a site for a new regional referral hospital and boarding college. Site A (Grid 412584) lies within blue papyrus-swamp symbols beside a meandering river; Site B (Grid 446602) occupies widely spaced brown contours 400 m from an all-weather tarmac road junction; Site C (Grid 488635) sits atop a steep conical hill where 20 m contours almost touch.",
+                    question = "Which site provides the soundest geographical justification, and why are the other two unsuitable?",
                     options = listOf(
-                        "Site A, because swamp mud anchors foundations best",
-                        "Site B (446602), because gently sloping, well-drained ground near roads avoids flood/malaria risks and complies with wetland protection",
-                        "Site A, because papyrus blocks access roads",
-                        "Neither, because schools must sit on vertical cliffs"
+                        "Site A (412584), because wetland mud lowers concrete foundation costs",
+                        "Site B (446602), because wide contours indicate gentle, stable, flood-free terrain with convenient road access, whereas Site A risks flooding/malaria/NEMA violations and Site C's steep cliffs impose high earthworks and transport barriers",
+                        "Site C (488635), because ambulances climb vertical escarpments rapidly",
+                        "Site A (412584), because papyrus reeds supply hospital electricity directly"
                     ),
                     correctIndex = 1,
-                    explanation = "Wide contours indicate gentle, stable, flood-free terrain with easy road access while sparing protected wetlands."
+                    explanation = "Gentle well-drained relief near transport corridors minimizes construction, flooding, and vector risks while respecting wetland buffer laws."
                 ),
                 QuizQuestion(
                     id = "geo_s4_t3_q5",
-                    scenario = "Looking along the Kampala–Gulu highway on a topographic map sheet, small black settlement rectangles stretch continuously for 6 kilometres right along both sides of the tarmac road, leaving wide open pastures far behind them.",
-                    question = "Which settlement pattern is shown, and what primary factor attracts homesteads into that formation?",
+                    scenario = "Inspecting a 1:50,000 topographic sheet along the Kampala–Gulu highway, learners notice black settlement huts strung tightly for 7 km along both road verges while wide savannas behind remain empty. Two squares east, across a dry Karamoja grazing belt, isolated homesteads appear scattered irregularly kilometers apart.",
+                    question = "Which pair of settlement patterns do these two map zones illustrate, and what geographical factors explain each pattern?",
                     options = listOf(
-                        "Dispersed pattern caused by mining pits",
-                        "Linear settlement pattern attracted by roadside transport access, markets, and utility lines",
-                        "Radial pattern caused by volcanoes",
-                        "Circular pattern inside a caldera"
+                        "Radial settlement along the highway driven by volcanoes; nucleated settlement in the rangeland",
+                        "Linear settlement along the highway attracted by transport access, roadside markets, and utility lines; dispersed settlement in the rangeland driven by extensive pastoral land use and scattered water points",
+                        "Clustered mining settlement along the highway; rectangular plantation grid in Karamoja",
+                        "Circular crater settlement along the highway; linear coastal fishing strip in Karamoja"
                     ),
                     correctIndex = 1,
-                    explanation = "Elongated homestead strings along transport arteries form a linear settlement driven by trade and mobility access."
+                    explanation = "Transport arteries pull trade-oriented homes into linear ribbons, whereas pastoralism and wide farmland scatter homesteads into dispersed patterns."
+                ),
+                QuizQuestion(
+                    id = "geo_s4_t3_q6",
+                    scenario = "On a 1:50,000 Uganda Survey map sheet where each printed blue grid square measures 2 cm × 2 cm (representing 1 km² on the ground), a Forestry officer traces a protected central forest reserve covering 9 full grid squares and 10 partially covered perimeter squares.",
+                    question = "Using the standard UCE square-counting method (full squares + half × partial squares), what is the approximate ground area of the forest reserve?",
+                    options = listOf("9.5 km²", "14.0 km²", "19.0 km²", "28.0 km²"),
+                    correctIndex = 1,
+                    explanation = "Area ≈ Full squares + (Partial squares ÷ 2) = 9 + (10 ÷ 2) = 9 + 5 = 14.0 km² (since each 2 cm × 2 cm grid square on a 1:50,000 map equals 1 km²)."
+                ),
+                QuizQuestion(
+                    id = "geo_s4_t3_q7",
+                    scenario = "Examining an unfamiliar 1:50,000 East African map extract, a student spots three map symbols clustered around Grid 624318: green woodland plantation shading, a 'Coffee Factory' label beside a spur road, and a blue seasonal river flowing past contour terraces at 1,650 m elevation.",
+                    question = "Which evidence-backed deduction of human economic activities follows strictly from those map symbols?",
+                    options = listOf(
+                        "Deep-sea marine petroleum drilling and Arctic ice fishing",
+                        "Commercial highland coffee growing and primary processing, agro-forestry/timber harvesting, and linked rural road trade supported by stream water supply",
+                        "Large-scale urban shipbuilding and nuclear uranium enrichment",
+                        "Mechanized Canadian prairie wheat harvesting by river barges"
+                    ),
+                    correctIndex = 1,
+                    explanation = "Map-reading deductions must cite specific printed symbols: coffee factory + 1,650 m terraces indicate highland coffee farming/processing, woodland symbols indicate forestry, and roads indicate trade."
                 )
             )
         )
