@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Uganda Study</string>
+    <string name="curriculum_badge">NCDC Lower Secondary • S1–S4</string>
+    <string name="hero_title">Uganda Lower Secondary Study Guide</string>
+    <string name="hero_subtitle">Master every compulsory subject from Senior 1 to Senior 4 with concise topic summaries and end-of-topic quizzes.</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_bookmarks">Saved</string>
+    <string name="nav_progress">Progress</string>
+    <string name="search_hint">Search S1–S4 topics, subjects, key terms…</string>
+    <string name="take_quiz">Take End-of-Topic Quiz</string>
+    <string name="retake_quiz">Retake Topic Quiz</string>
+    <string name="back_to_topic">Back to Topic Summary</string>
+    <string name="no_bookmarks_title">No saved topics yet</string>
+    <string name="no_bookmarks_desc">Tap the bookmark icon on any topic summary to keep it ready for quick UCE revision.</string>
+    <string name="no_progress_title">Start your revision journey</string>
+    <string name="no_progress_desc">Complete topic summaries and end-of-topic quizzes across Senior 1 to Senior 4 to track your mastery.</string>
+</resources>
