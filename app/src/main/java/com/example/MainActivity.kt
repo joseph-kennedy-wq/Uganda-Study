@@ -1,7 +1,6 @@
 package com.example
 
 import android.os.Bundle
-import android.view.ViewGroup
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -9,9 +8,11 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.material.icons.Icons
@@ -27,6 +28,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationRail
 import androidx.compose.material3.NavigationRailItem
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -37,8 +39,8 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
@@ -47,16 +49,12 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-
-import com.google.android.gms.ads.AdRequest
-import com.google.android.gms.ads.AdSize
-import com.google.android.gms.ads.AdView
-import com.google.android.gms.ads.MobileAds
-
+import com.example.ads.AdMobManager
 import com.example.data.StudyRepository
 import com.example.data.curriculum.CurriculumCatalog
 import com.example.data.local.StudyDatabase
 import com.example.ui.StudyViewModel
+import com.example.ui.components.AdMobBanner
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.ProgressScreen
 import com.example.ui.screens.QuizScreen
@@ -107,11 +105,10 @@ private val topLevelDestinations = listOf(
 )
 
 class MainActivity : ComponentActivity() {
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        MobileAds.initialize(this)
+        AdMobManager.initializeWithConsent(this, lifecycleScope)
 
         enableEdgeToEdge()
 
@@ -121,11 +118,13 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             UgandaStudyTheme {
-                val viewModel: StudyViewModel = viewModel(
-                    factory = factory
+                val viewModel: StudyViewModel = viewModel(factory = factory)
+                UgandaStudyApp(
+                    viewModel = viewModel,
+                    onShowInterstitial = { onContinue ->
+                        AdMobManager.showInterstitialIfReady(this, onContinue)
+                    }
                 )
-
-                UgandaStudyApp(viewModel = viewModel)
             }
         }
     }
@@ -133,7 +132,10 @@ class MainActivity : ComponentActivity() {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun UgandaStudyApp(viewModel: StudyViewModel) {
+fun UgandaStudyApp(
+    viewModel: StudyViewModel,
+    onShowInterstitial: ((() -> Unit) -> Unit) = { onContinue -> onContinue() }
+) {
 
     val navController = rememberNavController()
 
@@ -242,66 +244,54 @@ fun UgandaStudyApp(viewModel: StudyViewModel) {
                 },
 
                 bottomBar = {
+                    Surface(
+                        color = MaterialTheme.colorScheme.surfaceContainerLow
+                    ) {
+                        Column(modifier = Modifier.fillMaxWidth()) {
+                            AdMobBanner(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .let {
+                                        if (!isTopLevel || useNavRail) {
+                                            it.navigationBarsPadding()
+                                        } else {
+                                            it
+                                        }
+                                    }
+                            )
 
-                    Column {
-
-                        // GOOGLE ADMOB BANNER
-                        AdMobBanner()
-
-                        // EXISTING NAVIGATION BAR
-                        if (isTopLevel && !useNavRail) {
-
-                            NavigationBar(
-                                containerColor =
-                                    MaterialTheme.colorScheme.surfaceContainerLow
-                            ) {
-
-                                topLevelDestinations.forEach { dest ->
-
-                                    val label =
-                                        stringResource(dest.labelRes)
-
-                                    NavigationBarItem(
-
-                                        selected =
-                                            currentRoute == dest.route,
-
-                                        onClick = {
-                                            navigateTopLevel(dest.route)
-                                        },
-
-                                        icon = {
-                                            Icon(
-                                                imageVector = dest.icon,
-                                                contentDescription = label
-                                            )
-                                        },
-
-                                        label = {
-                                            Text(label)
-                                        },
-
-                                        modifier =
-                                            Modifier.testTag(dest.testTag)
-                                    )
+                            if (isTopLevel && !useNavRail) {
+                                NavigationBar(
+                                    containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                                ) {
+                                    topLevelDestinations.forEach { dest ->
+                                        val label = stringResource(dest.labelRes)
+                                        NavigationBarItem(
+                                            selected = currentRoute == dest.route,
+                                            onClick = { navigateTopLevel(dest.route) },
+                                            icon = {
+                                                Icon(
+                                                    imageVector = dest.icon,
+                                                    contentDescription = label
+                                                )
+                                            },
+                                            label = { Text(label) },
+                                            modifier = Modifier.testTag(dest.testTag)
+                                        )
+                                    }
                                 }
                             }
                         }
                     }
                 }
-
             ) { innerPadding ->
-
                 NavHost(
-
                     navController = navController,
-
                     startDestination = StudyRoutes.HOME,
-
                     modifier = Modifier
                         .fillMaxSize()
                         .padding(innerPadding)
-
+                        .consumeWindowInsets(innerPadding)
                 ) {
 
                     composable(StudyRoutes.HOME) {
@@ -497,8 +487,16 @@ fun UgandaStudyApp(viewModel: StudyViewModel) {
                             onCheckAnswer =
                                 viewModel::submitCurrentAnswer,
 
-                            onNextQuestion =
-                                viewModel::nextQuizQuestion,
+                            onNextQuestion = {
+                                val isFinishing = quizState.currentQuestionIndex + 1 >= quizState.totalQuestions
+                                if (isFinishing) {
+                                    onShowInterstitial {
+                                        viewModel.nextQuizQuestion()
+                                    }
+                                } else {
+                                    viewModel.nextQuizQuestion()
+                                }
+                            },
 
                             onRetakeQuiz =
                                 viewModel::retakeQuiz,
@@ -512,36 +510,4 @@ fun UgandaStudyApp(viewModel: StudyViewModel) {
             }
         }
     }
-}
-
-// GOOGLE ADMOB BANNER COMPONENT
-
-@Composable
-fun AdMobBanner() {
-
-    AndroidView(
-
-        modifier = Modifier.fillMaxWidth(),
-
-        factory = { context ->
-
-            AdView(context).apply {
-
-                setAdSize(AdSize.BANNER)
-
-                // GOOGLE OFFICIAL TEST BANNER ID
-                adUnitId =
-                    "ca-app-pub-3940256099942544/9214589741"
-
-                layoutParams = ViewGroup.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT,
-                    ViewGroup.LayoutParams.WRAP_CONTENT
-                )
-
-                loadAd(
-                    AdRequest.Builder().build()
-                )
-            }
-        }
-    )
 }
