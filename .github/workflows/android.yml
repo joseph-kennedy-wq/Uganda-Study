@@ -52,9 +52,15 @@ jobs:
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          if [ -n "$KEYSTORE_BASE64" ] && [ -n "$STORE_PASSWORD" ] && [ -n "$KEY_PASSWORD" ]; then
+          missing=""
+          [ -z "$KEYSTORE_BASE64" ] && missing="$missing KEYSTORE_BASE64"
+          [ -z "$STORE_PASSWORD" ] && missing="$missing STORE_PASSWORD"
+          [ -z "$KEY_PASSWORD" ] && missing="$missing KEY_PASSWORD"
+          if [ -z "$missing" ]; then
+            echo "All release signing secrets are configured."
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           else
+            echo "Skipping signed release build. Missing GitHub secrets:$missing"
             echo "enabled=false" >> "$GITHUB_OUTPUT"
           fi
 

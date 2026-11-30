@@ -107,10 +107,8 @@ private val topLevelDestinations = listOf(
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
-        AdMobManager.initializeWithConsent(this, lifecycleScope)
-
         enableEdgeToEdge()
+        window.decorView
 
         val database = StudyDatabase.getInstance(applicationContext)
         val repository = StudyRepository(database.studyDao())
@@ -125,6 +123,12 @@ class MainActivity : ComponentActivity() {
                         AdMobManager.showInterstitialIfReady(this, onContinue)
                     }
                 )
+            }
+        }
+
+        window.decorView.post {
+            if (!isFinishing && !isDestroyed) {
+                AdMobManager.initializeWithConsent(this, lifecycleScope)
             }
         }
     }

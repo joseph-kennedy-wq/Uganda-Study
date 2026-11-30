@@ -49,6 +49,8 @@ object AdMobManager {
         } ?: DEFAULT_INTERSTITIAL_UNIT_ID
 
     fun initializeWithConsent(activity: Activity, scope: CoroutineScope) {
+        if (activity.isFinishing || activity.isDestroyed) return
+
         if (_canRequestAds.value) {
             preloadInterstitial(activity.applicationContext)
             return
@@ -62,6 +64,7 @@ object AdMobManager {
                 activity,
                 params,
                 {
+                    if (activity.isFinishing || activity.isDestroyed) return@requestConsentInfoUpdate
                     UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity) { formError ->
                         if (formError != null) {
                             Log.w(TAG, "UMP consent form error: ${formError.message}")
@@ -134,13 +137,18 @@ object AdMobManager {
     }
 
     fun showInterstitialIfReady(activity: Activity, onContinue: () -> Unit) {
+        if (activity.isFinishing || activity.isDestroyed) {
+            onContinue()
+            return
+        }
+
         val now = SystemClock.elapsedRealtime()
         val cooldownElapsed = lastInterstitialShownElapsedMs == 0L ||
             (now - lastInterstitialShownElapsedMs) >= INTERSTITIAL_COOLDOWN_MS
 
         val ad = interstitialAd
         if (!_canRequestAds.value || !cooldownElapsed || ad == null) {
-            preloadInterstitial(activity)
+            preloadInterstitial(activity.applicationContext)
             onContinue()
             return
         }
@@ -152,13 +160,13 @@ object AdMobManager {
 
             override fun onAdDismissedFullScreenContent() {
                 interstitialAd = null
-                preloadInterstitial(activity)
+                preloadInterstitial(activity.applicationContext)
                 onContinue()
             }
 
             override fun onAdFailedToShowFullScreenContent(adError: AdError) {
                 interstitialAd = null
-                preloadInterstitial(activity)
+                preloadInterstitial(activity.applicationContext)
                 onContinue()
             }
         }
