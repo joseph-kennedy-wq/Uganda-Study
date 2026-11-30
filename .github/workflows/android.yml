@@ -66,7 +66,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
         run: |
-          echo "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+          printf '%s' "$KEYSTORE_BASE64" | grep -v '^-----' | tr -d '[:space:]' | base64 --decode > "$KEYSTORE_PATH"
           gradle assembleRelease bundleRelease --no-daemon
 
       - name: Upload Release APK and AAB
